@@ -8,9 +8,9 @@
     "build": "next build",
     "start": "next start",
     "test": "node --test \"lib/*.test.ts\"",
-    "spike": "node spike/openfda.mjs && node spike/gemini.mjs",
+    "spike": "node spike/openfda.mjs && node --env-file-if-exists=.env.local spike/gemini.mjs",
     "spike:openfda": "node spike/openfda.mjs",
-    "spike:gemini": "node spike/gemini.mjs"
+    "spike:gemini": "node --env-file-if-exists=.env.local spike/gemini.mjs"
   },
   "dependencies": {
     "@fontsource-variable/martian-mono": "^5.3.1",

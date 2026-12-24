@@ -1,14 +1,14 @@
 // Spike: read each stamp photo twice with Gemini and count right, unsure and wrong.
 // Needs GEMINI_API_KEY in the environment (.env.local) and real photos in spike/photos/
 // with spike/photos/truth.json: { "can1.jpg": "4193", ... } holding the true stamp text.
-// Run: node --env-file=.env.local spike/gemini.mjs
+// Run: npm run spike:gemini
 import { readFile, readdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 
 const key = process.env.GEMINI_API_KEY;
 if (!key) {
-  console.error("GEMINI_API_KEY is not set. Run `hack secret set GEMINI_API_KEY`, then `hack secret env`.");
+  console.error("GEMINI_API_KEY is not set. Copy .env.example to .env.local and put the key after GEMINI_API_KEY=.");
   process.exit(1);
 }
 const dir = path.join(import.meta.dirname, "photos");

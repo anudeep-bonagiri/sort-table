@@ -6,4 +6,4 @@ Put real phone photos of date stamps here and list the true stamp text for each 
 { "can1.jpg": "4193", "pasta.jpg": "BEST BY 12/22/2026" }
 ```
 
-Then run `node --env-file=.env.local spike/gemini.mjs`.
+Then run `npm run spike:gemini`. It needs GEMINI_API_KEY in `.env.local`.
