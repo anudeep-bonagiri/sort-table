@@ -11,7 +11,7 @@ const TODAY = "2026-12-24";
 const row = (id: string) => chart.rows.find((r) => r.id === id)!;
 const run = (stamp: string, food: string, facts: Partial<Facts> = {}, today = TODAY) => decide(decodeStamp(stamp, today), row(food), chart, today, { look: null, recall: { state: "not done" }, ...facts });
 const match: Facts["recall"] = { state: "match", total: 2, firm: "ByHeart, INC.", reported: "2025-12-17", status: "Ongoing", reason: "Clostridium botulinum" };
-const none: Facts["recall"] = { state: "none", feedDate: "2026-12-23" };
+const none: Facts["recall"] = { state: "none", feedDate: "2026-12-23", open: [] };
 
 // 1. recalls
 test("a recall match turns every call into ASK, with the recall as the reason", () => {
@@ -26,6 +26,13 @@ test("baby food waits for the recall check before it can be KEEP", () => {
   assert.equal(run("USE BY 12/01/2027", "baby", { recall: { state: "failed" } }).call, "ASK");
   assert.equal(run("USE BY 12/01/2027", "baby", { recall: none }).call, "KEEP");
   assert.equal(run("USE BY 12/01/2025", "baby").call, "TOSS");
+});
+test("a misspelled brand cannot clear baby food while other baby food recalls are open", () => {
+  const typo: Facts["recall"] = { state: "none", feedDate: "2026-12-23", open: ["ByHeart Whole Nutrition Infant Formula"] };
+  const v = run("USE BY 12/01/2027", "baby", { recall: typo });
+  assert.deepEqual([v.call, v.first], [null, "look"]);
+  assert.equal(run("USE BY 12/01/2027", "baby", { recall: typo, look: "yes" }).call, "ASK");
+  assert.equal(run("USE BY 12/01/2027", "baby", { recall: typo, look: "no" }).call, "KEEP");
 });
 test("the verdict says when recalls were not checked or the check failed", () => {
   assert.match(run("BEST BY 12/22/2027", "boxed").recallNote, /not checked/i);

@@ -6,7 +6,7 @@ import { judge, type Call, type Chart, type ChartRow, type Verdict } from "./ver
 export type Recall =
   | { state: "not done" }
   | { state: "failed" }
-  | { state: "none"; feedDate: string }
+  | { state: "none"; feedDate: string; open: string[] } // open: other baby food recalls still going on, asked for only for baby food
   | { state: "match"; total: number; firm: string; reported: string; status: string; reason: string };
 
 export interface Facts {
@@ -37,7 +37,7 @@ export function decide(decoded: Decoded, row: ChartRow, chart: Chart, today: str
   const ask = (why: string): Decision => ({ ...out, call: "ASK", first: null, why, rule: "ours", pastPrintedKept: false, caveat: "", question: "" });
 
   if (recall.state === "match") {
-    return ask(`Possible recall. FDA data lists ${recall.total} for this brand. The newest is ${recall.firm}, reported ${sayDate(recall.reported)}, status ${recall.status.toLowerCase()}: ${recall.reason}`);
+    return ask(`Possible recall. FDA data lists ${recall.total} for this brand. One is from ${recall.firm}, reported ${sayDate(recall.reported)}, status ${recall.status.toLowerCase()}: ${recall.reason}`);
   }
   if (today < chart.fetched) return ask(`This phone says today is ${sayDate(today)}, which is before this chart was copied. Set the phone's date first.`);
   if (v.call !== "KEEP") return out;
@@ -55,6 +55,11 @@ export function decide(decoded: Decoded, row: ChartRow, chart: Chart, today: str
   if (row.recallFirst) {
     if (recall.state === "not done") return { ...out, call: null, first: "recall" };
     if (recall.state === "failed") return ask("The recall check failed. Baby food and formula are not kept without one.");
+    if (recall.open.length) {
+      out.question = "Is it one of these? Their recalls are still open.";
+      if (facts.look === null) return { ...out, call: null, first: "look" };
+      if (facts.look === "yes") return ask("It may be one of the baby foods with an open recall.");
+    }
   }
   return out;
 }

@@ -77,13 +77,13 @@ export default function OwnStamp() {
   const decoded = today && stamp.trim() ? decodeStamp(stamp, today) : null;
   // Answers are tied to what they were given for. Change the stamp or the brand and they stop counting.
   const thisItem = recallKey(stamp, rowId);
-  const thisBrand = recallKey(brand, product, stamp);
+  const thisBrand = recallKey(brand, product, stamp, row?.recallFirst ? "baby" : "");
   const recall = asked?.key === thisBrand ? asked : null;
   const known: Recall =
     recall?.state === "error" ? { state: "failed" }
     : recall?.state !== "done" ? { state: "not done" }
     : recall.data.hits.length ? { state: "match", total: recall.data.total, firm: recall.data.hits[0].firm, reported: recall.data.hits[0].reportDate, status: recall.data.hits[0].status, reason: recall.data.hits[0].reason }
-    : { state: "none", feedDate: recall.data.feedDate };
+    : { state: "none", feedDate: recall.data.feedDate, open: recall.data.open };
   const read = photo?.state === "done" && photo.read.agreed && !sure; // read off a photo and not confirmed yet
   const verdict = today && decoded && row && !read ? decide(decoded, row, chart, today, { look: look?.key === thisItem ? look.answer : null, recall: known }) : null;
   const looking = photo !== null && photo.state !== "error"; // a photo is on screen, so typing steps aside
@@ -98,16 +98,24 @@ export default function OwnStamp() {
     if (photo?.state === "done") figure.current?.scrollIntoView({ block: "start" });
   }, [photo]);
 
+  /** A new stamp is a new item. Every answer given for the last one is dropped, even if the same code is typed again. */
+  function startOver() {
+    turn.current++;
+    setPhoto(null);
+    setAsked(null);
+    setLook(null);
+    setSure(false);
+  }
+
   async function takePhoto(file: Blob, drawn = false) {
     if (!today) return;
-    const mine = ++turn.current;
+    startOver();
+    const mine = turn.current;
     const url = URL.createObjectURL(file);
     setPhoto({ state: "reading", url });
     setStamp("");
     setRowId("");
     setIsExample(drawn);
-    setSure(false);
-    setLook(null);
     try {
       const read = await readPhoto(file, chartId, today);
       if (mine !== turn.current) return;
@@ -131,23 +139,19 @@ export default function OwnStamp() {
       localStorage.setItem(tallyKey, String(tally + 1));
       setTally(tally + 1);
     }
-    turn.current++;
-    setPhoto(null);
+    startOver();
     setStamp("");
     setRowId("");
     setIsExample(false);
     setBrand("");
     setProduct("");
-    setAsked(null);
-    setLook(null);
-    setSure(false);
   }
 
   async function checkRecall() {
     const key = thisBrand;
     setAsked({ key, state: "loading" });
     try {
-      const res = await fetch(`/api/recall?brand=${encodeURIComponent(brand)}&product=${encodeURIComponent(product)}`);
+      const res = await fetch(`/api/recall?brand=${encodeURIComponent(brand)}&product=${encodeURIComponent(product)}${row?.recallFirst ? "&baby=1" : ""}`);
       const body = await res.json();
       setAsked(res.ok ? { key, state: "done", data: body } : { key, state: "error", message: body.error });
     } catch {
@@ -195,11 +199,11 @@ export default function OwnStamp() {
         {!looking && <>
           <label htmlFor="stamp">{photoOn ? "Or type the stamp as printed" : "Type the stamp exactly as printed"}</label>
           <input id="stamp" className="stamp" autoComplete="off" autoCapitalize="characters" spellCheck={false} placeholder="4193" value={stamp}
-            onChange={(e) => { turn.current++; setPhoto(null); setStamp(e.target.value); setIsExample(false); }} />
+            onChange={(e) => { startOver(); setStamp(e.target.value); setIsExample(false); }} />
         </>}
         {(!looking || decoded) && <>
           <label htmlFor="food">Food type (chart line)</label>
-          <select id="food" value={rowId} onChange={(e) => setRowId(e.target.value)}>
+          <select id="food" value={rowId} onChange={(e) => { setLook(null); setRowId(e.target.value); }}>
             <option value="">Pick the food type</option>
             {sections.map((s) => (
               <optgroup key={s} label={s}>
@@ -215,11 +219,11 @@ export default function OwnStamp() {
           <p className="hint" style={{ marginTop: "0.9rem" }}>No item in hand? Try a typed example. These are not photos and do not count in the tally.</p>
           <div className="chips">
             {EXAMPLES.map((ex) => (
-              <button key={ex.stamp} className="chip" onClick={() => { turn.current++; setPhoto(null); setStamp(ex.stamp); setRowId(ex.row); setIsExample(true); }}>{ex.stamp}</button>
+              <button key={ex.stamp} className="chip" onClick={() => { startOver(); setStamp(ex.stamp); setRowId(ex.row); setIsExample(true); }}>{ex.stamp}</button>
             ))}
           </div>
         </>}
-        {looking && <button className="plain" onClick={() => { turn.current++; setPhoto(null); }}>Type it instead</button>}
+        {looking && <button className="plain" onClick={() => startOver()}>Type it instead</button>}
       </section>
 
       {photo?.state === "done" && !photo.read.agreed && !decoded && (
@@ -239,7 +243,7 @@ export default function OwnStamp() {
           <p className="why">The AI read the stamp and picked the food. The food decides the limit: {row.text.toLowerCase()}.</p>
           <div className="rowbtn">
             <button onClick={() => setSure(true)}>Yes, both are right</button>
-            <button className="light" onClick={() => { turn.current++; setPhoto(null); setRowId(""); }}>No, let me type it</button>
+            <button className="light" onClick={() => { startOver(); setRowId(""); }}>No, let me type it</button>
           </div>
         </section>
       )}
@@ -247,7 +251,9 @@ export default function OwnStamp() {
       {verdict?.first === "look" && (
         <section className="verdict" aria-live="polite">
           <p className="ask">{verdict.question}</p>
-          <p className="why">{verdict.older} The stamp cannot tell them apart.</p>
+          {verdict.older
+            ? <p className="why">{verdict.older} The stamp cannot tell them apart.</p>
+            : <ul className="open">{known.state === "none" && known.open.map((o) => <li key={o}>{o}</li>)}</ul>}
           <div className="rowbtn">
             <button onClick={() => setLook({ key: thisItem, answer: "no" })}>No</button>
             <button className="light" onClick={() => setLook({ key: thisItem, answer: "yes" })}>Yes, or not sure</button>
@@ -303,9 +309,9 @@ export default function OwnStamp() {
         <section>
           <h2>Possible recall</h2>
           <label htmlFor="brand">Brand</label>
-          <input id="brand" value={brand} onChange={(e) => setBrand(e.target.value)} placeholder="Brand on the label" />
+          <input id="brand" value={brand} onChange={(e) => { setAsked(null); setLook(null); setBrand(e.target.value); }} placeholder="Brand on the label" />
           <label htmlFor="product">Product words, if you like</label>
-          <input id="product" value={product} onChange={(e) => setProduct(e.target.value)} placeholder="peanut butter" />
+          <input id="product" value={product} onChange={(e) => { setAsked(null); setLook(null); setProduct(e.target.value); }} placeholder="peanut butter" />
           <div className="rowbtn">
             <button onClick={checkRecall} disabled={!brand.trim() || recall?.state === "loading"}>
               {recall?.state === "loading" ? "Asking FDA data" : "Check FDA recall data"}
