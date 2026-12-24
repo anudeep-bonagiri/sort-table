@@ -138,6 +138,18 @@ test("a lot code is not used when a date on the same pack could not be read", ()
   for (const lines of [["BEST BY MAR 24", "5193"], ["MAR 24", "5193"], ["03/24", "5193"], ["BEST BY 03/24", "5193"]]) {
     assert.equal(decodeStamp(pickStamp(lines, TODAY), TODAY).candidates.length, 0, lines.join(" / "));
   }
+  // a bare code is weak evidence, so any other line with digits in it stops it
+  for (const lines of [["B.B. 15MAR19", "5193"], ["BB031519", "5193"], ["2019 03 15", "5193"], ["031519", "5193"], ["FRESH UNTIL MAR", "15", "5193"], ["L7338B2", "5193"]]) {
+    assert.equal(decodeStamp(pickStamp(lines, TODAY), TODAY).candidates.length, 0, lines.join(" / "));
+  }
+  // a full date is stopped by anything that could be another date
+  for (const lines of [["BB031519", "12/22/2027"], ["2019 03 15", "12/22/2027"], ["031519", "12/22/2027"], ["B.B. 15MAR19", "12/22/2027"]]) {
+    assert.equal(decodeStamp(pickStamp(lines, TODAY), TODAY).candidates.length, 0, lines.join(" / "));
+  }
+  // but not by a clock time or a lot code that cannot be one
+  assert.equal(pickStamp(["5193", "10:22"], TODAY), "5193");
+  assert.equal(pickStamp(["12/22/2027", "40668661B1", "11:02"], TODAY), "12/22/2027");
+  assert.equal(pickStamp(["BEST BY 12/22/2027", "L7338B2 10:22"], TODAY), "BEST BY 12/22/2027");
   // a label with no digits under the date is not a second date
   assert.equal(pickStamp(["27-06-21", "BEST BEFORE (DD/MM/YY)"], "2021-06-17"), "27-06-21");
 });

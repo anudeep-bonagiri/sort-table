@@ -229,7 +229,7 @@ export default function OwnStamp() {
       {photo?.state === "done" && !photo.read.agreed && !decoded && (
         <section className="verdict ASK" aria-live="polite">
           <p className="call">{CALL_WORDS.ASK}</p>
-          <p className="why" style={{ margin: 0 }}>{photo.read.reads.some((r) => saw(r).includes("?")) ? "Part of the stamp is hidden." : photo.read.reads.some((r) => !r.lines.length) ? "The stamp could not be read." : "The two looks saw different stamps."} Nothing was guessed. Try a closer photo, or hand it to the lead.</p>
+          <p className="why" style={{ margin: 0 }}>{photo.read.reads.some((r) => saw(r).includes("?")) ? "Part of the stamp is hidden." : photo.read.reads.some((r) => !r.lines.length) ? "The stamp could not be read." : "The two looks saw different dates."} Try a closer photo, or hand it to the lead.</p>
         </section>
       )}
 
@@ -256,7 +256,7 @@ export default function OwnStamp() {
             : <ul className="open">{known.state === "none" && known.open.map((o) => <li key={o}>{o}</li>)}</ul>}
           <div className="rowbtn">
             <button onClick={() => setLook({ key: thisItem, answer: "no" })}>No</button>
-            <button className="light" onClick={() => setLook({ key: thisItem, answer: "yes" })}>Yes, or not sure</button>
+            <button onClick={() => setLook({ key: thisItem, answer: "yes" })}>Yes, or not sure</button>
           </div>
         </section>
       )}
