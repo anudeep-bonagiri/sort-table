@@ -27,17 +27,23 @@ export default function HowOftenWrong() {
       </header>
 
       <section>
-        <h2>Date codes from {all.makers} makers</h2>
-        <p>Each of the {all.codes} codes below was published with its meaning, most of them in FDA recall notices. The decoder had to work out the same date.</p>
+        <h2>{all.codes} date codes from {all.makers} makers</h2>
+        <p>Each was published with its meaning, mostly in FDA recall notices.</p>
         <ul className="score">
           <li><b>{all.codes - all["to the lead"] - all.wrong}</b> right</li>
-          <li><b>{all["to the lead"]}</b> not known, so to the lead</li>
+          <li><b>{all["to the lead"]}</b> to the lead</li>
           <li><b>{all.wrong}</b> wrong</li>
         </ul>
-        <p>For {all["right, with another possible date"]} of the right ones the digits also fit a second date. The screen shows both, and the lead decides if the answers differ.</p>
-        <p>{codes.totals.practice.codes} of the codes were used to improve the decoder. The other {kept.codes} were kept back. On those it gave a date for {dated(kept)} and got {kept.wrong === 0 ? "none" : kept.wrong} wrong.</p>
-        <p><strong>The two it got wrong.</strong> Bush Brothers has printed month, day, year as 4 digits, so <span className="mono">2061</span> meant February 6, 2001. Napoleon printed year, month, day. The decoder reads 4 digits as a day of the year. The screen now warns about the Bush Brothers order.</p>
-        <p><strong>People get these wrong too.</strong> In {all["right by the digits, source is a day off"]} of the {all.codes}, the source turned its own day number into a date that is one day off. One of them is a canning company&apos;s own guide.</p>
+        <p>{kept.codes} of them were kept back while the decoder was improved. It gave a date for {dated(kept)} of those and got {kept.wrong === 0 ? "none" : kept.wrong} wrong.</p>
+        <details>
+          <summary>The two it got wrong</summary>
+          <p>Bush Brothers has printed month, day, year as 4 digits, so <span className="mono">2061</span> meant February 6, 2001. Napoleon printed year, month, day. The decoder reads 4 digits as a day of the year. The screen now warns about the Bush Brothers order.</p>
+        </details>
+        <details>
+          <summary>People get these wrong too</summary>
+          <p>In {all["right by the digits, source is a day off"]} of the {all.codes}, the source turned its own day number into a date that is one day off. One of them is a canning company&apos;s own guide.</p>
+          <p>In {all["right, with another possible date"]} more, the digits also fit a second date. The screen shows both, and the lead decides if the answers differ.</p>
+        </details>
         <details>
           <summary>Every code and what it got</summary>
           <table>
@@ -56,15 +62,18 @@ export default function HowOftenWrong() {
       </section>
 
       <section>
-        <h2>Photos of {photos.totals.pictures} real packages</h2>
-        <p>Strangers took these and put them on Wikimedia Commons. Two AI models read each photo, then code picked the date.</p>
+        <h2>{photos.totals.pictures} photos of real packages</h2>
+        <p>Taken by strangers, from Wikimedia Commons. Two AI models read each one, then code worked out the date.</p>
         <ul className="score">
           <li><b>{photos.totals.right}</b> right</li>
           <li><b>{photos.totals["to the lead"]}</b> to the lead</li>
           <li><b>{photos.totals.wrong}</b> wrong</li>
         </ul>
-        <p>Each model copied the printed date correctly on {photos.totals["first look copied the date"]} of {photos.totals.pictures}. For {photos.totals["a perfect copy would also go to the lead"]} photos even a perfect copy goes to the lead, because the pack shows two dates with no words or a format the decoder does not take.</p>
-        <p>This is a small test. The photos are mostly from outside the US, and none shows a day-of-year code like <span className="mono">4193</span>.</p>
+        <p>This is a small test. Most are from outside the US, and none shows a day-of-year code like <span className="mono">4193</span>.</p>
+        <details>
+          <summary>Why {photos.totals["to the lead"]} went to the lead</summary>
+          <p>Each model copied the printed date correctly on {photos.totals["first look copied the date"]} of {photos.totals.pictures}. For {photos.totals["a perfect copy would also go to the lead"]} photos even a perfect copy goes to the lead, because the pack shows two dates with no words or a format the decoder does not take.</p>
+        </details>
         <details>
           <summary>Every photo and what it got</summary>
           <table>

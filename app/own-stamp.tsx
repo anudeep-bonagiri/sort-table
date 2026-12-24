@@ -279,13 +279,12 @@ export default function OwnStamp() {
 
       <section>
         <h2>Chart in use</h2>
-        <select aria-label="Shelf-life chart" value={chartId} onChange={(e) => setChartId(e.target.value)}>
-          {CHARTS.map((c) => (
-            <option key={c.id} value={c.id}>{c.name}</option>
-          ))}
-          {CHARTS.length < 2 && <option disabled>Second chart: not added yet</option>}
-        </select>
-        <p className="hint">Copied line by line from the published chart. The pantry lead picks the chart.</p>
+        {CHARTS.length > 1 ? (
+          <select aria-label="Shelf-life chart" value={chartId} onChange={(e) => setChartId(e.target.value)}>
+            {CHARTS.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
+          </select>
+        ) : <p style={{ margin: 0 }}><strong>{chart.name}</strong></p>}
+        <p className="hint">Copied line by line from the published chart.</p>
         <a className="source" href={chart.url} target="_blank" rel="noopener noreferrer">{chart.publisher}: {chart.title}</a>
       </section>
 
@@ -317,7 +316,7 @@ export default function OwnStamp() {
           <li>The five items on the table are typed example stamps. They are not photos and never count in the tally.</li>
           <li>Each date is worked out in this browser by the decoder in lib/decode.ts. Each verdict comes from lib/verdict.ts and the chart file charts/arkansas-foodbank.json.</li>
           <li>Ink dots on tin are what was read. A pink sticker is what the code worked out.</li>
-          <li>Chart: <a href={chart.url} target="_blank" rel="noopener noreferrer">{chart.publisher}, {chart.title}</a>. There is one chart file, so there is no chart switch.</li>
+          <li>Chart: <a href={chart.url} target="_blank" rel="noopener noreferrer">{chart.publisher}, {chart.title}</a>.</li>
           <li>Recall lookups use openFDA food enforcement data, which is updated weekly. No match does not clear an item.</li>
           <li>Sounds are made in the browser and stay off until you turn the switch on.</li>
         </ul>

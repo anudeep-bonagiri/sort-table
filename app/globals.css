@@ -219,7 +219,7 @@ a.source { display: block; padding: 0.6rem 0 0.2rem; font-size: 0.92rem; }
 .proof h1 { margin: 0; }
 .proof header { flex-wrap: wrap; }
 .proof header a { color: var(--cream); display: inline-flex; align-items: center; min-height: 44px; }
-.proof section > p { margin: 0 0 0.75rem; text-wrap: pretty; }
+.proof section p { margin: 0 0 0.75rem; text-wrap: pretty; }
 .proof section .mono { font-size: 0.95rem; padding: 0 0.35rem; }
 .own .score { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem 1.6rem; margin: 0 0 0.9rem; padding: 0; }
 .score li { display: flex; align-items: baseline; gap: 0.45rem; }
