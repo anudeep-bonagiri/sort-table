@@ -13,11 +13,15 @@
     "spike:gemini": "node spike/gemini.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/martian-mono": "^5.3.1",
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "matter-js": "^0.20.0",
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@types/matter-js": "^0.20.2",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
