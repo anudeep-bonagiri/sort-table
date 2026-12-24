@@ -1,0 +1,359 @@
+{
+ "models": [
+  "gemini-2.5-flash",
+  "gemini-3.6-flash"
+ ],
+ "totals": {
+  "pictures": 20,
+  "right": 11,
+  "to the lead": 9,
+  "wrong": 0,
+  "no answer": 0,
+  "first look copied the date": 19,
+  "second look copied the date": 19,
+  "a perfect copy would also go to the lead": 7,
+  "middle wait in ms": 1917
+ },
+ "rows": [
+  {
+   "file": "01.jpg",
+   "printed": "2011.12.5",
+   "how": "Sesame oil tin",
+   "looks": [
+    "2011.12.5",
+    "賞味期限 2011.12.5"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "to the lead",
+   "perfectCopyGoesToLead": false,
+   "page": "https://commons.wikimedia.org/wiki/File:20091215a1.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "file": "03.jpg",
+   "printed": "A.04.09.2022. / B.05.09.2022.",
+   "how": "Sunflower oil bottle",
+   "looks": [
+    "A.04.09.2022 / B.05.09.2022",
+    "A.04.09.2022. / B.05.09.2022."
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "to the lead",
+   "perfectCopyGoesToLead": true,
+   "page": "https://commons.wikimedia.org/wiki/File:2022_sunflower_oil_-_manufacturing_dates_02.jpg",
+   "license": "CC0"
+  },
+  {
+   "file": "06.jpg",
+   "printed": "12 2009 L7338B2002 020570",
+   "how": "Cream liqueur bottle",
+   "looks": [
+    "12 2009 L733882002 02057",
+    "12 2009 L733882002 020570"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "to the lead",
+   "perfectCopyGoesToLead": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Baileys_BackLabel.JPG",
+   "license": "Public domain"
+  },
+  {
+   "file": "08.jpg",
+   "printed": "10/05/20 / L9132GH009 13:53 / 3",
+   "how": "Bottom of a beer can",
+   "looks": [
+    "10/05/20 13:53 / L9132GH009",
+    "10/05/20 / L9182GH009 13:53"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "right",
+   "perfectCopyGoesToLead": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Beer_Expiration_date.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "10.jpg",
+   "printed": "12.01.2020 1.",
+   "how": "Bag of chips",
+   "looks": [
+    "12.01.2020 1.",
+    "12.01.2020 1."
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "to the lead",
+   "perfectCopyGoesToLead": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Chips_-_Best_before_12.01.20201.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "12.jpg",
+   "printed": "01.08.26 2. / 15.08.26",
+   "how": "Ryazhenka pack",
+   "looks": [
+    "01.08.26 2 / 15.08.26",
+    "01.08.26 2. / 15.08.26"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "right",
+   "perfectCopyGoesToLead": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Data_Matrix_code_and_expiration_date_on_Ryazhenka_package.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "file": "14.jpg",
+   "printed": "11.04.21.",
+   "how": "Bread bag twist tie",
+   "looks": [
+    "11.04.GT.",
+    "11.04.GT."
+   ],
+   "copied": [
+    false,
+    false
+   ],
+   "result": "to the lead",
+   "perfectCopyGoesToLead": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Drahtklemmverschluss_m_MHD,_1.jpeg",
+   "license": "CC0"
+  },
+  {
+   "file": "17.jpg",
+   "printed": "01.12.25 A / 01.06.27",
+   "how": "Chocolate pack",
+   "looks": [
+    "01.12.25 A / 01.06.27",
+    "01.12.25 A / 01.06.27"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "right",
+   "perfectCopyGoesToLead": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Expiration_date_printed_on_a_chocolate_package.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "file": "20.jpg",
+   "printed": "B/N: OKNI 32 / MFD:12/07/2022 / EXP:11/07/2024",
+   "how": "Organic coconut oil jar",
+   "looks": [
+    "B/N: OKNI 32 / MFD: 12/07/2022 / EXP: 11/07/2024",
+    "B/N: OKNI 32 / MFD:12/07/2022 / EXP:11/07/2024"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "right",
+   "perfectCopyGoesToLead": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Expiration_dates_of_food_products_in_Israel_03.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "25.jpg",
+   "printed": "Exp. 03.08.2025/ 4723",
+   "how": "Kosher coconut oil jar",
+   "looks": [
+    "Exp. 03.08.2025/ 47'23",
+    "Exp. 03.08.2025/ 47'23"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "to the lead",
+   "perfectCopyGoesToLead": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Expiration_dates_of_food_products_in_Israel_08.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "28.jpg",
+   "printed": "04/07/2024 / 40668661B1 / 11:02",
+   "how": "Bag of Bamba snacks",
+   "looks": [
+    "04/07/2024 / 40668661B1 / 11:02",
+    "04/07/2024 / 40668661B1 / 11:02"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "right",
+   "perfectCopyGoesToLead": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Expiration_dates_of_food_products_in_Israel_11.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "30.jpg",
+   "printed": "22/11/2024 07:42",
+   "how": "Olive oil bottle",
+   "looks": [
+    "22/11/2024 07:42",
+    "22/11/2024 07:42"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "right",
+   "perfectCopyGoesToLead": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Expiration_dates_of_food_products_in_Israel_13.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "32.jpg",
+   "printed": "29/01/2023 02:48 / 29/07/2025 00240",
+   "how": "Foil snack bag",
+   "looks": [
+    "29/01/2023 D02:48 / 29/07/2025 n.900240",
+    "29/01/2023 D02:48 / 29/07/2025 n. 500240"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "to the lead",
+   "perfectCopyGoesToLead": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Expiration_dates_of_food_products_in_Israel_15.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "35.jpg",
+   "printed": "03 2022 / 03 2025",
+   "how": "Bag of lump sugar",
+   "looks": [
+    "03 2022 / 03 2025",
+    "03 2022 / 03 2025"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "to the lead",
+   "perfectCopyGoesToLead": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Expiration_dates_of_food_products_in_Israel_18.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "38.jpg",
+   "printed": "13/12/2014",
+   "how": "Chocolate bar wrapper",
+   "looks": [
+    "13/12/2014",
+    "13/12/2014 / Best before: (D/M/Y): /此日期前最佳(日/月/年):"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "right",
+   "perfectCopyGoesToLead": false,
+   "page": "https://commons.wikimedia.org/wiki/File:HK_Baron_crocolate_product_Nutrition_Facts_mark_Recycling-Code-22_Feb-2014_Best_Before_Date_n_Ingretients_paper_package.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "file": "40.jpg",
+   "printed": "27-06-21",
+   "how": "Case of flour with a date sticker",
+   "looks": [
+    "27-06-21 / BEST BEFORE (DD/MM/YY)",
+    "27-06-21 / BEST BEFORE (DD/MM/YY)"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "right",
+   "perfectCopyGoesToLead": false,
+   "page": "https://commons.wikimedia.org/wiki/File:HK_TKO_Tseung_Kwan_O_Malibu_logistics_paper_box_White_Wings_%E8%87%AA%E7%99%BC%E9%BA%B5%E7%B2%89_Self_Raising_Flour_June_2021_SS2_04.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "44.jpg",
+   "printed": "21-09-2014 / 5-19:38",
+   "how": "Bottom of a condensed milk can",
+   "looks": [
+    "21-09-2014 / 5-19:39",
+    "21-09-2014 / 5-19:39"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "right",
+   "perfectCopyGoesToLead": false,
+   "page": "https://commons.wikimedia.org/wiki/File:HK_food_drink_Longevity_brand_Sweetened_Milk_Mar-2014_best_use_date_a.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "file": "46.jpg",
+   "printed": "01-10-17 / 171516 0434",
+   "how": "Milk carton",
+   "looks": [
+    "Consumiu-la preferentment / abans del / lot: / 01-10-17 / 171516 0434",
+    "Consumiu-la preferentment / abans del / lot: / 01-10-17 / 171516 0434"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "right",
+   "perfectCopyGoesToLead": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Llet_Bonpreu_Semidesnatada_02.jpg",
+   "license": "CC0"
+  },
+  {
+   "file": "47.jpg",
+   "printed": "P:13/04/2023 (10:57) / E:12/04/2024 (B:103A)",
+   "how": "Can lid",
+   "looks": [
+    "P:13/04/2023 C(C3/E/13 (10:57) / E:12/04/2024 C(C3/E/15 (B:103A)",
+    "P:13/04/2023 ( 2023/04/13 (10:57) / E:12/04/2024 ( 2024/04/12 (B:103A)"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "to the lead",
+   "perfectCopyGoesToLead": true,
+   "page": "https://commons.wikimedia.org/wiki/File:Manufacture_Date_and_Expiration_Date.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "file": "50.jpg",
+   "printed": "12.02.18",
+   "how": "Milk carton flap",
+   "looks": [
+    "12.02.18",
+    "12.02.18 / Parasta ennen / Bäst före"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "result": "right",
+   "perfectCopyGoesToLead": false,
+   "page": "https://commons.wikimedia.org/wiki/File:Parasta_ennen_2018.jpg",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}

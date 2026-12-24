@@ -1,0 +1,336 @@
+{
+ "models": [
+  "gemini-2.5-flash",
+  "gemini-3.6-flash"
+ ],
+ "totals": {
+  "pictures": 32,
+  "right": 18,
+  "to the lead": 12,
+  "wrong": 2,
+  "no answer": 0,
+  "middle wait in ms": 1619
+ },
+ "rows": [
+  {
+   "file": "1-clean-1.jpg",
+   "printed": "2225",
+   "how": "clean",
+   "looks": [
+    "2225",
+    "2225"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "1-clean-2.jpg",
+   "printed": "21262",
+   "how": "clean",
+   "looks": [
+    "21262",
+    "21262"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "1-clean-3.jpg",
+   "printed": "USE BY 10/26/2027",
+   "how": "clean",
+   "looks": [
+    "USE BY / 10/26/2027",
+    "USE BY / 10/26/2027"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "1-clean-4.jpg",
+   "printed": "0283",
+   "how": "clean",
+   "looks": [
+    "0283",
+    "0283"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "2-tilted-1.jpg",
+   "printed": "3064",
+   "how": "tilted",
+   "looks": [
+    "3064",
+    "3064"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "2-tilted-2.jpg",
+   "printed": "21338",
+   "how": "tilted",
+   "looks": [
+    "21338",
+    "21338"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "2-tilted-3.jpg",
+   "printed": "USE BY 03/25/2027",
+   "how": "tilted",
+   "looks": [
+    "USE BY / 03/25/2027",
+    "USE BY / 03/25/2027"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "2-tilted-4.jpg",
+   "printed": "0234",
+   "how": "tilted",
+   "looks": [
+    "8234",
+    "8234"
+   ],
+   "result": "wrong"
+  },
+  {
+   "file": "3-faint-1.jpg",
+   "printed": "0332",
+   "how": "faint",
+   "looks": [
+    "0332",
+    "0332"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "3-faint-2.jpg",
+   "printed": "19235",
+   "how": "faint",
+   "looks": [
+    "19235",
+    "19235"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "3-faint-3.jpg",
+   "printed": "USE BY 06/14/2027",
+   "how": "faint",
+   "looks": [
+    "USE BY / 06/14/2027",
+    "USE BY / 06/14/2027"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "3-faint-4.jpg",
+   "printed": "2068",
+   "how": "faint",
+   "looks": [
+    "2968",
+    "2868"
+   ],
+   "result": "to the lead"
+  },
+  {
+   "file": "4-missing-dots-1.jpg",
+   "printed": "0270",
+   "how": "missing dots",
+   "looks": [
+    "0273",
+    "0273"
+   ],
+   "result": "wrong"
+  },
+  {
+   "file": "4-missing-dots-2.jpg",
+   "printed": "19006",
+   "how": "missing dots",
+   "looks": [
+    "1799C",
+    "19096"
+   ],
+   "result": "to the lead"
+  },
+  {
+   "file": "4-missing-dots-3.jpg",
+   "printed": "BEST BY 04/20/2027",
+   "how": "missing dots",
+   "looks": [
+    "BEST BY / 04/28/2027",
+    "BEST BY / 04/24/2027"
+   ],
+   "result": "to the lead"
+  },
+  {
+   "file": "4-missing-dots-4.jpg",
+   "printed": "6249",
+   "how": "missing dots",
+   "looks": [
+    "C249",
+    "L249"
+   ],
+   "result": "to the lead"
+  },
+  {
+   "file": "5-pressed-no-ink-1.jpg",
+   "printed": "8292",
+   "how": "pressed, no ink",
+   "looks": [
+    "8292",
+    "8292"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "5-pressed-no-ink-2.jpg",
+   "printed": "18028",
+   "how": "pressed, no ink",
+   "looks": [
+    "18028",
+    "18028"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "5-pressed-no-ink-3.jpg",
+   "printed": "BEST BY 05/25/2026",
+   "how": "pressed, no ink",
+   "looks": [
+    "BEST BY / 05/25/2026",
+    "BEST BY / 05/25/2026"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "5-pressed-no-ink-4.jpg",
+   "printed": "7186",
+   "how": "pressed, no ink",
+   "looks": [
+    "7186",
+    "7186"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "6-blurred-1.jpg",
+   "printed": "0163",
+   "how": "blurred",
+   "looks": [
+    "0163",
+    "0163"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "6-blurred-2.jpg",
+   "printed": "25054",
+   "how": "blurred",
+   "looks": [
+    "25054",
+    "25054"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "6-blurred-3.jpg",
+   "printed": "USE BY 08/26/2028",
+   "how": "blurred",
+   "looks": [
+    "USE BY / 08/26/2020",
+    "USE BY / 08/26/2028"
+   ],
+   "result": "to the lead"
+  },
+  {
+   "file": "6-blurred-4.jpg",
+   "printed": "7224",
+   "how": "blurred",
+   "looks": [
+    "7224",
+    "????"
+   ],
+   "result": "to the lead"
+  },
+  {
+   "file": "7-glare-1.jpg",
+   "printed": "2288",
+   "how": "glare",
+   "looks": [
+    "",
+    "???88"
+   ],
+   "result": "to the lead"
+  },
+  {
+   "file": "7-glare-2.jpg",
+   "printed": "20118",
+   "how": "glare",
+   "looks": [
+    "",
+    "18"
+   ],
+   "result": "to the lead"
+  },
+  {
+   "file": "7-glare-3.jpg",
+   "printed": "USE BY 09/18/2028",
+   "how": "glare",
+   "looks": [
+    "USE / 09/16/28",
+    "USE / 09/16/??28"
+   ],
+   "result": "to the lead"
+  },
+  {
+   "file": "7-glare-4.jpg",
+   "printed": "1031",
+   "how": "glare",
+   "looks": [
+    "",
+    ""
+   ],
+   "result": "to the lead"
+  },
+  {
+   "file": "8-smudged-1.jpg",
+   "printed": "6295",
+   "how": "smudged",
+   "looks": [
+    "6?9??",
+    "6?95"
+   ],
+   "result": "to the lead"
+  },
+  {
+   "file": "8-smudged-2.jpg",
+   "printed": "20200",
+   "how": "smudged",
+   "looks": [
+    "2?288",
+    "23299"
+   ],
+   "result": "to the lead"
+  },
+  {
+   "file": "8-smudged-3.jpg",
+   "printed": "USE BY 09/18/2027",
+   "how": "smudged",
+   "looks": [
+    "USE BY / 09/18/2027",
+    "USE BY / 09/18/2027"
+   ],
+   "result": "right"
+  },
+  {
+   "file": "8-smudged-4.jpg",
+   "printed": "3135",
+   "how": "smudged",
+   "looks": [
+    "3135",
+    "3135"
+   ],
+   "result": "right"
+  }
+ ]
+}
