@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 
 const all = codes.totals.all, kept = codes.totals.heldOut;
 const dated = (t: typeof all) => t.codes - t["to the lead"];
+const twoDates = photos.rows.filter((r) => r.datesOnScreen.length > 1).length;
 const SHORT: Record<string, string> = {
   right: "right",
   "right by the digits, source is a day off": "right, the source is a day off",
@@ -73,6 +74,7 @@ export default function HowOftenWrong() {
         <details>
           <summary>Why {photos.totals["to the lead"]} went to the lead</summary>
           <p>Each model copied the printed date correctly on {photos.totals["first look copied the date"]} of {photos.totals.pictures}. For {photos.totals["a perfect copy would also go to the lead"]} photos even a perfect copy goes to the lead, because the pack shows two dates with no words or a format the decoder does not take.</p>
+          <p>For {twoDates} of the {photos.totals.right} right ones the pack does not say if the day or the month comes first. The screen shows both dates.</p>
         </details>
         <details>
           <summary>Every photo and what it got</summary>
@@ -83,7 +85,7 @@ export default function HowOftenWrong() {
                 <tr key={r.file}>
                   <td><b>{r.printed}</b><small><a href={r.page} target="_blank" rel="noopener noreferrer">{r.how}</a>, {r.license}</small></td>
                   <td>{r.looks[0]}<small>{r.looks[1]}</small></td>
-                  <td>{r.result}</td>
+                  <td>{r.result}{r.datesOnScreen.length > 0 && <small>{r.datesOnScreen.join(" or ")}</small>}</td>
                 </tr>
               ))}
             </tbody>

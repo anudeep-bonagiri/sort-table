@@ -224,7 +224,7 @@ a.source { display: block; padding: 0.6rem 0 0.2rem; font-size: 0.92rem; }
 .own .score { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem 1.6rem; margin: 0 0 0.9rem; padding: 0; }
 .score li { display: flex; align-items: baseline; gap: 0.45rem; }
 .score b { font: 800 2.2rem/1 var(--mono); font-stretch: 75%; }
-.proof summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+.proof summary { cursor: pointer; font-weight: 700; padding: 0.65rem 0; }
 .proof table { width: 100%; border-collapse: collapse; font-size: 0.9rem; table-layout: fixed; }
 .proof th { text-align: left; }
 .proof th, .proof td { padding: 0.45rem 0.5rem 0.45rem 0; border-top: 2px solid var(--ink); vertical-align: top; overflow-wrap: anywhere; }

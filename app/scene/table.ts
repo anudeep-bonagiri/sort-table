@@ -255,7 +255,8 @@ export class Table {
       };
     } else {
       const R = Math.max(70, Math.min(H * 0.15, W * 0.11));
-      const cy = H * 0.45;
+      // On a short laptop screen the can moves up, so the reason and the chart line stay clear of it.
+      const cy = Math.min(H * 0.45, H - 284 - R);
       const rb = Math.min(H * 0.19, W * 0.14);
       st.setProperty("--gap", "26px");
       L = {

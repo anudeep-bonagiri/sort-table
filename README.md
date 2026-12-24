@@ -1,31 +1,51 @@
 # Sort Table
 
-For food pantry volunteers: enter the date stamp on a donated item and get keep, check, toss or ask the lead, with the chart line that decided it.
+For food pantry volunteers: photograph or type the date stamp on a donated item and get keep, check, toss or ask the lead, with the chart line that decided it.
 
-Pantry volunteers bin good food because date stamps are hard to read and "best by" gets treated as "expired". Sort Table works out the real date from the stamp, including day-of-year codes like `4193`, and applies a published food bank shelf-life chart.
+Live: https://anudeepb.tech/hackathon/forgehacks
 
-## What runs today
+A can says `4193`. A volunteer does not know what that means, so a good can goes in the bin. It means year 4, day 193: packed July 11, 2024. The Arkansas Foodbank chart allows 3 years for that kind of can.
 
-- **The date decoder.** Plain TypeScript, no AI. It returns every date a stamp could mean and never guesses. The rules are in [docs/DECODER_SPEC.md](docs/DECODER_SPEC.md).
-- **The verdict.** One chart line plus the decoded dates gives KEEP, CHECK, TOSS or ASK THE LEAD. If a stamp could mean two dates with different answers, it goes to the lead.
-- **One published chart.** [charts/arkansas-foodbank.json](charts/arkansas-foodbank.json) is copied line by line from the [Arkansas Foodbank donation guidelines](https://arkansasfoodbank.org/wp-content/uploads/2025/07/Donation-Guidelines-Arkansas-Foodbank-7.25.pdf). Charts are data files, so adding one needs no code change.
-- **One screen.** Five typed example stamps to sort, then a form: type the stamp, pick the food type, see what was read, what code worked out and which chart line applied.
-- **Possible recall lookup.** Brand and product words are searched in openFDA food enforcement data. That data is updated weekly, so the screen only ever says "possible match" or "no match in this data". It never says an item is clear.
-- **A printout for people with no phone.** `/print` makes two pages from the same chart file. One is a sheet for the sort table with the oldest best by date to keep this week for each food. The other is a shelf sign in English and Spanish, so the family who takes the food home does not bin it over the date. A test checks that sheet and screen agree for every print day over four years. The Spanish has not been checked by a native speaker yet.
-- **A tally** of items kept past their printed date, stored on the phone.
-- **The photo read, on the server only.** `POST /api/read` takes one photo, asks Gemini to copy the stamp twice and gives back a stamp only when both reads match. Gemini copies text. It decides nothing. The code is in [lib/reader.ts](lib/reader.ts).
+![The can says 4193. It gets binned, then the table works out the date and the chart keeps it](docs/media/sort.gif)
 
-## Why the printout
+This file describes only what runs today.
 
-Keeping a can at the sort table is half the job. In a January 2025 Harris Poll of 2,069 US adults, [88% said they discard food near or past the label date at least occasionally](https://refed.org/articles/confusion-over-food-date-labels-has-grown-according-to-new-national-survey). In a study of 105 food pantries, [volunteers who knew the food was fine still held it back](https://www.ksl.com/article/37827238), because they did not want clients to feel like second-class citizens. Paper covers the dates a person can read. The phone is for the stamps they cannot.
+## The AI copies, the code decides
 
-## Not built yet
+![Two AI models read a drawn can. They match and it says keep. With glare on the stamp both write a question mark and it says ask the lead](docs/media/photo.gif)
 
-- A photo button on the page. The stamp is typed by hand for now.
-- Any measure of how well Gemini reads stamps. No real stamp photo has been read in this project yet, so [docs/PROOF.md](docs/PROOF.md) has no Gemini run. `spike/gemini.mjs` is the test that decides whether the photo read is good enough to use.
-- A second chart, a shared tally and a proof page with measured read accuracy.
+1. The photo goes to two different Gemini models, `gemini-2.5-flash` and `gemini-3.6-flash`. Each copies every printed line, writes `?` for any character it cannot see, and picks the food's line from the chart. It may only pick a line that exists.
+2. [`pickStamp`](lib/stamp.ts) picks the line that counts. A best by date wins over a lot code. One `?` stops everything.
+3. [`compare`](lib/reader.ts) checks that the two looks match. If they do not, the item goes to the lead.
+4. [`decodeStamp`](lib/decode.ts) returns every date the stamp could mean. It is plain code with no AI and no network.
+5. [`judge`](lib/verdict.ts) applies one line of a published food bank chart. If two possible dates give two answers, it says ask the lead.
 
-Sort Table says what the named chart allows. It does not say food is safe.
+The rules are written down in [docs/DECODER_SPEC.md](docs/DECODER_SPEC.md).
+
+## How often is it wrong?
+
+- **136 date codes from 113 makers**, each published with its meaning, mostly in FDA recall notices: 69 right, 65 sent to the lead, 2 wrong. 87 of them were kept back while the decoder was improved. It gave a date for 46 of those and got none wrong.
+- **20 photos of real packages**, taken by strangers and shared on Wikimedia Commons: 11 right, 9 sent to the lead, 0 wrong. It is a small test, mostly packs from outside the US, with no day-of-year code in it.
+
+Every code and photo is on the page [/how-often-wrong](https://anudeepb.tech/hackathon/forgehacks/how-often-wrong). How the tests were made, and what they do not show, is in [docs/PROOF.md](docs/PROOF.md).
+
+## What else is on the page
+
+- **Five typed example items** to sort by hand. They are examples and never count in the tally.
+- **Possible recall lookup.** Brand and product words are searched in openFDA food enforcement data, which is updated weekly. The screen only says "possible match" or "no match in this data". It never says an item is clear.
+- **A printout for people with no phone.** `/print` makes two pages from the same chart. One is a sheet for the sort table with the oldest best by date to keep this week. The other is a shelf sign in English and Spanish, so the family who takes the food home keeps it too. A native speaker has not checked the Spanish yet.
+- **A tally** of items kept past their printed date, counted on the phone.
+
+The chart is [charts/arkansas-foodbank.json](charts/arkansas-foodbank.json), copied line by line from the [Arkansas Foodbank donation guidelines](https://arkansasfoodbank.org/wp-content/uploads/2025/07/Donation-Guidelines-Arkansas-Foodbank-7.25.pdf). A chart is a data file, so another food bank's chart needs no code change.
+
+## Not done yet
+
+- No pantry has used it yet.
+- No test on photos of US cans with day-of-year codes.
+- Codes with letters in them mostly go to the lead. Each maker has its own.
+- Only one chart, and the tally is not shared between phones.
+
+Sort Table says what the named chart allows. It does not say food is safe, and it does not look at dents or rust.
 
 ## Run it
 
@@ -33,38 +53,27 @@ Needs Node 24. No key and no account are needed for these steps.
 
 ```sh
 npm install
-npm test          # decoder, verdict and reader tests, no network
-npm run dev       # the screen at http://localhost:3000
+npm test          # decoder, verdict, reader and printout tests, no network
+npm run measure   # the decoder on the 136 published codes
+npm run dev       # the page at http://localhost:3000
 ```
 
-Open `http://localhost:3000/?stamp=4193&food=can-low-acid`. Scroll to "Your own stamp". It shows KEEP for a low-acid can stamped `4193`, with the date the code worked out and the chart line.
+Open `http://localhost:3000/?stamp=4193&food=can-low-acid` for the typed path.
 
-## With no key
+## Turn on the photo read
 
-Everything above works with no key. The page says "Photo read: not connected", and `POST /api/read` answers HTTP 503 with the same words. Nothing is faked.
-
-## Add a Gemini key (optional)
-
-The key only turns on the server photo read.
+The photo button shows only when the server has a Gemini key. With no key it is left out, and `POST /api/read` answers HTTP 503 and says it is not connected.
 
 1. Make a key in [Google AI Studio](https://aistudio.google.com/apikey).
-2. Copy `.env.example` to `.env.local` in the project folder.
-3. In `.env.local`, put the key after `GEMINI_API_KEY=`. This file is ignored by git.
-4. Stop `npm run dev` and start it again.
+2. Copy `.env.example` to `.env.local` and put the key after `GEMINI_API_KEY=`. Git ignores this file.
+3. Start `npm run dev` again.
 
-The line on the page changes from "Photo read: not connected" to say the key is set. To send a photo to the route:
-
-```sh
-curl -F "photo=@can.jpg" http://localhost:3000/api/read
-```
-
-Each photo is two Gemini calls. Set `GEMINI_MODEL` in `.env.local` to use a model other than `gemini-2.5-flash`.
-
-## Other commands
+Each photo is two Gemini calls. One visitor gets 20 photos in 10 minutes. `GEMINI_MODEL` and `GEMINI_MODEL_2` swap the models.
 
 ```sh
-npm run spike:openfda   # one live openFDA lookup, no key
-npm run spike:gemini    # photo read test, needs GEMINI_API_KEY in .env.local and photos in spike/photos/
+npm run photos spike/photos   # tests the read on your own photos, see spike/photos/README.md
 ```
 
-Live runs are recorded in [docs/PROOF.md](docs/PROOF.md).
+## Who made what
+
+One student made this, alone, during the ForgeHacks week. I built it with Claude Code, an AI coding assistant, from my own idea and choices. The parts made by others: Next.js, React, matter-js, the open fonts Martian Mono and Atkinson Hyperlegible, the openFDA data, the Arkansas Foodbank chart and the Wikimedia Commons photos linked in [measure/real-photos.json](measure/real-photos.json).

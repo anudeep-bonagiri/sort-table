@@ -59,3 +59,94 @@ Exit 0 in 0 s
 ℹ todo 0
 ℹ duration_ms 86.751833
 ```
+
+## 2026-12-24 14:32 PASS command: `node measure/run.mjs`
+Commit: cf1bd85
+Exit 0 in 0 s
+```
+{
+  practice: {
+    codes: 49,
+    makers: 43,
+    right: 20,
+    'right by the digits, source is a day off': 1,
+    'right, with another possible date': 2,
+    'to the lead': 24,
+    wrong: 2
+  },
+  heldOut: {
+    codes: 87,
+    makers: 70,
+    right: 32,
+    'right by the digits, source is a day off': 5,
+    'right, with another possible date': 9,
+    'to the lead': 41,
+    wrong: 0
+  },
+  all: {
+    codes: 136,
+    makers: 113,
+    right: 52,
+    'right by the digits, source is a day off': 6,
+    'right, with another possible date': 11,
+    'to the lead': 65,
+    wrong: 2
+  }
+}
+```
+
+## 2026-12-24 14:32 PASS command: `node measure/photos.mjs measure/real-photos`
+Commit: cf1bd85
+Exit 0 in 7 s
+```
+to the lead  01.jpg                       printed "2011.12.5"                  looks "2011.12.5" and "賞味期限 2011.12.5"
+to the lead  03.jpg                       printed "A.04.09.2022. / B.05.09.2022." looks "A.04.09.2022 / B.05.09.2022" and "A.04.09.2022. / B.05.09.2022."
+to the lead  06.jpg                       printed "12 2009 L7338B2002 020570"  looks "12 2009 L733882002 020570" and "12 2009 L7338B2002 020570"
+right        08.jpg                       printed "10/05/20 / L9132GH009 13:53 / 3" looks "10/05/20 / L9182GH009 13:59" and "10/05/20 / L9132GH009 13:53"
+to the lead  10.jpg                       printed "12.01.2020 1."              looks "12.01.2020 1." and "12.01.2020 1."
+right        12.jpg                       printed "01.08.26 2. / 15.08.26"     looks "01.08.26 2. / 15.08.26" and "01.08.26 2. / 15.08.26"
+to the lead  14.jpg                       printed "11.04.21."                  looks "11.04.GT." and "11.04.GT."
+right        17.jpg                       printed "01.12.25 A / 01.06.27"      looks "01.12.25 A / 01.06.27" and "01.12.25 A / 01.06.27"
+right        20.jpg                       printed "B/N: OKNI 32 / MFD:12/07/2022 / EXP:11/07/2024" looks "B/N: OKNI 32 / MFD: 12/07/2022 / EXP: 11/07/2024" and "B/N: OKNI 32 / MFD: 12/07/2022 / EXP: 11/07/2024"
+to the lead  25.jpg                       printed "Exp. 03.08.2025/ 4723"      looks "Exp. 03.08.2025/ 47'23" and "Exp. 03.08.2025/ 47'23"
+right        28.jpg                       printed "04/07/2024 / 40668661B1 / 11:02" looks "04/07/2024 / 40668661B1 / 11:02" and "04/07/2024 / 40668661B1 / 11:02"
+right        30.jpg                       printed "22/11/2024 07:42"           looks "22/11/2024 07:42" and "22/11/2024 07:42"
+to the lead  32.jpg                       printed "29/01/2023 02:48 / 29/07/2025 00240" looks "29/01/2023 D02:48 / 29/07/2025 n.900240" and "29/01/2023 D02:48 / 29/07/2025 n. 500240"
+to the lead  35.jpg                       printed "03 2022 / 03 2025"          looks "03 2022 / 03 2025" and "03 2022 / 03 2025"
+right        38.jpg                       printed "13/12/2014"                 looks "13/12/2014" and "13/12/2014 / Best before: (D/M/Y): / 此日期前最佳 (日 / 月 / 年):"
+right        40.jpg                       printed "27-06-21"                   looks "27-06-21 / BEST BEFORE (DD/MM/YY)" and "27-06-21 / BEST BEFORE (DD/MM/YY)"
+right        44.jpg                       printed "21-09-2014 / 5-19:38"       looks "21-09-2014 / 5-19:39" and "21-09-2014 / 5-19:39"
+right        46.jpg                       printed "01-10-17 / 171516 0434"     looks "Consumiu-la preferentment / abans del / lot: / 01-10-17 / 171516 0434" and "Consumiu-la preferentment / abans del / lot: / 01-10-17 / 171516 0434"
+to the lead  47.jpg                       printed "P:13/04/2023 (10:57) / E:12/04/2024 (B:103A)" looks "P:13/04/2023 C(C3/E/13 (10:57) / E:12/04/2024 C(C3/E/15 (B:103A)" and "P:13/04/2023 (??/??/?? (10:57) / E:12/04/2024 (??/??/?? (B:103A)"
+right        50.jpg                       printed "12.02.18"                   looks "12.02.18" and "12.02.18 / Parasta ennen / Bäst före"
+gemini-2.5-flash and gemini-3.6-flash {
+  pictures: 20,
+  right: 11,
+  'to the lead': 9,
+  wrong: 0,
+  'no answer': 0,
+  'first look copied the date': 19,
+  'second look copied the date': 19,
+  'a perfect copy would also go to the lead': 7,
+  'middle wait in ms': 1281
+}
+```
+
+## 2026-12-24 How the two tests were made, and what they do not show
+
+**136 published date codes.** `measure/codes.json` holds 120 codes from FDA recall filings (openFDA, file of 2026-12-23), where the company explains its own code or prints it beside the date, and 16 from maker, food bank and extension pages. Every row has the words the meaning came from and a link. Each code is decoded as of the day its source was published. A hash of the maker's name put 49 codes in a practice half and 87 in a held out half before any code was decoded.
+
+- Before any change, the decoder gave a date for 38 of the 87 held out codes, with 0 wrong.
+- The practice half then showed three gaps: "Best By Date" as words, month names joined by dashes or slashes, and 5 digit codes with a space or dash. Those were fixed. The held out half was run once after that: a date for 46 of 87, 0 wrong, 41 to the lead.
+- Both wrong dates are in the practice half, from makers who use 4 digits as month, day, year (Bush Brothers) or year, month, day (Napoleon). They are still wrong. The screen now warns about the Bush Brothers order.
+- In 6 of the 136, the source's own date is one day off its own day number. Example: Neil Jones Food Company reads day 248 of 2020 as September 5. 2020 was a leap year, so it is September 4. These 6 are counted as right.
+- For 11 more, the right date is shown beside a second date the digits also fit.
+- One code (Torn & Glasser 3402) was a best by date written as a day number. The decoder got the date right and called it a pack date.
+- Not a blind test: the same hands collected both halves and wrote the fixes, so the held out codes had been seen, though not run. The codes come from recalls, so they are not a fair sample of a pantry shelf.
+
+**20 photos of real packages.** They come from Wikimedia Commons, taken by people who have nothing to do with this project. Links and licenses are in `measure/real-photos.json`. The true text was read off each photo before the run by the coding assistant, and a person has not rechecked it yet. "Right" means the screen shows the same dates a perfect copy of the pack would give. The set was run twice with the same totals both times: 11 right, 9 to the lead, 0 wrong. Most packs are from outside the US and none has a day-of-year code. It is a small test.
+
+**64 drawings, not photos.** `measure/draw.cjs` draws can lids with made-up stamps, from clean to badly smudged. They were used to choose how the photo read works. They say nothing about real cans.
+
+- The first version asked one model (gemini-2.5-flash) the same thing twice. On the 32 practice drawings both looks gave the same wrong text 9 times. Two matching looks from one model did not mean the text was right.
+- The reader now lets a model write "?" for a character it cannot see, and uses two different models. Scored on the date shown: on the practice drawings two models gave 1 wrong date and one model twice gave 5. On 32 fresh drawings it was 2 against 3. So the second model helps a little, and it does not catch everything. That is why the screen shows the photo beside the read and asks if they match.

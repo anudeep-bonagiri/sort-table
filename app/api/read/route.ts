@@ -15,7 +15,7 @@ const say = (status: number, error: string) => Response.json({ error }, { status
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
 
-// GET says only whether a key is set, so the page can say "not connected". It never sends the key and makes no Gemini call.
+// GET says only whether a key is set, so the page knows whether to draw the photo button. It never sends the key and makes no Gemini call.
 export function GET() {
   return Response.json({ connected: connected() });
 }

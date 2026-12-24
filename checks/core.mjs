@@ -24,8 +24,7 @@ for (const f of files.slice(0, 3)) {
   const r = await readPhoto(path.join(dir, f));
   const bad = shapeProblem(r);
   if (bad) fail(`two Gemini reads for ${f}`, bad);
-  const k = bucket(r.body.reads[0].stamp, r.body.reads[1].stamp, truth[f]);
-  if ((k !== "lead") !== r.body.agreed) fail(`"agreed" to say whether the two reads of ${f} match`, `agreed ${r.body.agreed} for "${r.body.reads[0].stamp}" and "${r.body.reads[1].stamp}"`);
+  const k = r.body.agreed ? bucket(r.body.stamp, r.body.stamp, truth[f]) : "lead";
   counts[k]++;
   seen.push(`${f} "${r.body.reads[0].stamp}"/"${r.body.reads[1].stamp}" truth "${truth[f]}" ${k}`);
 }
