@@ -15,7 +15,7 @@ codes.forEach((c, i) => {
   if (now !== rec.rows[i].dates.join()) fail(`results.json to match the decoder for ${c.maker} ${c.stamp}; run node measure/run.mjs --write`, `${rec.rows[i].dates} recorded, ${now} now`);
 });
 const n = (rows, k) => rows.filter((r) => r.result === k).length;
-for (const k of ["to the lead", "wrong"]) {
+for (const k of ["right", "right, with more than one date", "to the lead", "wrong"]) {
   if (n(rec.rows, k) !== rec.totals.all[k]) fail(`${rec.totals.all[k]} codes "${k}"`, `${n(rec.rows, k)}`);
   if (n(photos.rows, k) !== photos.totals[k]) fail(`${photos.totals[k]} photos "${k}"`, `${n(photos.rows, k)}`);
 }
@@ -25,7 +25,8 @@ const page = await b.newPage({ viewport: { width: 390, height: 844 } });
 await page.goto(`${base()}/how-often-wrong`, { waitUntil: "networkidle", timeout: 30000 });
 const shown = (await page.locator(".score b").allInnerTexts()).join(" ");
 await b.close();
-const a = rec.totals.all, p = photos.totals;
-const want = [a.codes - a["to the lead"] - a.wrong, a["to the lead"], a.wrong, p.right, p["to the lead"], p.wrong].join(" ");
+const a = rec.totals.all, p = photos.totals, t = rec.totals.asToday, more = "right, with more than one date";
+if (t.KEEP.tooOld) fail("no code that is too old to come out as KEEP today", `${t.KEEP.tooOld}`);
+const want = [a.right, a[more], a["right by the digits, source is a day off"], a["to the lead"], a.wrong, t.KEEP.codes, t["asks first"].codes, p.right, p[more], p["to the lead"], p.wrong].join(" ");
 if (shown !== want) fail(`the page to show ${want}`, shown);
 pass(`${a.codes} codes and ${p.pictures} photos recounted, the page shows ${want}`);

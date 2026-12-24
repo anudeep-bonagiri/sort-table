@@ -5,11 +5,14 @@
  ],
  "totals": {
   "pictures": 32,
-  "right": 18,
+  "right": 12,
+  "right, with more than one date": 6,
   "to the lead": 12,
   "wrong": 2,
   "no answer": 0,
-  "middle wait in ms": 1619
+  "first look copied the date": 19,
+  "second look copied the date": 19,
+  "a perfect copy would also go to the lead": 0
  },
  "rows": [
   {
@@ -20,7 +23,17 @@
     "2225",
     "2225"
    ],
-   "result": "right"
+   "result": "right, with more than one date",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2022-08-13",
+    "2025-08-10"
+   ]
   },
   {
    "file": "1-clean-2.jpg",
@@ -30,7 +43,16 @@
     "21262",
     "21262"
    ],
-   "result": "right"
+   "result": "right",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2021-09-19"
+   ]
   },
   {
    "file": "1-clean-3.jpg",
@@ -40,7 +62,16 @@
     "USE BY / 10/26/2027",
     "USE BY / 10/26/2027"
    ],
-   "result": "right"
+   "result": "right",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2027-10-26"
+   ]
   },
   {
    "file": "1-clean-4.jpg",
@@ -50,7 +81,17 @@
     "0283",
     "0283"
    ],
-   "result": "right"
+   "result": "right, with more than one date",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2020-10-09",
+    "2023-01-28"
+   ]
   },
   {
    "file": "2-tilted-1.jpg",
@@ -60,7 +101,17 @@
     "3064",
     "3064"
    ],
-   "result": "right"
+   "result": "right, with more than one date",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2023-03-05",
+    "2024-11-01"
+   ]
   },
   {
    "file": "2-tilted-2.jpg",
@@ -70,7 +121,16 @@
     "21338",
     "21338"
    ],
-   "result": "right"
+   "result": "right",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2021-12-04"
+   ]
   },
   {
    "file": "2-tilted-3.jpg",
@@ -80,7 +140,16 @@
     "USE BY / 03/25/2027",
     "USE BY / 03/25/2027"
    ],
-   "result": "right"
+   "result": "right",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2027-03-25"
+   ]
   },
   {
    "file": "2-tilted-4.jpg",
@@ -90,7 +159,16 @@
     "8234",
     "8234"
    ],
-   "result": "wrong"
+   "result": "wrong",
+   "copied": [
+    false,
+    false
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2018-08-22"
+   ]
   },
   {
    "file": "3-faint-1.jpg",
@@ -100,7 +178,17 @@
     "0332",
     "0332"
    ],
-   "result": "right"
+   "result": "right, with more than one date",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2020-11-27",
+    "2022-02-02"
+   ]
   },
   {
    "file": "3-faint-2.jpg",
@@ -110,7 +198,16 @@
     "19235",
     "19235"
    ],
-   "result": "right"
+   "result": "right",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2019-08-23"
+   ]
   },
   {
    "file": "3-faint-3.jpg",
@@ -120,7 +217,16 @@
     "USE BY / 06/14/2027",
     "USE BY / 06/14/2027"
    ],
-   "result": "right"
+   "result": "right",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2027-06-14"
+   ]
   },
   {
    "file": "3-faint-4.jpg",
@@ -130,7 +236,14 @@
     "2968",
     "2868"
    ],
-   "result": "to the lead"
+   "result": "to the lead",
+   "copied": [
+    false,
+    false
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": []
   },
   {
    "file": "4-missing-dots-1.jpg",
@@ -140,7 +253,17 @@
     "0273",
     "0273"
    ],
-   "result": "wrong"
+   "result": "wrong",
+   "copied": [
+    false,
+    false
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2020-09-29",
+    "2023-01-27"
+   ]
   },
   {
    "file": "4-missing-dots-2.jpg",
@@ -150,7 +273,14 @@
     "1799C",
     "19096"
    ],
-   "result": "to the lead"
+   "result": "to the lead",
+   "copied": [
+    false,
+    false
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": []
   },
   {
    "file": "4-missing-dots-3.jpg",
@@ -160,7 +290,14 @@
     "BEST BY / 04/28/2027",
     "BEST BY / 04/24/2027"
    ],
-   "result": "to the lead"
+   "result": "to the lead",
+   "copied": [
+    false,
+    false
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": []
   },
   {
    "file": "4-missing-dots-4.jpg",
@@ -170,7 +307,14 @@
     "C249",
     "L249"
    ],
-   "result": "to the lead"
+   "result": "to the lead",
+   "copied": [
+    false,
+    false
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": []
   },
   {
    "file": "5-pressed-no-ink-1.jpg",
@@ -180,7 +324,16 @@
     "8292",
     "8292"
    ],
-   "result": "right"
+   "result": "right",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2018-10-19"
+   ]
   },
   {
    "file": "5-pressed-no-ink-2.jpg",
@@ -190,7 +343,16 @@
     "18028",
     "18028"
    ],
-   "result": "right"
+   "result": "right",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2018-01-28"
+   ]
   },
   {
    "file": "5-pressed-no-ink-3.jpg",
@@ -200,7 +362,16 @@
     "BEST BY / 05/25/2026",
     "BEST BY / 05/25/2026"
    ],
-   "result": "right"
+   "result": "right",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2026-05-25"
+   ]
   },
   {
    "file": "5-pressed-no-ink-4.jpg",
@@ -210,7 +381,16 @@
     "7186",
     "7186"
    ],
-   "result": "right"
+   "result": "right",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2017-07-05"
+   ]
   },
   {
    "file": "6-blurred-1.jpg",
@@ -220,7 +400,17 @@
     "0163",
     "0163"
    ],
-   "result": "right"
+   "result": "right, with more than one date",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2020-06-11",
+    "2023-01-16"
+   ]
   },
   {
    "file": "6-blurred-2.jpg",
@@ -230,7 +420,16 @@
     "25054",
     "25054"
    ],
-   "result": "right"
+   "result": "right",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2025-02-23"
+   ]
   },
   {
    "file": "6-blurred-3.jpg",
@@ -240,7 +439,14 @@
     "USE BY / 08/26/2020",
     "USE BY / 08/26/2028"
    ],
-   "result": "to the lead"
+   "result": "to the lead",
+   "copied": [
+    false,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": []
   },
   {
    "file": "6-blurred-4.jpg",
@@ -250,7 +456,14 @@
     "7224",
     "????"
    ],
-   "result": "to the lead"
+   "result": "to the lead",
+   "copied": [
+    true,
+    false
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": []
   },
   {
    "file": "7-glare-1.jpg",
@@ -260,7 +473,14 @@
     "",
     "???88"
    ],
-   "result": "to the lead"
+   "result": "to the lead",
+   "copied": [
+    false,
+    false
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": []
   },
   {
    "file": "7-glare-2.jpg",
@@ -270,7 +490,14 @@
     "",
     "18"
    ],
-   "result": "to the lead"
+   "result": "to the lead",
+   "copied": [
+    false,
+    false
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": []
   },
   {
    "file": "7-glare-3.jpg",
@@ -280,7 +507,14 @@
     "USE / 09/16/28",
     "USE / 09/16/??28"
    ],
-   "result": "to the lead"
+   "result": "to the lead",
+   "copied": [
+    false,
+    false
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": []
   },
   {
    "file": "7-glare-4.jpg",
@@ -290,7 +524,14 @@
     "",
     ""
    ],
-   "result": "to the lead"
+   "result": "to the lead",
+   "copied": [
+    false,
+    false
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": []
   },
   {
    "file": "8-smudged-1.jpg",
@@ -300,7 +541,14 @@
     "6?9??",
     "6?95"
    ],
-   "result": "to the lead"
+   "result": "to the lead",
+   "copied": [
+    false,
+    false
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": []
   },
   {
    "file": "8-smudged-2.jpg",
@@ -310,7 +558,14 @@
     "2?288",
     "23299"
    ],
-   "result": "to the lead"
+   "result": "to the lead",
+   "copied": [
+    false,
+    false
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": []
   },
   {
    "file": "8-smudged-3.jpg",
@@ -320,7 +575,16 @@
     "USE BY / 09/18/2027",
     "USE BY / 09/18/2027"
    ],
-   "result": "right"
+   "result": "right",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2027-09-18"
+   ]
   },
   {
    "file": "8-smudged-4.jpg",
@@ -330,7 +594,17 @@
     "3135",
     "3135"
    ],
-   "result": "right"
+   "result": "right, with more than one date",
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2023-05-15",
+    "2025-11-09"
+   ]
   }
  ]
 }
