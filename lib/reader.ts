@@ -1,5 +1,5 @@
 // The only place the app talks to Gemini. It copies what is printed and picks a chart line from a fixed list. It decides nothing.
-// Two different models look at each photo. Code uses the stamp only when both looks match.
+// Two different models look at each photo. Code uses the stamp only when both looks give the same date.
 // Why two models: asking one model the same thing twice mostly repeats its mistake. The test is in measure/ and docs/PROOF.md.
 import { decodeStamp } from "./decode.ts";
 import { pickStamp, UNREADABLE } from "./stamp.ts";

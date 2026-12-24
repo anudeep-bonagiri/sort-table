@@ -7,7 +7,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://anudeepb.tech"),
   title: "Sort Table",
-  description: "For food pantry volunteers: keep, check or toss, with the chart line that decided it.",
+  description: "For food pantry volunteers: keep, check, toss or ask the lead, with the reason under it.",
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#17663B" };
 

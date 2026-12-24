@@ -14,10 +14,10 @@ try {
 
   const sample = page.locator("[data-sample]").first();
   if (!(await sample.count())) await done(fail, "a sample photo to tap on the page (data-sample)", `none. Page says "${(await page.locator(".strip .photo").innerText().catch(() => "")).trim()}"`);
-  const answer = page.waitForResponse((r) => r.url().includes("/api/read") && r.request().method() === "POST", { timeout: 60000 }).catch(() => null);
+  const reply = page.waitForResponse((r) => r.url().includes("/api/read") && r.request().method() === "POST", { timeout: 60000 }).catch(() => null);
   await sample.scrollIntoViewIfNeeded();
   await sample.click();
-  const res = await answer;
+  const res = await reply;
   if (!res || res.status() !== 200) await done(fail, "the tap to send the photo to /api/read and get HTTP 200", res ? `HTTP ${res.status()}` : "no request in 60 s");
   const read = await res.json();
   if (!read.agreed) await done(fail, "the two reads of the first sample to agree", JSON.stringify(read.reads));

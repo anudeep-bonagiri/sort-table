@@ -66,6 +66,9 @@ export function bucket(read1, read2, truth) {
 export async function answer(page) {
   for (const name of ["Yes, both are right", "No"]) {
     const b = page.getByRole("button", { name, exact: true });
-    if (await b.waitFor({ timeout: 2500 }).then(() => true, () => false)) await b.click();
+    if (await b.waitFor({ timeout: 2500 }).then(() => true, () => false)) {
+      await page.waitForTimeout(800); // the page ignores a tap that comes too soon after the question appears
+      await b.click();
+    }
   }
 }

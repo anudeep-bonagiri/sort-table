@@ -175,3 +175,31 @@ The 20 photos: right with one date 5 before, 3 now. Right beside other dates 6 b
 The drawings: two models agreed on a wrong number in 2 of 32 fresh drawings, before and now.
 
 The AI also picks the food line. The saved replies do not hold that pick, so it has no score. The page makes a person confirm it.
+
+## 2026-12-24 Trying to get a wrong KEEP
+
+After the new rules were in, about 15 minutes went into breaking them. Each hole found has a test in `lib/decide.test.ts` or `lib/traps.test.ts`.
+
+Broke it, now fixed:
+
+- `BEST BY 24/01/12` said KEEP for January 12, 2024. Day first it is January 24, 2012. Readings 11 to 16 years old were being dropped. Now they bring up the question.
+- A photo of a pack with an old date in a format the decoder cannot read, beside a newer code: 182 of 7,260 made-up packs said KEEP. Now 0 do. The packs are in `lib/traps.test.ts`.
+- `USE BY 05012027` was only read as May 1. Day first it is January 5.
+- A misspelled brand cleared baby food. The open baby food recalls are now listed by name first.
+- "Baby food" as product words hid the ByHeart recall. "By Heart", "Campbells" and "Häagen-Dazs" could miss theirs. Product words no longer narrow the search, and other spellings are tried.
+- Answer "no, it is not old", then type the same code for a second can: the old answer still counted.
+- A double tap on "Yes, both are right" could also answer the next question.
+- A phone with the wrong date, and a page left open past midnight.
+- Bare 6 or 8 digits, and a best by date nine years ahead.
+
+Held:
+
+- 130,876 date strings in 32 formats, for 8 foods and 6 kinds of wording. The only KEEPs left with a worse reading are in orders no maker in the test uses, such as year, day, month, or month, year, day.
+- Letters for digits, wide digits, two dates on one line, HTML, impossible dates.
+
+Still possible:
+
+- Someone says "no" to an old can, picks the wrong food, or types a wrong digit.
+- A 4 or 5 digit lot number that happens to look like a recent date code.
+- A brand that is misspelled on food that is not for babies. The page says no match does not clear the item.
+- A meat or poultry recall. The USDA keeps those, and this tool does not check them.
