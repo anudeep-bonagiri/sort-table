@@ -178,7 +178,7 @@ The AI also picks the food line. The saved replies do not hold that pick, so it 
 
 ## 2026-12-24 Trying to get a wrong KEEP
 
-After the new rules were in, about 15 minutes went into breaking them. Each hole found has a test in `lib/decide.test.ts` or `lib/traps.test.ts`.
+After the new rules were in, about 15 minutes went into breaking them. The holes in the rules have tests in `lib/decide.test.ts`, `lib/recall.test.ts` or `lib/traps.test.ts`. The ones in the page itself (the old answer that stuck, the double tap, the page left open past midnight) were checked by hand in a browser and have no saved test.
 
 Broke it, now fixed:
 
