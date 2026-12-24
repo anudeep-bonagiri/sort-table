@@ -52,6 +52,7 @@ export interface Snap {
   ask: boolean;
   last: boolean;
   miss: string;
+  note: string;
   why: string;
   call: Call | null;
   rowLine: string;
@@ -229,16 +230,25 @@ export class Table {
     this.canvas.height = Math.round(H * dpr);
     this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     const portrait = H > W;
+    const st = this.root.style;
     let L: Layout;
     if (portrait) {
-      const top = Math.max(150, H * 0.24), bottom = 260;
-      const R = Math.max(70, Math.min(W * 0.28, (H - top - bottom) / 2));
-      const cy = top + (H - top - bottom) / 2 + 6;
-      const rb = W * 0.19;
+      // Top to bottom: name row, headline, one line, the can, two buttons, the hint, the tape strip.
+      // Whatever height is left over is shared between the gaps, so no single band sits empty.
+      const head = 50 + 2.32 * clamp(W * 0.081, 22, 46) + 54;
+      const under = 52 + 16 + 70 + 74;
+      const R = Math.max(70, Math.min(W * 0.275, (H - head - under - 60) / 2));
+      const gap = clamp((H - head - under - 2 * R) / 3, 20, 76);
+      const cy = head + gap + R;
+      // The barrel and the box stop 24px short of the can.
+      const side = W / 2 - R - 24;
+      const rb = W * 0.2;
+      const bh = W * 0.46;
+      st.setProperty("--gap", `${gap}px`);
       L = {
         W, H, portrait, cx: W / 2, cy, R,
-        bin: { x: rb * 0.08, y: cy, r: rb },
-        box: { x: W - W * 0.17, y: cy - W * 0.23, w: W * 0.3, h: W * 0.46 },
+        bin: { x: side - rb, y: cy, r: rb },
+        box: { x: W - side + boxFlap(bh) * 0.7, y: cy - bh / 2, w: W * 0.3, h: bh },
         tapeY: cy - R - 50, tapeH: 30,
         hand: { x: W / 2, y: Math.max(30, cy - R - 56 - 124 * (R / 150)), s: R / 150 },
         rs: 0.36,
@@ -247,6 +257,7 @@ export class Table {
       const R = Math.max(70, Math.min(H * 0.15, W * 0.11));
       const cy = H * 0.45;
       const rb = Math.min(H * 0.19, W * 0.14);
+      st.setProperty("--gap", "26px");
       L = {
         W, H, portrait, cx: W / 2, cy, R,
         bin: { x: rb * 0.1, y: cy, r: rb },
@@ -257,7 +268,6 @@ export class Table {
       };
     }
     this.L = L;
-    const st = this.root.style;
     st.setProperty("--cx", `${L.cx}px`);
     st.setProperty("--cy", `${L.cy}px`);
     st.setProperty("--r", `${L.R}px`);
@@ -334,6 +344,8 @@ export class Table {
       ask: v.call === "ASK",
       last: this.idx === this.items.length - 1,
       miss,
+      // Said after the throw, never before it: the visitor decides first.
+      note: it.packCode ? `${it.decoded.raw} is a pack date code, not a best by date.` : "",
       why: v.why,
       call: v.call,
       rowLine: `${it.row.label}: ${it.row.text}`,
@@ -933,8 +945,9 @@ export class Table {
     const y = L.tapeY, h = L.tapeH;
     const pad = L.portrait ? 10 : 36;
     const x0 = -8, full = L.W + 16;
-    // At rest the roll sits on the table at the left edge with a short tail out.
-    const w = Math.max(full * p, L.portrait ? 92 : 150);
+    // Nothing lies on the table until the working starts. Then the roll comes in from the left edge.
+    if (p <= 0 && !labelsOnly) return;
+    const w = full * p;
     const leapYears = it.readings.map((r) => isLeap(r.year));
     const noDay366 = leapYears.length > 0 && leapYears.every((v) => !v);
     const tx = (d: number) => pad + ((d - 0.5) / 366) * (L.W - pad * 2);

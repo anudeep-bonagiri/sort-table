@@ -37,7 +37,7 @@ export default function SortScene() {
       else if (e.key === "ArrowRight") { t?.act("keep"); e.preventDefault(); }
       else if (e.key === "ArrowUp" && snap?.done && snap.ask) { t?.act("lead"); e.preventDefault(); }
       // After a throw from the bin or keep button, focus is still on it: the same key moves on.
-      else if ((e.key === "Enter" || e.key === " ") && (el.tagName !== "BUTTON" || el.classList.contains("zone")) && snap?.working) { t?.act("next"); e.preventDefault(); }
+      else if ((e.key === "Enter" || e.key === " ") && (el.tagName !== "BUTTON" || el.classList.contains("throw")) && snap?.working) { t?.act("next"); e.preventDefault(); }
     };
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
@@ -62,25 +62,44 @@ export default function SortScene() {
         <span>{s && !first ? s.headline : "This can says 4193."}</span> <span>Keep it or bin it?</span>
       </h1>
 
-      {first && <p className="what">4193 is a pack date code, not a best by date.</p>}
+      {first && <p className="what">Pantry volunteers bin good food over stamps like this. Sort five.</p>}
 
-      <button className="zone bin" onClick={() => act("bin")} aria-disabled={!s?.canThrow} aria-label="Bin it (left arrow key)">
-        <span><b aria-hidden="true">&larr;</b> bin</span>
-      </button>
-      <button className="zone keep" onClick={() => act("keep")} aria-disabled={!s?.canThrow} aria-label="Keep it (right arrow key)">
-        <span>keep <b aria-hidden="true">&rarr;</b></span>
-      </button>
+      <div className="top">
+        <strong>Sort Table</strong>
+        <button
+          className="sound"
+          role="switch"
+          aria-checked={sound}
+          onClick={(e) => { e.stopPropagation(); setSound(!sound); table.current?.setSound(!sound); }}
+        >
+          Sound: {sound ? "on" : "off"} <i aria-hidden="true" />
+        </button>
+      </div>
+
+      {/* The barrel and the box are still places to tap. The two buttons under the can are the named way in. */}
+      <div className="zone bin" onClick={() => act("bin")} aria-hidden="true" />
+      <div className="zone keep" onClick={() => act("keep")} aria-hidden="true" />
       <div ref={grab} className={`grab${s?.canThrow || (s?.done && s.ask) ? " live" : ""}`} aria-hidden="true" />
 
+      <div className="throws">
+        <button className="throw" onClick={() => act("bin")} aria-disabled={!s?.canThrow} aria-label="Bin it (left arrow key)">
+          <b aria-hidden="true">&larr;</b> Bin
+        </button>
+        <button className="throw" onClick={() => act("keep")} aria-disabled={!s?.canThrow} aria-label="Keep it (right arrow key)">
+          Keep <b aria-hidden="true">&rarr;</b>
+        </button>
+      </div>
+
       <p className="hint">
-        Swipe it to bin or keep. Then we show you the food bank rule.
+        Or push the can left or right. Then see the food bank chart line that decides.
         <span className="keys"> Arrow keys work too.</span>
-        <small>Item {Math.min((s?.index ?? 0) + 1, s?.total ?? 5)} of {s?.total ?? 5}. Typed stamps, not photos.</small>
+        <small>Typed example {Math.min((s?.index ?? 0) + 1, s?.total ?? 5)} of {s?.total ?? 5}</small>
       </p>
 
       <div ref={work} className={`work${s?.working ? " on" : ""}`}>
         <p className={`why${s?.showWhy ? " on" : ""}`}>
           {s?.showWhy && s.miss && <strong>{s.miss}</strong>}
+          {s?.showWhy && s.note && <span>{s.note}</span>}
           {s?.showWhy && s.why}
         </p>
         <div ref={strip} className={`chart${s?.showChart ? " on" : ""}`}>
@@ -113,17 +132,8 @@ export default function SortScene() {
       )}
 
       <div className="strip">
-        <strong>Sort Table</strong>
-        <button
-          className="sound"
-          role="switch"
-          aria-checked={sound}
-          onClick={(e) => { e.stopPropagation(); setSound(!sound); table.current?.setSound(!sound); }}
-        >
-          {sound ? "Sound on" : "Sound off"} <i aria-hidden="true" />
-        </button>
-        <a href="#own">Type your own stamp</a>
-        <span className="photo">Photo read: not connected. Typed stamps work.</span>
+        <a className="go" href="#own">Type your own stamp</a>
+        <span className="photo">Photo read: not connected</span>
       </div>
     </section>
   );
