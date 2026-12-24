@@ -31,3 +31,7 @@ spike/photos/*
 !spike/photos/README.md
 docs/inspo/
 docs/style.json
+docs/build.json
+docs/looks.json
+docs/look.json
+docs/script.json
