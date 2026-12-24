@@ -238,9 +238,12 @@ export class Table {
       // Whatever height is left over is shared between the gaps, so no single band sits empty.
       const head = 50 + 2.32 * clamp(W * 0.081, 22, 46) + 54;
       const under = 52 + 16 + 70 + 74;
-      const R = Math.max(70, Math.min(W * 0.275, (H - head - under - 60) / 2));
-      const gap = clamp((H - head - under - 2 * R) / 3, 20, 76);
-      const cy = head + gap + R;
+      // The reason and the chart line need this much at the bottom, more on a narrow phone where they wrap.
+      // On a short phone the can shrinks to stay above them.
+      const text = W < 340 ? 352 : W < 380 ? 306 : 290;
+      const R = Math.max(46, Math.min(W * 0.275, (H - head - under - 60) / 2, (H - text - head - 6) / 2));
+      const gap = clamp((H - head - under - 2 * R) / 3, 14, 76);
+      const cy = Math.min(head + gap + R, H - text - R);
       // The barrel and the box stop 24px short of the can.
       const side = W / 2 - R - 24;
       const rb = W * 0.2;
