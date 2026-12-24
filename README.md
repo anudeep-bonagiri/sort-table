@@ -1,38 +1,54 @@
 # Sort Table
 
-For food pantry volunteers: photograph or type the date stamp on a donated item and get keep, check, toss or ask the lead, with the chart line that decided it.
+For food pantry volunteers: photograph or type the date stamp on a donated item and get keep, check, toss or ask the lead, with the reason under it.
 
 Live: https://anudeepb.tech/hackathon/forgehacks
 
-A can says `4193`. A volunteer does not know what that means, so a good can goes in the bin. It means year 4, day 193: packed July 11, 2024. The Arkansas Foodbank chart allows 3 years for that kind of can.
+A can says `4193`. A volunteer does not know what that means, so a good can goes in the bin. It means year 4, day 193: packed July 11, 2024. The Arkansas Foodbank chart allows 3 years for that kind of can. A 2014 can has the same code, so the page asks about the can before it says keep.
 
 ![The can says 4193. It gets binned, then the table works out the date and the chart keeps it](docs/media/sort.gif)
 
 This file describes only what runs today.
 
-## The AI copies, the code decides
+**Any doubt becomes "ask the lead".** A wrong keep is the worst thing this can do.
 
-![Two AI models read a drawn can. They match and it says keep. With glare on the stamp both write a question mark and it says ask the lead](docs/media/photo.gif)
+## The AI reads, a person confirms, code decides
+
+![Two AI models read a drawn can. A person confirms it and says the can is not old, and it says keep. With glare on the stamp it says ask the lead](docs/media/photo.gif)
 
 1. The photo goes to two different Gemini models, `gemini-2.5-flash` and `gemini-3.6-flash`. Each copies every printed line, writes `?` for any character it cannot see, and picks the food's line from the chart. It may only pick a line that exists.
-2. [`pickStamp`](lib/stamp.ts) picks the line that counts. A best by date wins over a lot code. One `?` stops everything.
-3. [`compare`](lib/reader.ts) checks that the two looks match. If they do not, the item goes to the lead.
-4. [`decodeStamp`](lib/decode.ts) returns every date the stamp could mean. It is plain code with no AI and no network.
-5. [`judge`](lib/verdict.ts) applies one line of a published food bank chart. If two possible dates give two answers, it says ask the lead.
+2. [`pickStamp`](lib/stamp.ts) picks the line that counts. A best by date wins over a lot code. One `?`, or a second date it cannot read, stops everything.
+3. [`compare`](lib/reader.ts) checks that both looks give the same date. The rest of the text may differ. If the dates differ, the item goes to the lead.
+4. A person confirms the stamp and the food line. The food decides the limit, and the AI's pick of it has not been tested.
+5. [`decodeStamp`](lib/decode.ts) returns every date the stamp could mean in the formats it knows. [`orders.ts`](lib/orders.ts) lists other orders that makers have used for the same digits.
+6. [`judge`](lib/verdict.ts) applies the chart line. [`decide`](lib/decide.ts) adds the look at the pack and the recall check.
 
-The rules are written down in [docs/DECODER_SPEC.md](docs/DECODER_SPEC.md).
+Steps 2, 3, 5 and 6 are plain code with no AI. The rules, and which of them are mine and not the food bank's, are in [docs/DECODER_SPEC.md](docs/DECODER_SPEC.md).
 
 ## How often is it wrong?
 
-- **136 date codes from 113 makers**, each published with its meaning, mostly in FDA recall notices: 69 right, 65 sent to the lead, 2 wrong. 87 of them were kept back while the decoder was improved. It gave a date for 46 of those and got none wrong.
-- **20 photos of real packages**, taken by strangers and shared on Wikimedia Commons: 11 right, 9 sent to the lead, 0 wrong. It is a small test, mostly packs from outside the US, with no day-of-year code in it.
+**136 date codes from 113 makers**, each published with its meaning, mostly in FDA recall notices:
+
+| | All 136 | The 87 kept back |
+|---|---|---|
+| Right, one date | 52 | 32 |
+| Right, shown beside other dates | 11 | 9 |
+| Right, and the source's own date is a day off | 6 | 5 |
+| Sent to the lead | 65 | 41 |
+| Wrong | 2 | 0 |
+
+Each code was read as of the day its source was published. A code from 2014 read today looks like one from 2024, because one digit for the year comes round every ten years. So the same 136 were also run as if found today on canned corn: 5 were keep, none of them too old. 12 asked for a look first, and 7 of those are too old to keep. An earlier version said keep for all 7.
+
+**20 photos of real packages**, taken by strangers and shared on Wikimedia Commons: 3 right with one date, 6 right beside other dates, 11 sent to the lead, 0 wrong. It is a small test, mostly packs from outside the US, with no day-of-year code in it.
+
+Two models can still agree on a wrong number. On 32 drawings made for a test they did that twice.
 
 Every code and photo is on the page [/how-often-wrong](https://anudeepb.tech/hackathon/forgehacks/how-often-wrong). How the tests were made, and what they do not show, is in [docs/PROOF.md](docs/PROOF.md).
 
 ## What else is on the page
 
 - **Five typed example items** to sort by hand. They are examples and never count in the tally.
-- **Possible recall lookup.** Brand and product words are searched in openFDA food enforcement data, which is updated weekly. The screen only says "possible match" or "no match in this data". It never says an item is clear.
+- **Recall lookup.** The brand is searched in openFDA food enforcement data, which is updated weekly. Any match turns the answer into ask the lead. No match never clears an item, and meat and poultry recalls are kept by the USDA, not there. Baby food and formula get no keep until the check is done.
 - **A printout for people with no phone.** `/print` makes two pages from the same chart. One is a sheet for the sort table with the oldest best by date to keep this week. The other is a shelf sign in English and Spanish, so the family who takes the food home keeps it too. A native speaker has not checked the Spanish yet.
 - **A tally** of items kept past their printed date, counted on the phone.
 
@@ -43,6 +59,7 @@ The chart is [charts/arkansas-foodbank.json](charts/arkansas-foodbank.json), cop
 - No pantry has used it yet.
 - No test on photos of US cans with day-of-year codes.
 - Codes with letters in them mostly go to the lead. Each maker has its own.
+- A plain lot number can look like a date code, and a maker can use an order nobody has published.
 - Only one chart, and the tally is not shared between phones.
 
 Sort Table says what the named chart allows. It does not say food is safe, and it does not look at dents or rust.
@@ -54,7 +71,7 @@ Needs Node 24. No key and no account are needed for these steps.
 ```sh
 npm install
 npm test          # decoder, verdict, reader and printout tests, no network
-npm run measure   # the decoder on the 136 published codes
+npm run measure   # the 136 published codes, read in their own year and read today
 npm run dev       # the page at http://localhost:3000
 ```
 
@@ -71,7 +88,7 @@ The photo button shows only when the server has a Gemini key. With no key it is 
 Each photo is two Gemini calls. One visitor gets 20 photos in 10 minutes. `GEMINI_MODEL` and `GEMINI_MODEL_2` swap the models.
 
 ```sh
-npm run photos spike/photos   # tests the read on your own photos, see spike/photos/README.md
+npm run photos spike/photos   # two paid calls a photo. Tests the read on your own photos, see spike/photos/README.md
 ```
 
 ## Who made what

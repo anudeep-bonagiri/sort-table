@@ -3,7 +3,7 @@
 // The page needs: a photo file input inside #own, a role="alert" message when a read cannot be done,
 // aria-busy="true" on something while a read is running, and the sample buttons from the demo check.
 // Run: BASE_URL=http://localhost:PORT PLAYWRIGHT=/path/to/playwright node checks/edges.mjs   (6 Gemini reads)
-import { base, fail, pass, browser, readPhoto } from "./_lib.mjs";
+import { base, fail, pass, browser, readPhoto, answer } from "./_lib.mjs";
 
 const empty = await readPhoto(null).catch((e) => fail("the page to answer at BASE_URL", e.message));
 if (empty.status !== 400 || typeof empty.body?.error !== "string") fail("HTTP 400 and a plain error from /api/read when no photo is sent", [404, 405, 409].includes(empty.status) && !empty.body ? `HTTP ${empty.status}, the route is not built` : `HTTP ${empty.status} ${JSON.stringify(empty.body)?.slice(0, 100)}`);
@@ -43,6 +43,8 @@ try {
   await page.unroute("**/api/read");
   await page.fill("#stamp", "4193");
   await page.selectOption("#food", "can-low-acid");
+  if (await call.count()) await done(fail, "a typed 4193 to ask about the can before any KEEP", await call.innerText());
+  await answer(page);
   const typed = (await call.innerText({ timeout: 5000 }).catch(() => "nothing")).trim();
   if (typed !== "KEEP") await done(fail, "typing 4193 on a low-acid can to still give KEEP after a failed read", `"${typed}"`);
 
@@ -53,11 +55,12 @@ try {
   const before = await tally();
   const got = [];
   for (let i = 0; i < 2; i++) {
-    const answer = page.waitForResponse((r) => r.url().includes("/api/read"), { timeout: 60000 }).catch(() => null);
+    const reply = page.waitForResponse((r) => r.url().includes("/api/read"), { timeout: 60000 }).catch(() => null);
     await sample.click();
-    const res = await answer;
+    const res = await reply;
     if (!res || res.status() !== 200) await done(fail, `tap ${i + 1} on the sample to get HTTP 200 from /api/read`, res ? `HTTP ${res.status()}` : "no request");
     await page.locator('[aria-busy="true"]').waitFor({ state: "detached", timeout: 15000 }).catch(() => {});
+    await answer(page);
     got.push((await call.innerText({ timeout: 15000 }).catch(() => "nothing")).trim());
   }
   if (got[0] === "nothing" || got[1] === "nothing") await done(fail, "a verdict after each of two taps on the same sample", got.join(" then "));

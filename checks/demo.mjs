@@ -1,8 +1,8 @@
-// demo: a stranger taps the drawn can, sees Read / Worked out / Chart and a verdict. With two charts, switching the chart changes the verdict.
+// demo: a stranger taps the drawn can, confirms it, says it does not look old, and sees Read / Worked out / Chart and a verdict. With two charts, switching the chart changes the verdict.
 // The page needs: sample photo buttons marked data-sample (the first one is the demo can), the verdict panel
 // (.verdict .call and its rows, as built today) and the chart picker (select with the label "Shelf-life chart", drawn only when there are two charts).
 // Run: BASE_URL=http://localhost:PORT PLAYWRIGHT=/path/to/playwright node checks/demo.mjs   (2 Gemini reads)
-import { base, fail, pass, browser, norm } from "./_lib.mjs";
+import { base, fail, pass, browser, norm, answer } from "./_lib.mjs";
 
 const b = await browser();
 const done = async (fn, ...a) => { await b.close(); fn(...a); };
@@ -23,6 +23,8 @@ try {
   if (!read.agreed) await done(fail, "the two reads of the first sample to agree", JSON.stringify(read.reads));
 
   const call = page.locator(".verdict .call");
+  if (await call.count()) await done(fail, "no verdict before a person confirms what the AI read", await call.innerText());
+  await answer(page);
   await call.waitFor({ timeout: 15000 }).catch(() => {});
   const rows = (await page.locator(".verdict .row").allInnerTexts()).map((t) => t.replace(/\s+/g, " "));
   const first = (await call.innerText().catch(() => "")).trim();

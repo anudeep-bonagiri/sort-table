@@ -61,3 +61,11 @@ export function bucket(read1, read2, truth) {
   if (a !== b || a === "UNREADABLE" || a === "") return "lead";
   return a === norm(truth) ? "right" : "wrong";
 }
+
+// A photo read is confirmed first, and a bare code is looked at first. This gives the honest answers for an item in good shape.
+export async function answer(page) {
+  for (const name of ["Yes, both are right", "No"]) {
+    const b = page.getByRole("button", { name, exact: true });
+    if (await b.waitFor({ timeout: 2500 }).then(() => true, () => false)) await b.click();
+  }
+}

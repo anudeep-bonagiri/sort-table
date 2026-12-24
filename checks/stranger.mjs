@@ -5,7 +5,7 @@ import { spawn, execFileSync } from "node:child_process";
 import { mkdtempSync, rmSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { ROOT, fail, pass, browser } from "./_lib.mjs";
+import { ROOT, fail, pass, browser, answer } from "./_lib.mjs";
 
 const tmp = mkdtempSync(path.join(tmpdir(), "sort-table-stranger-"));
 const dir = path.join(tmp, "sort-table");
@@ -43,6 +43,7 @@ try {
   b = await browser();
   const page = await b.newPage({ viewport: { width: 390, height: 844 } });
   await page.goto(`${url}/?stamp=4193&food=can-low-acid`, { waitUntil: "networkidle", timeout: 30000 });
+  await answer(page);
   const call = (await page.locator(".verdict .call").innerText({ timeout: 10000 }).catch(() => "nothing")).trim();
   if (call !== "KEEP") await done(fail, "the typed stamp 4193 on a low-acid can to give KEEP with no key", `"${call}"`);
   if (await page.locator("#own input[type=file]").count()) await done(fail, "no photo button with no key", "a photo button");

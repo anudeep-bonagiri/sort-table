@@ -150,3 +150,26 @@ gemini-2.5-flash and gemini-3.6-flash {
 
 - The first version asked one model (gemini-2.5-flash) the same thing twice. On the 32 practice drawings both looks gave the same wrong text 9 times. Two matching looks from one model did not mean the text was right.
 - The reader now lets a model write "?" for a character it cannot see, and uses two different models. Scored on the date shown: on the practice drawings two models gave 1 wrong date and one model twice gave 5. On 32 fresh drawings it was 2 against 3. So the second model helps a little, and it does not catch everything. That is why the screen shows the photo beside the read and asks if they match.
+
+## 2026-12-24 Counted again after a review, with stricter rules
+
+A review got KEEP for four things that should not have been: a recalled baby formula, a code that also fits a 2014 can, a code another maker's order dates to 2023, and a date with the year first. The rules changed so that any doubt goes to the lead, and every test was counted again. No new Gemini calls were made for the counts: the photo numbers use the replies already saved (`node measure/photos.mjs measure/real-photos --recount`).
+
+The 136 codes, each read as of the day its source was published. The old "69 right" was these first three lines added up.
+
+- Right with one date: 52 before, 52 now.
+- Right beside other dates: 11 before, 11 now.
+- Right by the digits, with the source's own date a day off: 6 before, 6 now.
+- To the lead: 65 before, 65 now. Wrong: 2 before, 2 now.
+- The 87 kept back: 32, 9, 5, 41 and 0. The same as before.
+
+"Read as of the day its source was published" hides something. One digit for the year comes round every ten years, so a 2014 code read today looks like 2024. So the same 136 are now also run as if every one were found today on canned corn, which has the longest limit on the chart.
+
+- Before: 16 came out as KEEP, and 7 of those were too old to keep.
+- Now: 5 come out as KEEP, none too old. 12 ask for a look at the can first, and those hold all 7 old ones. The page depends on a person answering that honestly.
+
+The 20 photos: right with one date 5 before, 3 now. Right beside other dates 6 before, 6 now. To the lead 9 before, 11 now. Wrong 0 and 0. Two packs that show a second date the decoder cannot read used to come out right by luck. They now go to the lead.
+
+The drawings: two models agreed on a wrong number in 2 of 32 fresh drawings, before and now.
+
+The AI also picks the food line. The saved replies do not hold that pick, so it has no score. The page makes a person confirm it.
