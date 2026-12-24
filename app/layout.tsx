@@ -1,11 +1,14 @@
 import type { Metadata, Viewport } from "next";
+import "@fontsource-variable/martian-mono/wdth.css";
+import "@fontsource/atkinson-hyperlegible/400.css";
+import "@fontsource/atkinson-hyperlegible/700.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Sort Table",
   description: "For food pantry volunteers: keep, check or toss, with the chart line that decided it.",
 };
-export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#f6f3ec" };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#17663B" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
