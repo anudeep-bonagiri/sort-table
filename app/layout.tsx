@@ -5,6 +5,7 @@ import "@fontsource/atkinson-hyperlegible/700.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://anudeepb.tech"),
   title: "Sort Table",
   description: "For food pantry volunteers: keep, check or toss, with the chart line that decided it.",
 };
