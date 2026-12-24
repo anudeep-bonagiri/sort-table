@@ -114,3 +114,25 @@ test("unknown formats return nothing", () => {
     assert.deepEqual(dates(s), [], s);
   }
 });
+
+test("month names with dashes, slashes or a 2 digit year", () => {
+  assert.deepEqual(dates("Best By Date: DEC 19 24"), ["2024-12-19"]);
+  assert.deepEqual(dates("BEST BY 11-JAN-2027"), ["2027-01-11"]);
+  assert.deepEqual(dates("USE BY JUL/26/27"), ["2027-07-26"]);
+  assert.deepEqual(dates("BEST BY FEB 30 27"), []);
+  assert.equal(decodeStamp("BEST BY DATE OCT 29 2026", TODAY).kind, "best_by");
+});
+
+test("a gap or dash in a 5 digit code says which end holds the year", () => {
+  assert.deepEqual(dates("24 302"), ["2024-10-28"]);
+  assert.deepEqual(dates("19-168"), ["2019-06-17"]);
+  // without the dash 19324 has two readings
+  assert.deepEqual(dates("19-324"), ["2019-11-20"]);
+  assert.deepEqual(dates("193-24"), ["2024-07-11"]);
+  assert.deepEqual(dates("1 155 14"), []);
+});
+
+test("4 digits carry a warning when one known maker's order gives another date", () => {
+  assert.ok(decodeStamp("4193", TODAY).notes.some((n) => n.includes("Bush Brothers") && n.includes("April 19, 2023")));
+  assert.ok(!decodeStamp("9324", TODAY).notes.some((n) => n.includes("Bush Brothers"))); // September has no day 32
+});
