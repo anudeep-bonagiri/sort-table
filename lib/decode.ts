@@ -116,7 +116,8 @@ export function decodeStamp(rawInput: string, today: string): Decoded {
       break;
     }
   }
-  body = body.replace(/[:,]/g, " ").replace(/\s+/g, " ").trim();
+  // A clock time next to the code ("4193 23:16") is not part of the date.
+  body = body.replace(/\b\d{1,2}:\d{2}(:\d{2})?\b/g, " ").replace(/[:,]/g, " ").replace(/\s+/g, " ").trim();
 
   const found: Candidate[] = [];
   const full = (y: number, m: number, d: number, how: string) => {

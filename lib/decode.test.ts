@@ -136,3 +136,9 @@ test("4 digits carry a warning when one known maker's order gives another date",
   assert.ok(decodeStamp("4193", TODAY).notes.some((n) => n.includes("Bush Brothers") && n.includes("April 19, 2023")));
   assert.ok(!decodeStamp("9324", TODAY).notes.some((n) => n.includes("Bush Brothers"))); // September has no day 32
 });
+
+test("a clock time beside the code is left out", () => {
+  assert.deepEqual(dates("4193 23:16"), ["2024-07-11"]);
+  assert.deepEqual(dates("BEST BY 12/22/2026 07:42"), ["2026-12-22"]);
+  assert.deepEqual(dates("23:16"), []);
+});

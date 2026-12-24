@@ -49,7 +49,7 @@ A bare number of 4 or 5 digits is read as a pack code.
 
 ## 4. Unknown formats
 
-Anything else returns no dates. That includes maker codes with letters such as `A70319R 23:16`, an empty stamp and the word UNREADABLE.
+A clock time next to a code (`4193 23:16`) is left out first. Anything else returns no dates. That includes maker codes with letters such as `A70319R 23:16`, an empty stamp and the word UNREADABLE.
 
 ## 5. Verdict
 

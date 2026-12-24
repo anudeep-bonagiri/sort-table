@@ -1,0 +1,1549 @@
+{
+ "totals": {
+  "practice": {
+   "codes": 49,
+   "makers": 43,
+   "right": 20,
+   "right by the digits, source is a day off": 1,
+   "right, with another possible date": 2,
+   "to the lead": 24,
+   "wrong": 2
+  },
+  "heldOut": {
+   "codes": 87,
+   "makers": 70,
+   "right": 32,
+   "right by the digits, source is a day off": 5,
+   "right, with another possible date": 9,
+   "to the lead": 41,
+   "wrong": 0
+  },
+  "all": {
+   "codes": 136,
+   "makers": 113,
+   "right": 52,
+   "right by the digits, source is a day off": 6,
+   "right, with another possible date": 11,
+   "to the lead": 65,
+   "wrong": 2
+  }
+ },
+ "rows": [
+  {
+   "maker": "American Pop Corn (Jolly Time)",
+   "stamp": "4090",
+   "truth": "2014-03-31",
+   "half": "held out",
+   "dates": [
+    "2014-03-31"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1884-2014",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1884-2014%22"
+  },
+  {
+   "maker": "American Pop Corn (Jolly Time)",
+   "stamp": "4086",
+   "truth": "2014-03-27",
+   "half": "held out",
+   "dates": [
+    "2014-03-27"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1883-2014",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1883-2014%22"
+  },
+  {
+   "maker": "Nestle Toll House",
+   "stamp": "9189",
+   "truth": "2019-07-08",
+   "half": "held out",
+   "dates": [
+    "2019-07-08"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0474-2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0474-2020%22"
+  },
+  {
+   "maker": "Nestle Haagen-Dazs",
+   "stamp": "4133580418D/",
+   "truth": "2014-05-13",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-2191-2014",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2191-2014%22"
+  },
+  {
+   "maker": "Fresh Foods of America",
+   "stamp": "4300",
+   "truth": "2014-10-27",
+   "half": "held out",
+   "dates": [
+    "2014-10-27"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1782-2015",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1782-2015%22"
+  },
+  {
+   "maker": "Pacific Pure Aid",
+   "stamp": "2179",
+   "truth": "2012-06-27",
+   "half": "held out",
+   "dates": [
+    "2009-08-05",
+    "2012-06-27"
+   ],
+   "result": "right, with another possible date",
+   "source": "FDA recall F-1818-2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1818-2013%22"
+  },
+  {
+   "maker": "Pacific Pure Aid",
+   "stamp": "2193",
+   "truth": "2012-07-11",
+   "half": "held out",
+   "dates": [
+    "2012-07-11",
+    "2013-08-07"
+   ],
+   "result": "right, with another possible date",
+   "source": "FDA recall F-1816-2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1816-2013%22"
+  },
+  {
+   "maker": "Portland Specialty Baking",
+   "stamp": "6237",
+   "truth": "2016-08-24",
+   "half": "held out",
+   "dates": [
+    "2016-08-24"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1223-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1223-2017%22"
+  },
+  {
+   "maker": "Portland Specialty Baking",
+   "stamp": "22184",
+   "truth": "2022-07-03",
+   "half": "held out",
+   "dates": [
+    "2022-07-03"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1532-2022",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1532-2022%22"
+  },
+  {
+   "maker": "Pro Sports Club",
+   "stamp": "2046",
+   "truth": "2016-07-22",
+   "half": "held out",
+   "dates": [
+    "2012-02-15",
+    "2016-07-22"
+   ],
+   "result": "right, with another possible date",
+   "source": "FDA recall F-1913-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1913-2017%22"
+  },
+  {
+   "maker": "Pro Sports Club",
+   "stamp": "B.B. 22JUL17",
+   "truth": "2017-07-22",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1913-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1913-2017%22"
+  },
+  {
+   "maker": "Ballreich Snack Food",
+   "stamp": "2151",
+   "truth": "2021-08-03",
+   "half": "practice",
+   "dates": [
+    "2012-05-30",
+    "2021-08-03"
+   ],
+   "result": "right, with another possible date",
+   "source": "FDA recall F-0872-2021",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0872-2021%22"
+  },
+  {
+   "maker": "Betty Lou's",
+   "stamp": "0053",
+   "truth": "2023-01-05",
+   "half": "held out",
+   "dates": [
+    "2020-02-22",
+    "2023-01-05"
+   ],
+   "result": "right, with another possible date",
+   "source": "FDA recall F-0301-2024",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0301-2024%22"
+  },
+  {
+   "maker": "Betty Lou's",
+   "stamp": "BB 05APR24",
+   "truth": "2024-04-05",
+   "half": "held out",
+   "dates": [
+    "2024-04-05"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0301-2024",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0301-2024%22"
+  },
+  {
+   "maker": "Torn & Glasser",
+   "stamp": "0132",
+   "truth": "2012-01-13",
+   "half": "held out",
+   "dates": [
+    "2010-05-12",
+    "2012-01-13"
+   ],
+   "result": "right, with another possible date",
+   "source": "FDA recall F-0708-2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0708-2013%22"
+  },
+  {
+   "maker": "Torn & Glasser",
+   "stamp": "3402",
+   "truth": "2012-12-05",
+   "half": "held out",
+   "dates": [
+    "2012-12-05"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1656-2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1656-2013%22"
+  },
+  {
+   "maker": "Napoleon Company",
+   "stamp": "1506",
+   "truth": "2011-05-06",
+   "half": "practice",
+   "dates": [
+    "2006-05-30"
+   ],
+   "result": "wrong",
+   "source": "FDA recall F-1418-2012",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1418-2012%22"
+  },
+  {
+   "maker": "Stumptown Coffee",
+   "stamp": "3700-02",
+   "truth": "2020-03-13",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1018-2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1018-2020%22"
+  },
+  {
+   "maker": "Stumptown Coffee",
+   "stamp": "12OCT20",
+   "truth": "2020-10-12",
+   "half": "held out",
+   "dates": [
+    "2012-10-20",
+    "2020-10-12"
+   ],
+   "result": "right, with another possible date",
+   "source": "FDA recall F-1018-2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1018-2020%22"
+  },
+  {
+   "maker": "Nu Products Seasoning",
+   "stamp": "4391",
+   "truth": "2014-09-04",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1917-2015",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1917-2015%22"
+  },
+  {
+   "maker": "APS BioGroup",
+   "stamp": "9068-2",
+   "truth": "2019-04-21",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1480-2019",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1480-2019%22"
+  },
+  {
+   "maker": "Mother Earth International",
+   "stamp": "712",
+   "truth": "2012-07",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1590-2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1590-2013%22"
+  },
+  {
+   "maker": "Black Sheep Egg",
+   "stamp": "190",
+   "truth": "2025-07-09",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall H-0047-2026",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0047-2026%22"
+  },
+  {
+   "maker": "Berres Brothers Coffee",
+   "stamp": "12318",
+   "truth": "2012-11-13",
+   "half": "practice",
+   "dates": [
+    "2012-11-13"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0811-2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0811-2013%22"
+  },
+  {
+   "maker": "FreshRealm",
+   "stamp": "25254",
+   "truth": "2025-09-11",
+   "half": "practice",
+   "dates": [
+    "2025-09-11"
+   ],
+   "result": "right",
+   "source": "FDA recall H-0180-2026",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0180-2026%22"
+  },
+  {
+   "maker": "Freshbev",
+   "stamp": "16362",
+   "truth": "2016-12-27",
+   "half": "held out",
+   "dates": [
+    "2016-12-27"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1804-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1804-2017%22"
+  },
+  {
+   "maker": "Hummingbird Wholesale",
+   "stamp": "15023",
+   "truth": "2015-01-23",
+   "half": "practice",
+   "dates": [
+    "2015-01-23"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1583-2015",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1583-2015%22"
+  },
+  {
+   "maker": "Hummingbird Wholesale",
+   "stamp": "070315",
+   "truth": "2015-07-03",
+   "half": "practice",
+   "dates": [
+    "2007-03-15",
+    "2015-03-07",
+    "2015-07-03"
+   ],
+   "result": "right, with another possible date",
+   "source": "FDA recall F-0944-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0944-2017%22"
+  },
+  {
+   "maker": "Horizon Food Group",
+   "stamp": "19038",
+   "truth": "2019-02-07",
+   "half": "held out",
+   "dates": [
+    "2019-02-07"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1179-2019",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1179-2019%22"
+  },
+  {
+   "maker": "Honey Heaven",
+   "stamp": "22116",
+   "truth": "2022-04-26",
+   "half": "held out",
+   "dates": [
+    "2016-08-08",
+    "2022-04-26"
+   ],
+   "result": "right, with another possible date",
+   "source": "FDA recall F-1372-2022",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1372-2022%22"
+  },
+  {
+   "maker": "Pine Valley Foods",
+   "stamp": "15328",
+   "truth": "2015-11-24",
+   "half": "practice",
+   "dates": [
+    "2015-11-24"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0433-2016",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0433-2016%22"
+  },
+  {
+   "maker": "Kabobs",
+   "stamp": "15352",
+   "truth": "2015-12-18",
+   "half": "held out",
+   "dates": [
+    "2015-12-18"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0119-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0119-2017%22"
+  },
+  {
+   "maker": "Kabobs",
+   "stamp": "PM15M18",
+   "truth": "2015-12-18",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0119-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0119-2017%22"
+  },
+  {
+   "maker": "Aquamar",
+   "stamp": "21522",
+   "truth": "2022-08-03",
+   "half": "practice",
+   "dates": [
+    "2022-08-03"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0992-2023",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0992-2023%22"
+  },
+  {
+   "maker": "Washington Crab & Seafood",
+   "stamp": "27022",
+   "truth": "2022-09-27",
+   "half": "held out",
+   "dates": [
+    "2022-09-27"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0929-2023",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0929-2023%22"
+  },
+  {
+   "maker": "Grand Strand Sandwich",
+   "stamp": "26119",
+   "truth": "2019-09-18",
+   "half": "held out",
+   "dates": [
+    "2019-09-18"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0084-2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0084-2020%22"
+  },
+  {
+   "maker": "Velvet Ice Cream",
+   "stamp": "19521",
+   "truth": "2021-07-14",
+   "half": "held out",
+   "dates": [
+    "2021-07-14"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1017-2021",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1017-2021%22"
+  },
+  {
+   "maker": "Mariposa Baking",
+   "stamp": "17913",
+   "truth": "2013-06-28",
+   "half": "held out",
+   "dates": [
+    "2013-06-28"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1812-2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1812-2013%22"
+  },
+  {
+   "maker": "Better Brands",
+   "stamp": "24241",
+   "truth": "2024-08-27",
+   "half": "practice",
+   "dates": [
+    "2024-08-28"
+   ],
+   "result": "right by the digits, source is a day off",
+   "source": "FDA recall F-0381-2025",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0381-2025%22"
+  },
+  {
+   "maker": "Abundant Foods",
+   "stamp": "30419",
+   "truth": "2019-10-30",
+   "half": "held out",
+   "dates": [
+    "2019-10-31"
+   ],
+   "result": "right by the digits, source is a day off",
+   "source": "FDA recall F-0335-2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0335-2020%22"
+  },
+  {
+   "maker": "Stuffed Foods",
+   "stamp": "25114",
+   "truth": "2025-04-25",
+   "half": "held out",
+   "dates": [
+    "2025-04-24"
+   ],
+   "result": "right by the digits, source is a day off",
+   "source": "FDA recall H-0246-2026",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0246-2026%22"
+  },
+  {
+   "maker": "House of Flavors",
+   "stamp": "16195",
+   "truth": "2016-07-13",
+   "half": "held out",
+   "dates": [
+    "2016-07-13"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0908-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0908-2017%22"
+  },
+  {
+   "maker": "ByHeart",
+   "stamp": "22273",
+   "truth": "2022-09-30",
+   "half": "practice",
+   "dates": [
+    "2022-09-30"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0291-2023",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0291-2023%22"
+  },
+  {
+   "maker": "Probar",
+   "stamp": "24289",
+   "truth": "2014-10-16",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1224-2015",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1224-2015%22"
+  },
+  {
+   "maker": "R.W. Bakers",
+   "stamp": "16061",
+   "truth": "2016-03-01",
+   "half": "held out",
+   "dates": [
+    "2016-03-01"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1306-2016",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1306-2016%22"
+  },
+  {
+   "maker": "Deli Star (King's Food)",
+   "stamp": "82071",
+   "truth": "2018-07-26",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0619-2019",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0619-2019%22"
+  },
+  {
+   "maker": "Twin City Foods",
+   "stamp": "23424",
+   "truth": "2014-12-08",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-2037-2015",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2037-2015%22"
+  },
+  {
+   "maker": "Salmolux",
+   "stamp": "10803",
+   "truth": "2013-03-21",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1600-2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1600-2013%22"
+  },
+  {
+   "maker": "Cucina Fresca",
+   "stamp": "11002A",
+   "truth": "2012-04-09",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-2359-2012",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2359-2012%22"
+  },
+  {
+   "maker": "Yerba Prima",
+   "stamp": "05051",
+   "truth": "2025-02-19",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall H-0050-2025",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0050-2025%22"
+  },
+  {
+   "maker": "WinCo Foods",
+   "stamp": "4344905",
+   "truth": "2019-12-10",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0857-2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0857-2020%22"
+  },
+  {
+   "maker": "WinCo Foods",
+   "stamp": "DEC/9/21",
+   "truth": "2021-12-09",
+   "half": "held out",
+   "dates": [
+    "2021-12-09"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0857-2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0857-2020%22"
+  },
+  {
+   "maker": "Oregon Potato",
+   "stamp": "4045902",
+   "truth": "2019-02-14",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1550-2019",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1550-2019%22"
+  },
+  {
+   "maker": "Oregon Potato",
+   "stamp": "BEST BY FEB/13/21",
+   "truth": "2021-02-13",
+   "half": "held out",
+   "dates": [
+    "2021-02-13"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1550-2019",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1550-2019%22"
+  },
+  {
+   "maker": "WhiteWave",
+   "stamp": "25218",
+   "truth": "2025-08-06",
+   "half": "held out",
+   "dates": [
+    "2018-09-09",
+    "2025-08-06"
+   ],
+   "result": "right, with another possible date",
+   "source": "FDA recall H-0398-2026",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0398-2026%22"
+  },
+  {
+   "maker": "WhiteWave",
+   "stamp": "BB: 14 Feb 2026",
+   "truth": "2026-02-14",
+   "half": "held out",
+   "dates": [
+    "2026-02-14"
+   ],
+   "result": "right",
+   "source": "FDA recall H-0398-2026",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0398-2026%22"
+  },
+  {
+   "maker": "Dreyer's",
+   "stamp": "LLA519501",
+   "truth": "2025-07-14",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall H-0227-2026",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0227-2026%22"
+  },
+  {
+   "maker": "NuNaturals",
+   "stamp": "25104S",
+   "truth": "2025-04-14",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall H-0381-2025",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0381-2025%22"
+  },
+  {
+   "maker": "Beaverton Foods",
+   "stamp": "Z302405",
+   "truth": "2021-10-29",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0521-2022",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0521-2022%22"
+  },
+  {
+   "maker": "Beaverton Foods",
+   "stamp": "Best By Date OCT 29 2022",
+   "truth": "2022-10-29",
+   "half": "practice",
+   "dates": [
+    "2022-10-29"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0521-2022",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0521-2022%22"
+  },
+  {
+   "maker": "Shearer's Foods",
+   "stamp": "04302825",
+   "truth": "2023-01-28",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0937-2023",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0937-2023%22"
+  },
+  {
+   "maker": "Shearer's Foods",
+   "stamp": "Best Used By 05/01/23",
+   "truth": "2023-05-01",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0937-2023",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0937-2023%22"
+  },
+  {
+   "maker": "Mike's Quality Meats",
+   "stamp": "71013",
+   "truth": "2013-07-10",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1882-2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1882-2013%22"
+  },
+  {
+   "maker": "Great American Appetizers",
+   "stamp": "14311402",
+   "truth": "2014-11-07",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0753-2015",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0753-2015%22"
+  },
+  {
+   "maker": "Cascade International Foods",
+   "stamp": "030122-50029",
+   "truth": "2022-03-01",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0984-2023",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0984-2023%22"
+  },
+  {
+   "maker": "CRF Frozen Foods",
+   "stamp": "Best By: 091317",
+   "truth": "2017-09-13",
+   "half": "held out",
+   "dates": [
+    "2017-09-13"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1761-2016",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1761-2016%22"
+  },
+  {
+   "maker": "CRF Frozen Foods",
+   "stamp": "2B5320",
+   "truth": "2015-11-16",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1761-2016",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1761-2016%22"
+  },
+  {
+   "maker": "Dorothy Dawson Food Products",
+   "stamp": "051116B1",
+   "truth": "2016-05-11",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1443-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1443-2017%22"
+  },
+  {
+   "maker": "Pdx Aromatics",
+   "stamp": "20180209",
+   "truth": "2018-02-09",
+   "half": "held out",
+   "dates": [
+    "2018-02-09"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1526-2018",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1526-2018%22"
+  },
+  {
+   "maker": "Island Spring",
+   "stamp": "Use by date 08232020",
+   "truth": "2020-08-23",
+   "half": "held out",
+   "dates": [
+    "2020-08-23"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1146-2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1146-2020%22"
+  },
+  {
+   "maker": "Byron White Formulas",
+   "stamp": "012,324",
+   "truth": "2024-01-23",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall H-1276-2026",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-1276-2026%22"
+  },
+  {
+   "maker": "Kellogg (Pringles)",
+   "stamp": "3269KT70",
+   "truth": "2013-09-26",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1476-2014",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1476-2014%22"
+  },
+  {
+   "maker": "Kellogg (Pringles)",
+   "stamp": "BEST BY 12/26/2014",
+   "truth": "2014-12-26",
+   "half": "practice",
+   "dates": [
+    "2014-12-26"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1476-2014",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1476-2014%22"
+  },
+  {
+   "maker": "United States Bakery (Franz)",
+   "stamp": "19206",
+   "truth": "2019-07-25",
+   "half": "practice",
+   "dates": [
+    "2019-07-25"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0190-2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0190-2020%22"
+  },
+  {
+   "maker": "United States Bakery (Franz)",
+   "stamp": "116",
+   "truth": "2026-04-26",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall H-0949-2026",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0949-2026%22"
+  },
+  {
+   "maker": "Vitamin Cottage",
+   "stamp": "19-168",
+   "truth": "2019-06-17",
+   "half": "practice",
+   "dates": [
+    "2019-06-17"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0223-2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0223-2020%22"
+  },
+  {
+   "maker": "Rise Baking",
+   "stamp": "24 302",
+   "truth": "2024-10-28",
+   "half": "practice",
+   "dates": [
+    "2024-10-28"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0312-2025",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0312-2025%22"
+  },
+  {
+   "maker": "Rise Baking",
+   "stamp": "Best Before 11-Jan-2025",
+   "truth": "2025-01-11",
+   "half": "practice",
+   "dates": [
+    "2025-01-11"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0312-2025",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0312-2025%22"
+  },
+  {
+   "maker": "Orca Bay Foods",
+   "stamp": "537312620",
+   "truth": "2020-05-05",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0117-2021",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0117-2021%22"
+  },
+  {
+   "maker": "Sea Watch International",
+   "stamp": "E04157",
+   "truth": "2017-04-15",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-2429-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2429-2017%22"
+  },
+  {
+   "maker": "St Clair Foods",
+   "stamp": "15627",
+   "truth": "2016-09-13",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0528-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0528-2017%22"
+  },
+  {
+   "maker": "Karns Foods",
+   "stamp": "07851",
+   "truth": "2025-09-18",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall H-0574-2026",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0574-2026%22"
+  },
+  {
+   "maker": "Pepper Source",
+   "stamp": "020401",
+   "truth": "2014-01-20",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1605-2014",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1605-2014%22"
+  },
+  {
+   "maker": "Willamette Valley Pie",
+   "stamp": "625223",
+   "truth": "2023-09-09",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0639-2024",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0639-2024%22"
+  },
+  {
+   "maker": "Hawaiian Host",
+   "stamp": "K5069C1",
+   "truth": "2025-03-10",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0811-2025",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0811-2025%22"
+  },
+  {
+   "maker": "Built Brands",
+   "stamp": "D22151011",
+   "truth": "2022-05-31",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1411-2022",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1411-2022%22"
+  },
+  {
+   "maker": "Seabear",
+   "stamp": "17340",
+   "truth": "2017-12-06",
+   "half": "practice",
+   "dates": [
+    "2017-12-06"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1126-2018",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1126-2018%22"
+  },
+  {
+   "maker": "Nature's Path",
+   "stamp": "12 261",
+   "truth": "2012-09-17",
+   "half": "held out",
+   "dates": [
+    "2012-09-17"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0858-2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0858-2013%22"
+  },
+  {
+   "maker": "Nature's Path",
+   "stamp": "Best Before 2013 June 12",
+   "truth": "2013-06-12",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0858-2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0858-2013%22"
+  },
+  {
+   "maker": "Tai Foong",
+   "stamp": "10140216127",
+   "truth": "2014-05-07",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1807-2015",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1807-2015%22"
+  },
+  {
+   "maker": "Cerebelly",
+   "stamp": "23086BW",
+   "truth": "2023-03-27",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0003-2024",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0003-2024%22"
+  },
+  {
+   "maker": "Inventure Foods",
+   "stamp": "33644A0220",
+   "truth": "2014-12-30",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-2088-2015",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2088-2015%22"
+  },
+  {
+   "maker": "McCain Foods",
+   "stamp": "B 292 / 5",
+   "truth": "2025-10-19",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall H-0493-2026",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0493-2026%22"
+  },
+  {
+   "maker": "Club Chef",
+   "stamp": "16089",
+   "truth": "2016-03-29",
+   "half": "practice",
+   "dates": [
+    "2016-03-29"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0589-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0589-2017%22"
+  },
+  {
+   "maker": "Pepsi Beverages",
+   "stamp": "GG03064",
+   "truth": "2014-03-06",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1963-2014",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1963-2014%22"
+  },
+  {
+   "maker": "Trinidad Benham",
+   "stamp": "BEST IF USED BY 07OCT25",
+   "truth": "2025-10-07",
+   "half": "practice",
+   "dates": [
+    "2025-10-07"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0665-2025",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0665-2025%22"
+  },
+  {
+   "maker": "Reser's Fine Foods",
+   "stamp": "USE BY JUL/26/24",
+   "truth": "2024-07-26",
+   "half": "held out",
+   "dates": [
+    "2024-07-26"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1543-2024",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1543-2024%22"
+  },
+  {
+   "maker": "Kanan Enterprises (King Nut)",
+   "stamp": "Best By: 09Jan2016",
+   "truth": "2016-01-09",
+   "half": "held out",
+   "dates": [
+    "2016-01-09"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0228-2016",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0228-2016%22"
+  },
+  {
+   "maker": "Rich Products",
+   "stamp": "Best By JUN-26-2017",
+   "truth": "2017-06-26",
+   "half": "held out",
+   "dates": [
+    "2017-06-26"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1365-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1365-2017%22"
+  },
+  {
+   "maker": "Rich Products",
+   "stamp": "JUL-18-17",
+   "truth": "2017-07-18",
+   "half": "held out",
+   "dates": [
+    "2017-07-18"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1365-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1365-2017%22"
+  },
+  {
+   "maker": "Tillamook",
+   "stamp": "BB04132024",
+   "truth": "2024-04-13",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0987-2023",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0987-2023%22"
+  },
+  {
+   "maker": "ConAgra Foods",
+   "stamp": "2015. 12. 05.",
+   "truth": "2015-12-05",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0794-2016",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0794-2016%22"
+  },
+  {
+   "maker": "PepsiCo",
+   "stamp": "Best Before: DEC 30 21",
+   "truth": "2021-12-30",
+   "half": "held out",
+   "dates": [
+    "2021-12-30"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0538-2021",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0538-2021%22"
+  },
+  {
+   "maker": "Coca-Cola",
+   "stamp": "Best By Date: DEC 19 14",
+   "truth": "2014-12-19",
+   "half": "practice",
+   "dates": [
+    "2014-12-19"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0712-2015",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0712-2015%22"
+  },
+  {
+   "maker": "Bob's Red Mill",
+   "stamp": "Best by 16 JUL 2019",
+   "truth": "2019-07-16",
+   "half": "held out",
+   "dates": [
+    "2019-07-16"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1389-2018",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1389-2018%22"
+  },
+  {
+   "maker": "Norpac Foods",
+   "stamp": "5F3 1248",
+   "truth": "2013-02-12",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1550-2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1550-2013%22"
+  },
+  {
+   "maker": "Norpac Foods",
+   "stamp": "BEST BY FEB 2015",
+   "truth": "2015-02",
+   "half": "held out",
+   "dates": [
+    "2015-02-28"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1550-2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1550-2013%22"
+  },
+  {
+   "maker": "Truitt Bros.",
+   "stamp": "S1GTD",
+   "truth": "2011",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1770-2012",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1770-2012%22"
+  },
+  {
+   "maker": "Truitt Bros.",
+   "stamp": "best by 7/18/14",
+   "truth": "2014-07-18",
+   "half": "practice",
+   "dates": [
+    "2014-07-18"
+   ],
+   "result": "right",
+   "source": "FDA recall F-1770-2012",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1770-2012%22"
+  },
+  {
+   "maker": "Ito En",
+   "stamp": "IHMAY0913",
+   "truth": "2013-05-09",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1817-2012",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1817-2012%22"
+  },
+  {
+   "maker": "Peak Cocktails",
+   "stamp": "B25127",
+   "truth": "2025-05-07",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall H-0203-2025",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0203-2025%22"
+  },
+  {
+   "maker": "High Liner Foods",
+   "stamp": "095-9050",
+   "truth": "2019-02-19",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-2252-2019",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2252-2019%22"
+  },
+  {
+   "maker": "Direct Source Seafood",
+   "stamp": "25112",
+   "truth": "2025-04-22",
+   "half": "practice",
+   "dates": [
+    "2025-04-22"
+   ],
+   "result": "right",
+   "source": "FDA recall H-0380-2026",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0380-2026%22"
+  },
+  {
+   "maker": "Bertagni 1882",
+   "stamp": "506B",
+   "truth": "2015",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1043-2016",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1043-2016%22"
+  },
+  {
+   "maker": "Custom Foods",
+   "stamp": "MFG 08-28-2015",
+   "truth": "2015-08-28",
+   "half": "held out",
+   "dates": [
+    "2015-08-28"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0328-2016",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0328-2016%22"
+  },
+  {
+   "maker": "Pietrzyk Foods",
+   "stamp": "PACKED ON: 10/22/2022",
+   "truth": "2022-10-22",
+   "half": "practice",
+   "dates": [
+    "2022-10-22"
+   ],
+   "result": "right",
+   "source": "FDA recall F-0227-2023",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0227-2023%22"
+  },
+  {
+   "maker": "Diversified Foods",
+   "stamp": "USE BY: 07/08/18",
+   "truth": "2018-07-08",
+   "half": "held out",
+   "dates": [
+    "2018-07-08",
+    "2018-08-07"
+   ],
+   "result": "right, with another possible date",
+   "source": "FDA recall F-3584-2017",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3584-2017%22"
+  },
+  {
+   "maker": "Soul Cedar Farm",
+   "stamp": "ZP02221",
+   "truth": "2022-02",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-1298-2022",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1298-2022%22"
+  },
+  {
+   "maker": "Waymouth Farms",
+   "stamp": "1 155 14",
+   "truth": "2014-06-04",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-2314-2015",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2314-2015%22"
+  },
+  {
+   "maker": "Neil Jones Food Company",
+   "stamp": "RE0-224-20",
+   "truth": "2020-08-11",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "FDA recall F-0129-2021",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0129-2021%22"
+  },
+  {
+   "maker": "Neil Jones Food Company",
+   "stamp": "24820",
+   "truth": "2020-09-05",
+   "half": "held out",
+   "dates": [
+    "2020-09-04"
+   ],
+   "result": "right by the digits, source is a day off",
+   "source": "Neil Jones Food Company",
+   "url": "https://neiljonesfoodcompany.com/?p=4551"
+  },
+  {
+   "maker": "Hormel",
+   "stamp": "L18325",
+   "truth": "2018-11-21",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "Hormel Foods",
+   "url": "https://www.hormelfoods.com/inspired/story/code-dates-decoded/"
+  },
+  {
+   "maker": "Survival Frog canned meat",
+   "stamp": "C3251",
+   "truth": "2023-09-08",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "Survival Frog",
+   "url": "https://intercom.help/survival-frog-216c632c7406/en/articles/9057880-how-do-i-read-the-dates-on-my-canned-meat"
+  },
+  {
+   "maker": "Vietti Foods",
+   "stamp": "C2211",
+   "truth": "2011-03-22",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "Second Harvest Food Bank of Middle Tennessee",
+   "url": "https://www.secondharvestmidtn.org/wp-content/uploads/2026/05/Food-codes-labeling-overview.pdf"
+  },
+  {
+   "maker": "Second Harvest co-op lot code",
+   "stamp": "070110101",
+   "truth": "2010-07-01",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "Second Harvest Food Bank of Middle Tennessee",
+   "url": "https://www.secondharvestmidtn.org/wp-content/uploads/2026/05/Food-codes-labeling-overview.pdf"
+  },
+  {
+   "maker": "Egg cartons (NDSU Extension)",
+   "stamp": "32",
+   "truth": "02-01",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "NDSU Extension",
+   "url": "https://www.ag.ndsu.edu/news/columns/prairie-fare/prairie-fare-can-you-decode-symbols-and-dates-on-food-packages"
+  },
+  {
+   "maker": "Bush Brothers",
+   "stamp": "2061",
+   "truth": "2001-02-06",
+   "half": "practice",
+   "dates": [
+    "1992-03-01",
+    "2001-07-25"
+   ],
+   "result": "wrong",
+   "source": "Canned Food Alliance list on FoodReference.com",
+   "url": "https://www.foodreference.com/html/tcannedfoodshelflife.html"
+  },
+  {
+   "maker": "Chiquita Processed Foods",
+   "stamp": "A195",
+   "truth": "1999-07-14",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "Canned Food Alliance list on FoodReference.com",
+   "url": "https://www.foodreference.com/html/tcannedfoodshelflife.html"
+  },
+  {
+   "maker": "Del Monte",
+   "stamp": "9045",
+   "truth": "1999-02-14",
+   "half": "practice",
+   "dates": [
+    "1999-02-14"
+   ],
+   "result": "right",
+   "source": "Canned Food Alliance list on FoodReference.com",
+   "url": "https://www.foodreference.com/html/tcannedfoodshelflife.html"
+  },
+  {
+   "maker": "Hirzel Canning",
+   "stamp": "0195",
+   "truth": "2000-07-14",
+   "half": "held out",
+   "dates": [
+    "1995-01-19",
+    "2000-07-13"
+   ],
+   "result": "right by the digits, source is a day off",
+   "source": "Canned Food Alliance list on FoodReference.com",
+   "url": "https://www.foodreference.com/html/tcannedfoodshelflife.html"
+  },
+  {
+   "maker": "Lakeside Foods",
+   "stamp": "4A198",
+   "truth": "1998-10-19",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "Canned Food Alliance list on FoodReference.com",
+   "url": "https://www.foodreference.com/html/tcannedfoodshelflife.html"
+  },
+  {
+   "maker": "Maple Leaf Consumer Foods",
+   "stamp": "9130",
+   "truth": "1999-05-09",
+   "half": "held out",
+   "dates": [
+    "1999-05-10"
+   ],
+   "result": "right by the digits, source is a day off",
+   "source": "Canned Food Alliance list on FoodReference.com",
+   "url": "https://www.foodreference.com/html/tcannedfoodshelflife.html"
+  },
+  {
+   "maker": "Mid-Atlantic Foods",
+   "stamp": "MDE0",
+   "truth": "2000-04-05",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "Canned Food Alliance list on FoodReference.com",
+   "url": "https://www.foodreference.com/html/tcannedfoodshelflife.html"
+  },
+  {
+   "maker": "Pillsbury, Green Giant, Progresso",
+   "stamp": "G8A08",
+   "truth": "1998-07-08",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "Canned Food Alliance list on FoodReference.com",
+   "url": "https://www.foodreference.com/html/tcannedfoodshelflife.html"
+  },
+  {
+   "maker": "Seneca Foods",
+   "stamp": "L1",
+   "truth": "2001-12",
+   "half": "held out",
+   "dates": [],
+   "result": "to the lead",
+   "source": "Canned Food Alliance list on FoodReference.com",
+   "url": "https://www.foodreference.com/html/tcannedfoodshelflife.html"
+  },
+  {
+   "maker": "Stagg Chili",
+   "stamp": "S02050",
+   "truth": "2000-02-05",
+   "half": "practice",
+   "dates": [],
+   "result": "to the lead",
+   "source": "Canned Food Alliance list on FoodReference.com",
+   "url": "https://www.foodreference.com/html/tcannedfoodshelflife.html"
+  }
+ ]
+}
