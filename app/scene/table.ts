@@ -71,9 +71,12 @@ interface Layout {
   rs: number;
 }
 
+// The stamp starts printing as the lid settles and is whole well inside a second.
+const PRINT_AT = 380, PRINT_MS = 12;
 const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const outCubic = (t: number) => 1 - Math.pow(1 - clamp(t), 3);
 const outBack = (t: number) => { const c = 1.9, u = clamp(t) - 1; return 1 + (c + 1) * u * u * u + c * u * u; };
+const boxFlap = (h: number) => Math.min(h * 0.14, 34);
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 
 function dayOfYear(s: string): number {
@@ -231,11 +234,11 @@ export class Table {
       const top = Math.max(150, H * 0.24), bottom = 260;
       const R = Math.max(70, Math.min(W * 0.28, (H - top - bottom) / 2));
       const cy = top + (H - top - bottom) / 2 + 6;
-      const rb = W * 0.23;
+      const rb = W * 0.19;
       L = {
         W, H, portrait, cx: W / 2, cy, R,
-        bin: { x: -rb * 0.22, y: cy, r: rb },
-        box: { x: W - W * 0.17, y: cy - W * 0.27, w: W * 0.3, h: W * 0.54 },
+        bin: { x: rb * 0.08, y: cy, r: rb },
+        box: { x: W - W * 0.17, y: cy - W * 0.23, w: W * 0.3, h: W * 0.46 },
         tapeY: cy - R - 50, tapeH: 30,
         hand: { x: W / 2, y: Math.max(30, cy - R - 56 - 124 * (R / 150)), s: R / 150 },
         rs: 0.36,
@@ -243,12 +246,12 @@ export class Table {
     } else {
       const R = Math.max(70, Math.min(H * 0.15, W * 0.11));
       const cy = H * 0.45;
-      const rb = Math.min(H * 0.25, W * 0.14);
+      const rb = Math.min(H * 0.19, W * 0.14);
       L = {
         W, H, portrait, cx: W / 2, cy, R,
         bin: { x: rb * 0.1, y: cy, r: rb },
         box: { x: W - rb * 1.15, y: cy - rb * 1.05, w: rb * 1.6, h: rb * 2.1 },
-        tapeY: cy - R - 78, tapeH: 40,
+        tapeY: cy - R - 84, tapeH: 40,
         hand: { x: W / 2, y: Math.max(40, cy - R - 86 - 124 * (R / 120)), s: R / 120 },
         rs: 0.42,
       };
@@ -261,7 +264,7 @@ export class Table {
     st.setProperty("--bin-w", `${Math.max(64, L.bin.x + L.bin.r)}px`);
     st.setProperty("--bin-h", `${L.bin.r * 2}px`);
     st.setProperty("--box-w", `${Math.max(64, W - L.box.x)}px`);
-    st.setProperty("--box-h", `${L.box.h}px`);
+    st.setProperty("--box-h", `${L.box.h + 2 * boxFlap(L.box.h)}px`);
     st.setProperty("--hand-y", `${L.hand.y}px`);
     if (this.phase === "idle" || this.phase === "done" || this.phase === "work" || this.phase === "intro") this.placeCentre();
     this.draw();
@@ -535,12 +538,12 @@ export class Table {
     const it = this.cur, L = this.L, e = t - this.t0;
 
     if (this.phase === "intro") {
-      const n = clamp(Math.floor((e - 560) / 24), 0, it.cols);
+      const n = clamp(Math.floor((e - PRINT_AT) / PRINT_MS), 0, it.cols);
       if (n !== this.printed) {
         if (n % 3 === 0) this.sounds.play("tick");
         this.printed = n;
       }
-      if (e > 560 + it.cols * 24 + 120) this.enter("idle");
+      if (e > PRINT_AT + it.cols * PRINT_MS + 120) this.enter("idle");
     } else if (this.phase === "idle") {
       // A tired hand nearly bins it. Only until the first touch.
       if (!this.touched && this.idx === 0 && !this.rm) {
@@ -629,6 +632,7 @@ export class Table {
       this.drawItem(p.it, r.x, r.y, L.R * L.rs, r.rot, { printed: p.it.cols, sticker: 1, rest: true });
     }
     if (this.idx < this.items.length) {
+      if (this.phase === "intro" || this.phase === "idle") this.drawArrows();
       this.drawCurrent();
       const T = this.tapeT();
       if (T.dots > 0) this.drawTape(T.p, T.dots, T.alpha, true);
@@ -677,18 +681,57 @@ export class Table {
     ctx.translate(b.x + s, b.y);
     ctx.fillStyle = "rgba(16,20,15,0.22)";
     ctx.fillRect(4, 8, b.w + 40, b.h);
-    ctx.fillStyle = C.cream; ctx.strokeStyle = C.ink; ctx.lineWidth = 2.5;
-    ctx.beginPath(); ctx.rect(0, 0, b.w + 40, b.h); ctx.fill(); ctx.stroke();
     const wall = Math.max(7, b.h * 0.045);
-    ctx.fillStyle = "rgba(16,20,15,0.3)";
+    // An open carton from above: the flaps lie folded out flat on the table.
+    const flap = boxFlap(b.h);
+    ctx.fillStyle = C.cream; ctx.strokeStyle = C.ink; ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.moveTo(0, 0); ctx.lineTo(flap * 0.5, -flap); ctx.lineTo(b.w + 40, -flap); ctx.lineTo(b.w + 40, 0); ctx.closePath();
+    ctx.moveTo(0, b.h); ctx.lineTo(flap * 0.5, b.h + flap); ctx.lineTo(b.w + 40, b.h + flap); ctx.lineTo(b.w + 40, b.h); ctx.closePath();
+    ctx.moveTo(0, 0); ctx.lineTo(-flap * 0.7, flap * 0.5); ctx.lineTo(-flap * 0.7, b.h - flap * 0.5); ctx.lineTo(0, b.h); ctx.closePath();
+    ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.rect(0, 0, b.w + 40, b.h); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = "rgba(16,20,15,0.5)";
     ctx.fillRect(wall, wall, b.w + 40, b.h - wall * 2);
     ctx.strokeStyle = "rgba(16,20,15,0.65)"; ctx.lineWidth = 1.5;
     ctx.strokeRect(wall, wall, b.w + 40, b.h - wall * 2);
+    // Cans already kept, standing in the far corners of the box.
+    const cr = Math.min(b.h * 0.13, (this.L.W - b.x) * 0.3);
+    const cxk = this.L.W - b.x - cr * 0.45;
+    ctx.save();
+    ctx.beginPath(); ctx.rect(wall, wall, b.w + 40, b.h - wall * 2); ctx.clip();
+    for (const cyk of [wall + cr * 1.08, b.h - wall - cr * 1.08]) {
+      ctx.save(); ctx.translate(cxk, cyk);
+      this.drawBody("can", cr);
+      ctx.restore();
+    }
+    ctx.restore();
     // The hand hole in the end wall, seen from above as a notch.
     ctx.fillStyle = C.ink;
     ctx.beginPath();
-    ctx.roundRect(wall * 0.25, b.h * 0.4, wall * 0.5, b.h * 0.2, wall * 0.25);
+    ctx.roundRect(wall * 0.25, b.h * 0.42, wall * 0.5, b.h * 0.16, wall * 0.25);
     ctx.fill();
+    ctx.restore();
+  }
+
+  /** Two arrows painted on the tabletop, from the can to the bin and to the box. */
+  private drawArrows() {
+    const ctx = this.ctx, L = this.L;
+    const gapL = (L.cx - L.R) - (L.bin.x + L.bin.r), gapR = L.box.x - (L.cx + L.R);
+    const one = (x0: number, dir: number, gap: number) => {
+      const len = Math.min(gap - 28, 150);
+      if (len < 26) return;
+      const x = x0 + dir * 14, h = Math.min(13, len * 0.3);
+      ctx.beginPath();
+      ctx.moveTo(x, L.cy); ctx.lineTo(x + dir * len, L.cy);
+      ctx.moveTo(x + dir * (len - h), L.cy - h); ctx.lineTo(x + dir * len, L.cy); ctx.lineTo(x + dir * (len - h), L.cy + h);
+      ctx.stroke();
+    };
+    ctx.save();
+    ctx.strokeStyle = C.cream; ctx.lineWidth = L.portrait ? 4 : 5; ctx.lineCap = "round"; ctx.lineJoin = "round";
+    ctx.setLineDash([1, 0]);
+    one(L.cx - L.R, -1, gapL);
+    one(L.cx + L.R, 1, gapR);
     ctx.restore();
   }
 
@@ -755,7 +798,8 @@ export class Table {
 
     // What was read: ink dots, never pink.
     const wide = Math.max(...it.lines.map((l) => l.length)) * 6 - 1;
-    const pitch = Math.min((R * (it.def.shape === "box" ? 1.62 : 1.5)) / wide, R * 0.066);
+    // Sized to sit inside the innermost pressed ring of the lid.
+    const pitch = Math.min((R * (it.def.shape === "box" ? 1.62 : 1.4)) / wide, R * 0.058);
     const stampY = o.rest ? -R * 0.34 : it.lines.length > 1 ? -R * 0.08 : -R * 0.12;
     const splitK = o.splitK ?? 0;
     const two = it.readings.length > 1;
@@ -830,9 +874,8 @@ export class Table {
       // Pressed rings: a dark edge and a light edge side by side read as a groove.
       ring(0.9, "rgba(16,20,15,0.45)", lw * 0.8);
       ring(0.875, "rgba(255,255,255,0.6)", lw * 0.7);
-      ring(0.74, "rgba(16,20,15,0.2)", lw * 0.7);
-      ring(0.72, "rgba(255,255,255,0.55)", lw * 0.6);
-      ring(0.66, "rgba(16,20,15,0.16)", lw * 0.6);
+      ring(0.82, "rgba(16,20,15,0.2)", lw * 0.7);
+      ring(0.8, "rgba(255,255,255,0.55)", lw * 0.6);
     } else if (shape === "jar") {
       ring(0.88, "rgba(16,20,15,0.4)", lw * 0.7);
       ctx.strokeStyle = "rgba(16,20,15,0.5)"; ctx.lineWidth = lw * 0.7;
@@ -843,8 +886,8 @@ export class Table {
         ctx.lineTo(Math.cos(a) * R * 0.985, Math.sin(a) * R * 0.985);
       }
       ctx.stroke();
-      ring(0.6, "rgba(255,255,255,0.55)", lw * 0.6);
-      ring(0.62, "rgba(16,20,15,0.18)", lw * 0.6);
+      ring(0.82, "rgba(255,255,255,0.55)", lw * 0.6);
+      ring(0.84, "rgba(16,20,15,0.18)", lw * 0.6);
     } else {
       ctx.setLineDash([R * 0.05, R * 0.04]);
       ring(0.93, "rgba(16,20,15,0.4)", lw * 0.7);
@@ -891,7 +934,7 @@ export class Table {
     const pad = L.portrait ? 10 : 36;
     const x0 = -8, full = L.W + 16;
     // At rest the roll sits on the table at the left edge with a short tail out.
-    const w = Math.max(full * p, 34);
+    const w = Math.max(full * p, L.portrait ? 92 : 150);
     const leapYears = it.readings.map((r) => isLeap(r.year));
     const noDay366 = leapYears.length > 0 && leapYears.every((v) => !v);
     const tx = (d: number) => pad + ((d - 0.5) / 366) * (L.W - pad * 2);

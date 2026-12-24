@@ -62,17 +62,20 @@ export default function SortScene() {
         <span>{s && !first ? s.headline : "This can says 4193."}</span> <span>Keep it or bin it?</span>
       </h1>
 
+      {first && <p className="what">4193 is a pack date code, not a best by date.</p>}
+
       <button className="zone bin" onClick={() => act("bin")} aria-disabled={!s?.canThrow} aria-label="Bin it (left arrow key)">
-        <span>bin</span>
+        <span><b aria-hidden="true">&larr;</b> bin</span>
       </button>
       <button className="zone keep" onClick={() => act("keep")} aria-disabled={!s?.canThrow} aria-label="Keep it (right arrow key)">
-        <span>keep</span>
+        <span>keep <b aria-hidden="true">&rarr;</b></span>
       </button>
       <div ref={grab} className={`grab${s?.canThrow || (s?.done && s.ask) ? " live" : ""}`} aria-hidden="true" />
 
       <p className="hint">
-        Push it left or right, then see the food bank chart line that decides.
-        <small>Typed example {Math.min((s?.index ?? 0) + 1, s?.total ?? 5)} of {s?.total ?? 5}</small>
+        Swipe it to bin or keep. Then we show you the food bank rule.
+        <span className="keys"> Arrow keys work too.</span>
+        <small>Item {Math.min((s?.index ?? 0) + 1, s?.total ?? 5)} of {s?.total ?? 5}. Typed stamps, not photos.</small>
       </p>
 
       <div ref={work} className={`work${s?.working ? " on" : ""}`}>
@@ -103,7 +106,7 @@ export default function SortScene() {
             The chart says {CALL_WORDS.KEEP.toLowerCase()} for {final.keeps} of these five, toss for {final.tosses}, check or ask the lead for {final.others}. Typed examples, not in today&apos;s kept tally.
           </p>
           <div className="acts">
-            <a className="go" href="#own">Use your own stamp</a>
+            <a className="go" href="#own">Type your own stamp</a>
             <button className="again" onClick={() => act("again")}>Sort them again</button>
           </div>
         </div>
@@ -117,10 +120,10 @@ export default function SortScene() {
           aria-checked={sound}
           onClick={(e) => { e.stopPropagation(); setSound(!sound); table.current?.setSound(!sound); }}
         >
-          Sound <i aria-hidden="true" />
+          {sound ? "Sound on" : "Sound off"} <i aria-hidden="true" />
         </button>
-        <a href="#own">Use your own stamp</a>
-        <button className="photo" aria-disabled="true" onClick={(e) => e.stopPropagation()}>Photo read: not connected</button>
+        <a href="#own">Type your own stamp</a>
+        <span className="photo">Photo read: not connected. Typed stamps work.</span>
       </div>
     </section>
   );
