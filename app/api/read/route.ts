@@ -6,6 +6,14 @@ const MAX_BYTES = 15 * 1024 * 1024;
 
 const say = (status: number, error: string) => Response.json({ error }, { status });
 
+// The key is looked up on each request, never at build time.
+export const dynamic = "force-dynamic";
+
+// GET says only whether a key is set, so the page can say "not connected". It never sends the key and makes no Gemini call.
+export function GET() {
+  return Response.json({ connected: connected() });
+}
+
 // POST a form with one field, "photo". Answers two reads, and the stamp only when they agree.
 export async function POST(req: Request) {
   if (!connected()) return say(503, "Photo read is not connected. GEMINI_API_KEY is not set on the server.");

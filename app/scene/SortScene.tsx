@@ -2,6 +2,7 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { CALL_WORDS, Table, type Snap } from "./table.ts";
+import { usePhotoRead, PHOTO_READ_LINE } from "../photo-read.ts";
 
 export default function SortScene() {
   const root = useRef<HTMLElement>(null);
@@ -12,6 +13,7 @@ export default function SortScene() {
   const table = useRef<Table | null>(null);
   const [snap, setSnap] = useState<Snap | null>(null);
   const [sound, setSound] = useState(false);
+  const photoRead = usePhotoRead();
 
   useEffect(() => {
     const t = new Table(canvas.current!, root.current!, grab.current!, setSnap);
@@ -133,7 +135,7 @@ export default function SortScene() {
 
       <div className="strip">
         <a className="go" href="#own">Type your own stamp</a>
-        <span className="photo">Photo read: not connected</span>
+        <span className="photo">{PHOTO_READ_LINE[photoRead]}</span>
       </div>
     </section>
   );
