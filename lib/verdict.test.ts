@@ -60,9 +60,11 @@ test("the last day of the limit is KEEP, the day after is TOSS", () => {
   assert.equal(call("BEST BY 12/22/2024", "dry-staples").call, "TOSS");
 });
 
-test("use by is never extended", () => {
-  assert.equal(call("USE BY 12/22/2026", "dry-staples").call, "TOSS");
-  assert.equal(call("USE BY 12/23/2026", "dry-staples").call, "KEEP");
+test("use by on shelf food follows the chart, use by on cold food goes to the lead", () => {
+  assert.equal(call("USE BY 12/22/2026", "can-low-acid").call, "KEEP");
+  assert.equal(call("USE BY 12/22/2022", "can-low-acid").call, "TOSS");
+  assert.equal(call("USE BY 12/20/2026", "yogurt").call, "ASK");
+  assert.equal(call("USE BY 12/20/2026", "baby").call, "TOSS");
 });
 
 test("baby food is never extended", () => {

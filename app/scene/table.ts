@@ -3,6 +3,7 @@
 import type Matter from "matter-js";
 import { CHARTS } from "../../lib/charts.ts";
 import { decodeStamp, daysInMonth, isLeap, iso, parseIso, sayDate, KIND_LABEL, type Decoded } from "../../lib/decode.ts";
+import { decide } from "../../lib/decide.ts";
 import { judge, type Call, type ChartRow, type Verdict } from "../../lib/verdict.ts";
 import { drawStamp, stampCols, stampLines } from "./dots.ts";
 import { Sounds } from "./sound.ts";
@@ -52,8 +53,8 @@ export interface Snap {
   ask: boolean;
   last: boolean;
   miss: string;
-  note: string;
   why: string;
+  caveat: string;
   call: Call | null;
   rowLine: string;
   chartName: string;
@@ -345,9 +346,9 @@ export class Table {
       ask: v.call === "ASK",
       last: this.idx === this.items.length - 1,
       miss,
-      // Said after the throw, never before it: the visitor decides first.
-      note: it.packCode ? `${it.decoded.raw} is a pack date code, not a best by date.` : "",
       why: v.why,
+      // An example can has no rust to look at, so the scene shows the answer and says what would change it.
+      caveat: decide(it.decoded, it.row, chart, this.today, { look: "no", recall: { state: "not done" } }).caveat,
       call: v.call,
       rowLine: `${it.row.label}: ${it.row.text}`,
       chartName: chart.name,

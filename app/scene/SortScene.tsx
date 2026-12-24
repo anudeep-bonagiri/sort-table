@@ -99,8 +99,8 @@ export default function SortScene() {
       <div ref={work} className={`work${s?.working ? " on" : ""}`}>
         <p className={`why${s?.showWhy ? " on" : ""}`}>
           {s?.showWhy && s.miss && <strong>{s.miss}</strong>}
-          {s?.showWhy && s.note && <span>{s.note}</span>}
           {s?.showWhy && s.why}
+          {s?.showWhy && s.caveat && <b>{s.caveat}</b>}
         </p>
         <div ref={strip} className={`chart${s?.showChart ? " on" : ""}`}>
           <div>
@@ -114,7 +114,7 @@ export default function SortScene() {
           </button>
         </div>
       </div>
-      <p className="sr" aria-live="polite">{s?.showWhy ? s.said : ""}</p>
+      <p className="sr" aria-live="polite">{s?.showWhy ? `${s.said} ${s.caveat}` : ""}</p>
 
       {final && (
         <div className="final">

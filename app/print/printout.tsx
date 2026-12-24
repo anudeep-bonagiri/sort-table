@@ -43,7 +43,8 @@ export default function Printout() {
         <h2>Keep it if the best by date is this or later</h2>
         <p className="when">{today && <>Use from <b>{sayDate(today)}</b> to <b>{sayDate(sheetEnd(today))}</b>. Then print a new one.</>}</p>
         <ul className="rules">
-          <li><b>Use by, Exp, baby food, formula:</b> never past the date.</li>
+          <li><b>Baby food and formula:</b> never past the date.</li>
+          <li><b>Cold or frozen food past a &ldquo;use by&rdquo; date:</b> ask the lead.</li>
           <li><b>Older than the date below:</b> ask the lead.</li>
           <li><b>Only a code, like 4193:</b> use the phone or ask the lead.</li>
         </ul>
@@ -62,7 +63,7 @@ export default function Printout() {
             </tbody>
           ))}
         </table>
-        <p className="from">Dates worked out by code from the {chart.publisher} chart, &ldquo;Shelf Life After Expiration Date&rdquo;. This is what the chart allows, not a test of the food. {chart.url}</p>
+        <p className="from">Dates worked out by code from the {chart.publisher} chart, &ldquo;Shelf Life After Expiration Date&rdquo;. This is what the chart allows, not a test of the food. This page does not know about recalls. {chart.url}</p>
       </article>
 
       <article className="sheet sign" aria-label="Shelf sign">

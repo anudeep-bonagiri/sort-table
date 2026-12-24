@@ -12,6 +12,8 @@ export interface Decoded {
   kind: DateKind | null;
   kindWords: string | null; // the words found on the label, if any
   candidates: Candidate[]; // oldest first, no duplicates
+  digits: string | null; // the digits, when the stamp is nothing but digits
+  code: boolean; // read as a day-of-year pack code, so the year is a guess between decades
   notes: string[]; // assumptions the screen must show
 }
 
@@ -52,7 +54,7 @@ export function parseIso(s: string): { y: number; m: number; d: number } {
   return { y: +m[1], m: +m[2], d: +m[3] };
 }
 
-function validYmd(y: number, m: number, d: number): boolean {
+export function validYmd(y: number, m: number, d: number): boolean {
   return Number.isInteger(y) && m >= 1 && m <= 12 && d >= 1 && d <= daysInMonth(y, m);
 }
 
@@ -85,17 +87,6 @@ export function resolveYearDigit(digit: number, doy: number, today: string): num
   return null;
 }
 
-/** The date these 4 digits would mean as month, day, day, year digit. Bush Brothers has coded cans this way. */
-function monthDayYearDigit(s: string, today: string): string | null {
-  const ty = parseIso(today).y;
-  for (let y = ty; y > ty - WINDOW_YEARS; y--) {
-    if (y % 10 !== +s[3] || !validYmd(y, +s[0], +s.slice(1, 3))) continue;
-    const date = iso(y, +s[0], +s.slice(1, 3));
-    if (date <= today) return date;
-  }
-  return null;
-}
-
 function twoDigitYear(yy: number): number {
   return 2000 + yy;
 }
@@ -103,7 +94,7 @@ function twoDigitYear(yy: number): number {
 export function decodeStamp(rawInput: string, today: string): Decoded {
   const ty = parseIso(today).y;
   const raw = rawInput.toUpperCase().replace(/\s+/g, " ").trim();
-  const out: Decoded = { raw, kind: null, kindWords: null, candidates: [], notes: [] };
+  const out: Decoded = { raw, kind: null, kindWords: null, candidates: [], digits: null, code: false, notes: [] };
   if (!raw || raw === "UNREADABLE") return out;
 
   let body = raw;
@@ -118,6 +109,8 @@ export function decodeStamp(rawInput: string, today: string): Decoded {
   }
   // A clock time next to the code ("4193 23:16") is not part of the date.
   body = body.replace(/\b\d{1,2}:\d{2}(:\d{2})?\b/g, " ").replace(/[:,]/g, " ").replace(/\s+/g, " ").trim();
+
+  if (out.kind === null && /^\d+$/.test(body)) out.digits = body;
 
   const found: Candidate[] = [];
   const full = (y: number, m: number, d: number, how: string) => {
@@ -135,6 +128,7 @@ export function decodeStamp(rawInput: string, today: string): Decoded {
     if (m[3].length === 2) out.notes.push(`Year ${m[3]} read as ${y}.`);
     full(y, +m[1], +m[2], "month/day/year");
     if (m[1] !== m[2]) full(y, +m[2], +m[1], "day/month/year");
+    if (m[3].length === 2 && m[1].length === 2) full(twoDigitYear(+m[1]), +m[2], +m[3], "year/month/day");
   } else if ((m = /^(\d{1,2})[-/.](\d{4})$/.exec(body))) {
     monthEnd(+m[2], +m[1], "month/year, last day of the month");
   } else if ((m = /^([A-Z]{3})[A-Z]*[-/. ]?(\d{1,2})[-/. ](\d{4}|\d{2})$/.exec(body)) && MONTHS.includes(m[1])) {
@@ -157,8 +151,10 @@ export function decodeStamp(rawInput: string, today: string): Decoded {
     const s = m[1];
     full(+s.slice(0, 4), +s.slice(4, 6), +s.slice(6, 8), "8 digits as year, month, day");
     full(+s.slice(4, 8), +s.slice(0, 2), +s.slice(2, 4), "8 digits as month, day, year");
+    full(+s.slice(4, 8), +s.slice(2, 4), +s.slice(0, 2), "8 digits as day, month, year");
   } else if (out.kind === null && (m = /^(\d{4,5}|\d{2}[- ]\d{3}|\d{3}[- ]\d{2})$/.exec(body))) {
     out.kind = "pack";
+    out.code = true;
     // A gap or a dash says which end holds the year, so only that reading is tried.
     const [gap, s] = [body.search(/[- ]/), m[1].replace(/[- ]/, "")];
     const pack = (year: number | null, doy: number, how: string, note?: string) => {
@@ -171,14 +167,10 @@ export function decodeStamp(rawInput: string, today: string): Decoded {
     if (s.length === 4) {
       const [y1, d1] = [+s[0], +s.slice(1)];
       const r1 = resolveYearDigit(y1, d1, today);
-      pack(r1, d1, `year digit ${y1}, day ${s.slice(1)} of the year`, `Year digit ${y1} read as ${r1}, the most recent year ending in ${y1} that is not in the future.`);
+      pack(r1, d1, `year digit ${y1}, day ${s.slice(1)} of the year`, `Year digit ${y1} read as ${r1}, the most recent one. It could be ten years older.`);
       const [d2, y2] = [+s.slice(0, 3), +s[3]];
       const r2 = resolveYearDigit(y2, d2, today);
-      pack(r2, d2, `day ${s.slice(0, 3)} of the year, year digit ${y2}`, `Year digit ${y2} read as ${r2}, the most recent year ending in ${y2} that is not in the future.`);
-      const other = monthDayYearDigit(s, today);
-      if (other && found.length && !found.some((c) => c.iso === other)) {
-        out.notes.push(`Read as a day-of-year code. Bush Brothers has printed month, day, year instead, which would make it ${sayDate(other)}. If that is the brand, ask the lead.`);
-      }
+      pack(r2, d2, `day ${s.slice(0, 3)} of the year, year digit ${y2}`, `Year digit ${y2} read as ${r2}, the most recent one. It could be ten years older.`);
     } else {
       if (gap !== 3) pack(twoDigitYear(+s.slice(0, 2)), +s.slice(2), `year 20${s.slice(0, 2)}, day ${s.slice(2)} of the year`);
       if (gap !== 2) pack(twoDigitYear(+s.slice(3)), +s.slice(0, 3), `day ${s.slice(0, 3)} of the year, year 20${s.slice(3)}`);

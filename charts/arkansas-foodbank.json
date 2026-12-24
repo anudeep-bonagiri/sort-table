@@ -6,7 +6,7 @@
   "url": "https://arkansasfoodbank.org/wp-content/uploads/2025/07/Donation-Guidelines-Arkansas-Foodbank-7.25.pdf",
   "fetched": "2026-12-23",
   "basis": "Shelf life after code date",
-  "note": "Copied line by line from the published PDF. The PDF says it is based on a Central Texas Food Bank document.",
+  "note": "Copied line by line from page 1 of the published PDF. frozenBy is the line on page 8. recallFirst is not from the PDF, it is a rule of this tool. The PDF says it is based on a Central Texas Food Bank document.",
   "rows": [
     {
       "id": "can-low-acid",
@@ -100,6 +100,7 @@
     },
     {
       "id": "baby",
+      "recallFirst": true,
       "section": "Shelf stable",
       "label": "Baby food/adult formula",
       "rule": "discard_after_date",
@@ -213,6 +214,7 @@
     },
     {
       "id": "frozen-meat",
+      "frozenBy": "The guidelines say all meat must be frozen on or before the use-by date",
       "section": "Frozen",
       "label": "All assorted meats/poultry",
       "rule": "limit",

@@ -3,6 +3,7 @@ import { decodeStamp } from "./decode.ts";
 
 export const UNREADABLE = "UNREADABLE";
 const ONLY_WORDS = /^[A-Z .:]*\b(BEST|BY|BEFORE|USED?|SELL|EXP|EXPIRES|EXPIRY|DATE|PACKED|ON|BB|BBE|MFG|MFD|PKD)\b[ .:]*$/;
+const DATE_LIKE = /\b(BEST|USE|SELL|EXP|EXPIRES|EXPIRY|BB|BBE)\b|\b(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)[A-Z]*\b|\b\d{1,4}[-/.]\d{1,2}[-/.]\d{2,4}\b|\b\d{1,2}\/\d{2,4}\b/;
 
 /**
  * The one line to decode, or UNREADABLE.
@@ -19,6 +20,9 @@ export function pickStamp(lines: string[], today: string): string {
     else joined.push(l);
   }
   const read = joined.map((text) => ({ text, d: decodeStamp(text, today) })).filter((x) => x.d.candidates.length);
+  // A line that looks like a date but does not decode may be the real one. Then no other line may stand in for it.
+  const unread = joined.some((l) => DATE_LIKE.test(l.toUpperCase()) && /\d/.test(l) && !decodeStamp(l, today).candidates.length);
+  if (unread) return joined.join(" ");
   const named = read.filter((x) => x.d.kind === "best_by" || x.d.kind === "use_by" || x.d.kind === "sell_by");
   const pool = named.length ? named : read;
   const meanings = new Set(pool.map((x) => `${x.d.kind} ${x.d.candidates.map((c) => c.iso)}`));
