@@ -1,0 +1,23 @@
+import { connected, readTwice, NotConnected } from "../../../lib/reader.ts";
+
+// Gemini takes these. Anything else is refused before a call is made.
+const TYPES = ["image/jpeg", "image/png", "image/webp", "image/heic", "image/heif"];
+const MAX_BYTES = 15 * 1024 * 1024;
+
+const say = (status: number, error: string) => Response.json({ error }, { status });
+
+// POST a form with one field, "photo". Answers two reads, and the stamp only when they agree.
+export async function POST(req: Request) {
+  if (!connected()) return say(503, "Photo read is not connected. GEMINI_API_KEY is not set on the server.");
+  const form = await req.formData().catch(() => null);
+  const photo = form?.get("photo");
+  if (!photo || typeof photo === "string" || photo.size === 0) return say(400, 'Send one photo as form field "photo".');
+  if (!TYPES.includes(photo.type)) return say(415, "That file is not a photo. Send a JPEG, PNG, WebP or HEIC.");
+  if (photo.size > MAX_BYTES) return say(413, "That photo is too big. Send one under 15 MB.");
+  try {
+    return Response.json(await readTwice(new Uint8Array(await photo.arrayBuffer()), photo.type));
+  } catch (e) {
+    if (e instanceof NotConnected) return say(503, e.message);
+    return say(502, e instanceof Error ? e.message : "The photo could not be read.");
+  }
+}
