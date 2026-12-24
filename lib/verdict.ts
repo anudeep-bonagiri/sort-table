@@ -29,6 +29,7 @@ export interface Chart {
 export type Call = "KEEP" | "CHECK" | "TOSS" | "ASK";
 export interface Look {
   olderYear: number; // the same code fits a pack ten years older
+  otherOrder: string | null; // the date the same digits give in another order, when that is over ten years old
   brands: string[]; // makers known to order these digits another way, where that would not be a KEEP
 }
 export interface Verdict {
@@ -100,7 +101,8 @@ export function judge(decoded: Decoded, row: ChartRow, today: string): Verdict {
   if (all.length > 1) v.why = `${oldest.why} The stamp could mean ${all.length} dates. Every one gives the same answer, so the oldest is shown.`;
   if (v.call === "KEEP" && decoded.code) {
     const others = decoded.digits ? otherDates(decoded.digits, today) : [];
-    v.look = { olderYear: parseIso(oldest.date!).y - 10, brands: others.filter((o) => judgeOne(o.iso, decoded, row, today).call !== "KEEP").map((o) => o.brand) };
+    v.look = { olderYear: parseIso(oldest.date!).y - 10, otherOrder: null, brands: others.filter((o) => judgeOne(o.iso, decoded, row, today).call !== "KEEP").map((o) => o.brand) };
   }
+  if (v.call === "KEEP" && decoded.old.length) v.look = { olderYear: parseIso(decoded.old[0].iso).y, otherOrder: decoded.old[0].iso, brands: [] };
   return v;
 }

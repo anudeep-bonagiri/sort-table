@@ -30,13 +30,13 @@ async function openBabyRecalls(): Promise<string[]> {
   return [...byFirm].map(([firm, product]) => `${firm}: ${product}`);
 }
 
-const words = (s: string) => s.toLowerCase().replace(/[\u2018\u2019`]/g, "'").replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();
+const words = (s: string) => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[\u2018\u2019`]/g, "'").replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();
 
-/** The ways a brand could be spelled in the FDA text: as typed, with no spaces, and with no apostrophe. */
+/** The ways a brand could be spelled in the FDA text: as typed, with no spaces, and with or without the apostrophe. */
 export function brandSpellings(brand: string): string[] {
   const b = words(brand);
   if (!b) return [];
-  return [...new Set([b, b.replaceAll(" ", ""), b.replaceAll("'", ""), b.replace(/'s$/, ""), b.replace(/'s$/, "").replaceAll(" ", "")])];
+  return [...new Set([b, b.replaceAll(" ", ""), b.replaceAll("'", ""), b.replace(/'s$/, ""), b.replace(/'s$/, "").replaceAll(" ", ""), ...(/[^' ]{3}s$/.test(b) ? [b.slice(0, -1), `${b.slice(0, -1)}'s`] : [])])];
 }
 
 /** Only the brand is searched. Product words would hide a recall whenever they are not the FDA's words. */

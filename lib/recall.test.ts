@@ -6,6 +6,8 @@ test("a brand is searched in the ways it could be spelled", () => {
   assert.ok(brandSpellings("By Heart").includes("byheart"));
   assert.ok(brandSpellings("Bush’s").includes("bush"));
   assert.ok(brandSpellings("Bush's").includes("bushs"));
+  assert.ok(brandSpellings("Campbells").includes("campbell's"));
+  assert.ok(brandSpellings("Häagen-Dazs").includes("haagen dazs"));
   assert.deepEqual(brandSpellings("  "), []);
 });
 test("the product words never narrow the search, so a wrong word cannot hide a recall", () => {

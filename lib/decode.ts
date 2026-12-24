@@ -12,6 +12,7 @@ export interface Decoded {
   kind: DateKind | null;
   kindWords: string | null; // the words found on the label, if any
   candidates: Candidate[]; // oldest first, no duplicates
+  old: Candidate[]; // readings that are 11 to 16 years old, oldest first
   digits: string | null; // the digits, when the stamp is nothing but digits
   code: boolean; // read as a day-of-year pack code, so the year is a guess between decades
   notes: string[]; // assumptions the screen must show
@@ -35,6 +36,7 @@ const KIND_WORDS: [RegExp, DateKind][] = [
 const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
 const MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const WINDOW_YEARS = 10;
+const OLD_YEARS = 16; // readings this far back are kept apart, so a very old pack is never taken for a new one
 
 export function isLeap(y: number): boolean {
   return (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
@@ -94,7 +96,7 @@ function twoDigitYear(yy: number): number {
 export function decodeStamp(rawInput: string, today: string): Decoded {
   const ty = parseIso(today).y;
   const raw = rawInput.toUpperCase().replace(/\s+/g, " ").trim();
-  const out: Decoded = { raw, kind: null, kindWords: null, candidates: [], digits: null, code: false, notes: [] };
+  const out: Decoded = { raw, kind: null, kindWords: null, candidates: [], old: [], digits: null, code: false, notes: [] };
   if (!raw || raw === "UNREADABLE") return out;
 
   let body = raw;
@@ -108,13 +110,14 @@ export function decodeStamp(rawInput: string, today: string): Decoded {
     }
   }
   // A clock time next to the code ("4193 23:16") is not part of the date.
-  body = body.replace(/\b\d{1,2}:\d{2}(:\d{2})?\b/g, " ").replace(/[:,]/g, " ").replace(/\s+/g, " ").trim();
+  body = body.replace(/(^|\s)\d{1,2}:\d{2}(:\d{2})?(?=\s|$)/g, " ").replace(/[:,]/g, " ").replace(/\s+/g, " ").trim();
 
   if (out.kind === null && /^\d+$/.test(body)) out.digits = body;
 
   const found: Candidate[] = [];
   const full = (y: number, m: number, d: number, how: string) => {
-    if (validYmd(y, m, d) && Math.abs(y - ty) <= WINDOW_YEARS) found.push({ iso: iso(y, m, d), how });
+    if (!validYmd(y, m, d) || y > ty + WINDOW_YEARS || y < ty - OLD_YEARS) return;
+    (y < ty - WINDOW_YEARS ? out.old : found).push({ iso: iso(y, m, d), how });
   };
   const monthEnd = (y: number, m: number, how: string) => {
     if (m >= 1 && m <= 12) full(y, m, daysInMonth(y, m), how);
@@ -177,7 +180,7 @@ export function decodeStamp(rawInput: string, today: string): Decoded {
     }
   }
 
-  if (found.length && out.kind === null) {
+  if ((found.length || out.old.length) && out.kind === null) {
     out.kind = "unlabelled";
     out.notes.push("No words next to the date. Treated like a best by date.");
   }
@@ -187,6 +190,8 @@ export function decodeStamp(rawInput: string, today: string): Decoded {
   out.candidates = kept
     .filter((c) => (seen.has(c.iso) ? false : (seen.add(c.iso), true)))
     .sort((a, b) => a.iso.localeCompare(b.iso));
+  // With no newer reading, the old one is the date.
+  if (!out.candidates.length) [out.candidates, out.old] = [out.old, []];
   if (!out.candidates.length) out.notes = [];
   return out;
 }

@@ -30,7 +30,7 @@ export function decide(decoded: Decoded, row: ChartRow, chart: Chart, today: str
   const { recall } = facts;
   const noun = row.id.startsWith("can") ? "can" : "pack";
   const recallNote =
-    recall.state === "none" ? `No match in FDA recall data of ${sayDate(recall.feedDate)}. That does not clear the item.`
+    recall.state === "none" ? `No match in FDA recall data of ${sayDate(recall.feedDate)}. That does not clear the item, and meat and poultry recalls are kept by the USDA, not here.`
     : recall.state === "failed" ? "The recall check failed, so recalls are not checked."
     : recall.state === "match" ? "" : "Recalls not checked yet.";
   const out: Decision = { ...v, first: null, question: "", older: "", caveat: "", recallNote };
@@ -44,9 +44,9 @@ export function decide(decoded: Decoded, row: ChartRow, chart: Chart, today: str
 
   if (row.frozenBy) out.caveat = "Only if it is frozen now, and was frozen on or before that date.";
   if (v.look) {
-    const { olderYear, brands } = v.look;
+    const { olderYear, otherOrder, brands } = v.look;
     const other = brands.length ? `, or made by ${orList(brands)}` : "";
-    out.older = decoded.digits?.length === 4 ? `A ${olderYear} ${noun} has the same code.` : `From some makers this code means ${olderYear}.`;
+    out.older = otherOrder ? `In another order these digits are ${sayDate(otherOrder)}.` : decoded.digits?.length === 4 ? `A ${olderYear} ${noun} has the same code.` : `From some makers this code means ${olderYear}.`;
     out.caveat = `${out.older} Rusty, faded${brands.length ? ` or ${orList(brands)}` : " or old"}? Ask the lead.`;
     out.question = `Is it rusty, faded or clearly old${other}?`;
     if (facts.look === null) return { ...out, call: null, first: "look" };

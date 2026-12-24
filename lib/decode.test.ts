@@ -136,4 +136,5 @@ test("a clock time beside the code is left out", () => {
   assert.deepEqual(dates("4193 23:16"), ["2024-07-11"]);
   assert.deepEqual(dates("BEST BY 12/22/2026 07:42"), ["2026-12-22"]);
   assert.deepEqual(dates("23:16"), []);
+  assert.deepEqual(dates("12:22:5193"), []); // not a clock time, so nothing is cut out of it
 });

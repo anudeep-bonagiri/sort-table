@@ -38,6 +38,7 @@ test("the verdict says when recalls were not checked or the check failed", () =>
   assert.match(run("BEST BY 12/22/2027", "boxed").recallNote, /not checked/i);
   assert.match(run("BEST BY 12/22/2027", "boxed", { recall: { state: "failed" } }).recallNote, /failed/i);
   assert.match(run("BEST BY 12/22/2027", "boxed", { recall: none }).recallNote, /does not clear/i);
+  assert.match(run("BEST BY 12/22/2027", "can-low-acid", { recall: none }).recallNote, /USDA/); // meat recalls are not FDA data
 });
 
 // 3. the decade
@@ -105,6 +106,20 @@ test("meat past its date is ASK, because the PDF needs it frozen by then", () =>
 });
 
 // found while trying to break it
+test("a short date that is over ten years old in another order is not KEEP before someone looks", () => {
+  // 24/01/12 is January 12, 2024 year first, and January 24, 2012 day first
+  for (const s of ["BEST BY 24/01/12", "BEST BY 12/01/24", "EXP 240112", "BEST BY 24 JAN 12"]) {
+    const v = run(s, "can-low-acid");
+    assert.deepEqual([v.call, v.first], [null, "look"], s);
+    assert.match(v.older, /2012/, s);
+    assert.equal(run(s, "can-low-acid", { look: "yes" }).call, "ASK", s);
+  }
+  assert.equal(run("BEST BY 12/22/2026", "can-low-acid").call, "KEEP");
+  assert.equal(run("BEST BY 03/15/27", "can-low-acid").call, "KEEP");
+});
+test("a printed date over ten years old is TOSS, not a shrug", () => {
+  assert.equal(run("BEST BY 12/22/2012", "can-low-acid").call, "TOSS");
+});
 test("bare 6 or 8 digits with no words may be a lot number", () => {
   assert.equal(run("123127", "can-low-acid").call, "ASK");
   assert.equal(run("20271231", "can-low-acid").call, "ASK");
