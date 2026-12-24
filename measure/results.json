@@ -5,26 +5,26 @@
    "makers": 43,
    "right": 20,
    "right by the digits, source is a day off": 1,
-   "right, with more than one date": 2,
-   "to the lead": 24,
+   "right, with more than one date": 1,
+   "to the lead": 25,
    "wrong": 2
   },
   "heldOut": {
    "codes": 87,
    "makers": 70,
-   "right": 32,
+   "right": 31,
    "right by the digits, source is a day off": 5,
    "right, with more than one date": 9,
-   "to the lead": 41,
+   "to the lead": 42,
    "wrong": 0
   },
   "all": {
    "codes": 136,
    "makers": 113,
-   "right": 52,
+   "right": 51,
    "right by the digits, source is a day off": 6,
-   "right, with more than one date": 11,
-   "to the lead": 65,
+   "right, with more than one date": 10,
+   "to the lead": 67,
    "wrong": 2
   },
   "asToday": {
@@ -37,16 +37,16 @@
     "tooOld": 7
    },
    "CHECK": {
-    "codes": 25,
-    "tooOld": 25
+    "codes": 26,
+    "tooOld": 26
    },
    "TOSS": {
-    "codes": 12,
-    "tooOld": 12
+    "codes": 16,
+    "tooOld": 16
    },
    "ASK": {
-    "codes": 82,
-    "tooOld": 70
+    "codes": 77,
+    "tooOld": 65
    }
   }
  },
@@ -509,12 +509,8 @@
    "truth": "2015-07-03",
    "asOf": "2016-12-28",
    "half": "practice",
-   "dates": [
-    "2007-03-15",
-    "2015-03-07",
-    "2015-07-03"
-   ],
-   "result": "right, with more than one date",
+   "dates": [],
+   "result": "to the lead",
    "today": {
     "answer": "ASK",
     "tooOld": true
@@ -1172,10 +1168,8 @@
    "truth": "2018-02-09",
    "asOf": "2018-03-28",
    "half": "held out",
-   "dates": [
-    "2018-02-09"
-   ],
-   "result": "right",
+   "dates": [],
+   "result": "to the lead",
    "today": {
     "answer": "ASK",
     "tooOld": true
@@ -1241,7 +1235,7 @@
    ],
    "result": "right",
    "today": {
-    "answer": "ASK",
+    "answer": "TOSS",
     "tooOld": true
    },
    "source": "FDA recall F-1476-2014",
@@ -1734,7 +1728,7 @@
    ],
    "result": "right",
    "today": {
-    "answer": "ASK",
+    "answer": "TOSS",
     "tooOld": true
    },
    "source": "FDA recall F-0712-2015",
@@ -1783,7 +1777,7 @@
    ],
    "result": "right",
    "today": {
-    "answer": "ASK",
+    "answer": "TOSS",
     "tooOld": true
    },
    "source": "FDA recall F-1550-2013",
@@ -1815,7 +1809,7 @@
    ],
    "result": "right",
    "today": {
-    "answer": "ASK",
+    "answer": "TOSS",
     "tooOld": true
    },
    "source": "FDA recall F-1770-2012",
@@ -1909,7 +1903,7 @@
    ],
    "result": "right",
    "today": {
-    "answer": "ASK",
+    "answer": "CHECK",
     "tooOld": true
    },
    "source": "FDA recall F-0328-2016",

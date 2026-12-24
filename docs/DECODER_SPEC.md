@@ -28,8 +28,9 @@ The words next to the date set the type. Matching ignores case.
 - `MON DD YYYY`, `MON DD, YYYY`, `MON DD YY`, `DD MON YYYY`, `DDMONYYYY`: one meaning. The parts can also be joined by `-`, `/` or `.`.
 - `MON YYYY`: the last day of that month.
 - `A MON B` with two 2 digit numbers: day A in year 20B, and year 20A day B, when each is a real date.
-- 6 bare digits: MMDDYY, DDMMYY and YYMMDD, each kept when it is a real date.
-- 8 bare digits: YYYYMMDD, MMDDYYYY and DDMMYYYY, each kept when it is a real date.
+- 6 digits after words such as BEST BY: MMDDYY, DDMMYY and YYMMDD, each kept when it is a real date.
+- 8 digits after words: YYYYMMDD, MMDDYYYY and DDMMYYYY, each kept when it is a real date.
+- 6 or 8 digits with no words may be a lot number, so they give no date.
 - A 2 digit year YY means 20YY.
 - A full date is kept when its year is within 10 years of today, before or after. A reading that is 11 to 16 years old is kept apart as an old reading (section 5). If it is the only reading, it is the date.
 - `MON DD YY` is read only as month, day, year. No maker in the test prints another order.
@@ -69,7 +70,6 @@ For each date the stamp could mean:
    - (ours) "Do not use after", inside the limit: ASK.
    - Meat, inside the limit: ASK. Page 8 says all meat must be frozen on or before the use-by date, and a stamp cannot show that.
 5. Pack date or pack code: a "discard after date" line and the meat line give ASK. A time limit line gives KEEP through the last day of the limit counted from the pack date. (ours) After that it gives CHECK, not TOSS.
-6. (ours) Bare 6 or 8 digits with no words: ASK. They may be a lot number.
 
 If every meaning gives the same verdict, that verdict stands and the screen shows the oldest date. If they differ, ASK. No dates gives ASK.
 

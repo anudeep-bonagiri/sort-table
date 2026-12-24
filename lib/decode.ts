@@ -113,6 +113,8 @@ export function decodeStamp(rawInput: string, today: string): Decoded {
   body = body.replace(/(^|\s)\d{1,2}:\d{2}(:\d{2})?(?=\s|$)/g, " ").replace(/[:,]/g, " ").replace(/\s+/g, " ").trim();
 
   if (out.kind === null && /^\d+$/.test(body)) out.digits = body;
+  // 6 or 8 bare digits with no words may be a lot number as easily as a date, so no date is offered.
+  if (out.digits && (body.length === 6 || body.length === 8)) return out;
 
   const found: Candidate[] = [];
   const full = (y: number, m: number, d: number, how: string) => {

@@ -157,11 +157,13 @@ A review got KEEP for four things that should not have been: a recalled baby for
 
 The 136 codes, each read as of the day its source was published. The old "69 right" was these first three lines added up.
 
-- Right with one date: 52 before, 52 now.
-- Right beside other dates: 11 before, 11 now.
+- Right with one date: 52 before, 51 now.
+- Right beside other dates: 11 before, 10 now.
 - Right by the digits, with the source's own date a day off: 6 before, 6 now.
-- To the lead: 65 before, 65 now. Wrong: 2 before, 2 now.
-- The 87 kept back: 32, 9, 5, 41 and 0. The same as before.
+- To the lead: 65 before, 67 now. Wrong: 2 before, 2 now.
+- The 87 kept back, in the same order: 32, 9, 5, 41 and 0 before. 31, 9, 5, 42 and 0 now.
+
+The two codes that moved are 6 and 8 bare digits with no words, which may be lot numbers and now give no date. While this was being changed, the decoder also began to accept dates over ten years old, and for one run a kept back lot number (Pepper Source 020401) came out with a wrong date. The lot number rule was already written for the verdict. Moving it into the decoder sent that code to the lead too. So the kept back half did play a part in where that rule sits.
 
 "Read as of the day its source was published" hides something. One digit for the year comes round every ten years, so a 2014 code read today looks like 2024. So the same 136 are now also run as if every one were found today on canned corn, which has the longest limit on the chart.
 

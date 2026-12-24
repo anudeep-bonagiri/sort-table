@@ -123,6 +123,8 @@ test("a printed date over ten years old is TOSS, not a shrug", () => {
 test("bare 6 or 8 digits with no words may be a lot number", () => {
   assert.equal(run("123127", "can-low-acid").call, "ASK");
   assert.equal(run("20271231", "can-low-acid").call, "ASK");
+  assert.match(run("123127", "can-low-acid").why, /lot number/);
+  assert.deepEqual(decodeStamp("123127", TODAY).candidates, []); // so no date is shown for it either
 });
 test("a date further ahead than the food is ever dated is ASK", () => {
   assert.equal(run("BEST BY 12/22/2035", "can-low-acid").call, "ASK");

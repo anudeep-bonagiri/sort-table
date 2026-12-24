@@ -91,8 +91,8 @@ const ask = (why: string, rule: Verdict["rule"] = "ours"): Verdict => ({ call: "
 
 /** What the stamp and the chart say. Use decide() for anything a person acts on: it adds the recall check and the look at the pack. */
 export function judge(decoded: Decoded, row: ChartRow, today: string): Verdict {
-  if (!decoded.candidates.length || decoded.kind === null) return ask("The decoder does not know this stamp format.");
   if (decoded.digits && !decoded.code) return ask("These digits have no words and no slashes, so they may be a lot number and not a date.");
+  if (!decoded.candidates.length || decoded.kind === null) return ask("The decoder does not know this stamp format.");
   const all = decoded.candidates.map((c) => judgeOne(c.iso, decoded, row, today));
   const calls = new Set(all.map((v) => v.call));
   if (calls.size > 1) return ask(`The stamp could mean ${all.length} dates and they give different answers (${[...calls].join(", ")}).`);

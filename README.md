@@ -31,10 +31,10 @@ Steps 2, 3, 5 and 6 are plain code with no AI. The rules, and which of them are 
 
 | | All 136 | The 87 kept back |
 |---|---|---|
-| Right, one date | 52 | 32 |
-| Right, shown beside other dates | 11 | 9 |
+| Right, one date | 51 | 31 |
+| Right, shown beside other dates | 10 | 9 |
 | Right, and the source's own date is a day off | 6 | 5 |
-| Sent to the lead | 65 | 41 |
+| Sent to the lead | 67 | 42 |
 | Wrong | 2 | 0 |
 
 Each code was read as of the day its source was published. A code from 2014 read today looks like one from 2024, because one digit for the year comes round every ten years. So the same 136 were also run as if found today on canned corn: 5 were keep, none of them too old. 12 asked for a look first, and 7 of those are too old to keep. An earlier version said keep for all 7.
