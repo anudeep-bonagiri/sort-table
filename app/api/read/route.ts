@@ -1,8 +1,12 @@
 import { connected, readTwice, NotConnected } from "../../../lib/reader.ts";
+import { makeLimiter } from "../../../lib/limit.ts";
 
 // Gemini takes these. Anything else is refused before a call is made.
 const TYPES = ["image/jpeg", "image/png", "image/webp", "image/heic", "image/heif"];
 const MAX_BYTES = 15 * 1024 * 1024;
+
+// Each photo costs two Gemini calls, so one visitor gets 20 photos in 10 minutes.
+const allow = makeLimiter(20, 10 * 60 * 1000);
 
 const say = (status: number, error: string) => Response.json({ error }, { status });
 
@@ -17,6 +21,9 @@ export function GET() {
 // POST a form with one field, "photo". Answers two reads, and the stamp only when they agree.
 export async function POST(req: Request) {
   if (!connected()) return say(503, "Photo read is not connected. GEMINI_API_KEY is not set on the server.");
+  const who = req.headers.get("x-real-ip") ?? req.headers.get("x-forwarded-for")?.split(",")[0].trim() ?? "unknown";
+  if (!allow(who)) return say(429, "That is a lot of photos. Try again in 10 minutes.");
+  if (Number(req.headers.get("content-length") ?? 0) > MAX_BYTES + 100_000) return say(413, "That photo is too big. Send one under 15 MB.");
   const form = await req.formData().catch(() => null);
   const photo = form?.get("photo");
   if (!photo || typeof photo === "string" || photo.size === 0) return say(400, 'Send one photo as form field "photo".');
