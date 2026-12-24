@@ -85,6 +85,7 @@ An item counts toward "kept past its printed date" only when its type is best by
 ## Not handled yet
 
 - Maker specific codes with letters for months or plants.
+- `BEST USED BY` with no IF, `B.B.` with dots, and dates such as `2013 June 12`. These turned up in the held out codes, so they were left alone to keep that test honest.
 - Bare 4 digits meant as MMYY, MMDD, MDDY or YMDD. They are read as day-of-year codes, and the two readings usually disagree, which sends them to the lead.
 
 ## How it is measured
