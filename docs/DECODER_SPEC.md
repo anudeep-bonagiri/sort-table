@@ -1,0 +1,76 @@
+# Date decoder spec
+
+The decoder is plain code. It takes the stamp text as copied from the label and today's date. It returns every date the stamp could mean. It never guesses. A stamp it does not know returns no dates, and the verdict is "ask the lead".
+
+All dates are calendar dates with no time and no time zone. "Today" is the date on the volunteer's phone.
+
+## 1. Date type
+
+The words next to the date set the type. Matching ignores case.
+
+| Words on the label | Type |
+| --- | --- |
+| BEST BY, BEST BEFORE, BEST IF USED BY, BEST IF USED BEFORE, BB, BBE | best by |
+| USE BY, EXP, EXPIRES, EXPIRY, DO NOT USE AFTER | use by |
+| SELL BY | sell by |
+| PACKED ON, PACKED, PKD, MFG, MFD | pack date |
+| no words, full date | unlabelled, handled like best by |
+| no words, 4 or 5 digits | pack code (day of year) |
+
+## 2. Full dates
+
+- `YYYY-MM-DD`, `YYYY/MM/DD`: one meaning.
+- `A/B/YYYY` or `A/B/YY` (also with `-` or `.`): month/day/year, and day/month/year too when that is also a real date. Both meanings are returned when they differ.
+- `MM/YYYY`: the last day of that month.
+- `MON DD YYYY`, `MON DD, YYYY`, `DD MON YYYY`, `DDMONYYYY`: one meaning.
+- `MON YYYY`: the last day of that month.
+- `A MON B` with two 2 digit numbers: day A in year 20B, and year 20A day B, when each is a real date.
+- 6 bare digits: MMDDYY, DDMMYY and YYMMDD, each kept when it is a real date.
+- 8 bare digits: YYYYMMDD and MMDDYYYY, each kept when it is a real date.
+- A 2 digit year YY means 20YY.
+- A full date is kept only when its year is within 10 years of today, before or after.
+- `MM/YY`, `MM/DD` with no year, and `MON NN` are not decoded. They could be a month and year or a month and day.
+
+## 3. Day-of-year pack codes
+
+A bare number of 4 or 5 digits is read as a pack code.
+
+- 4 digits: `YDDD` (year digit, then day of year) and `DDDY` (day of year, then year digit).
+- 5 digits: `YYDDD` and `DDDYY`.
+- Day of year runs 001 to 365, and 366 only in a leap year. Day 000 and days above 366 are not valid.
+- A year is a leap year when it divides by 4, except century years, which must divide by 400.
+- A single year digit means the most recent year ending in that digit whose date is not after today. Only the 10 years ending this year are tried. Example: on 2026-12-23, digit 4 means 2024 and digit 7 means 2017.
+- If the most recent matching year does not have that day (day 366 in a year that is not a leap year), there is no date for that reading. The decoder does not fall back 10 more years.
+- A 2 digit year YY means 20YY. It is kept only when the date is not after today and the year is one of the 10 years ending this year.
+- A pack date cannot be in the future. Any reading after today is dropped.
+- Example: `4193` read on 2026-12-23 is day 193 of 2024, which is July 11, 2024. The other reading, day 419, is not valid.
+
+## 4. Unknown formats
+
+Anything else returns no dates. That includes maker codes with letters such as `A70319R 23:16`, an empty stamp and the word UNREADABLE.
+
+## 5. Verdict
+
+The verdict uses one chart line picked by food type. A chart line has one of three rules: a time limit after the date, "discard after date", or "inspect".
+
+For each date the stamp could mean:
+
+1. Inspect line: CHECK, with the chart's own words.
+2. Use by: KEEP on or before the date, TOSS after it. Use by dates are never extended.
+3. Best by, sell by or unlabelled: KEEP on or before the date. After it, a "discard after date" line gives TOSS. A time limit line gives KEEP through the last day of the limit and TOSS after.
+4. Pack date or pack code: a "discard after date" line gives ASK THE LEAD. A time limit line gives KEEP through the last day of the limit counted from the pack date. After that it gives CHECK, not TOSS, because the chart counts from the printed date and a pack date is earlier than that.
+
+Adding a limit: years and months move the calendar date and clamp to the last day of a shorter month (Feb 29 plus 1 year is Feb 28). Weeks are 7 days.
+
+If every meaning gives the same verdict, that verdict stands and the screen shows the oldest date. If the meanings give different verdicts, the verdict is ASK THE LEAD.
+
+No dates gives ASK THE LEAD.
+
+## 6. The tally
+
+An item counts toward "kept past its printed date" only when its type is best by, sell by or unlabelled, today is after the date, and the verdict is KEEP. Pack codes never count.
+
+## Not handled yet
+
+- Maker specific codes with letters for months or plants.
+- Bare 4 digits meant as MMYY or MMDD. They are read as day-of-year codes, and the two readings usually disagree, which sends them to the lead.
