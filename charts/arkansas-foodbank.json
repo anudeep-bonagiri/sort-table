@@ -1,0 +1,291 @@
+{
+  "id": "arkansas-foodbank-2025-07",
+  "name": "Arkansas Foodbank shelf life chart",
+  "publisher": "Arkansas Foodbank",
+  "title": "Food Rescue Donation Guidelines, page \"Shelf Life After Expiration Date\"",
+  "url": "https://arkansasfoodbank.org/wp-content/uploads/2025/07/Donation-Guidelines-Arkansas-Foodbank-7.25.pdf",
+  "fetched": "2026-12-23",
+  "basis": "Shelf life after code date",
+  "note": "Copied line by line from the published PDF. The PDF says it is based on a Central Texas Food Bank document.",
+  "rows": [
+    {
+      "id": "can-low-acid",
+      "section": "Shelf stable",
+      "label": "Canned goods (low acidity)",
+      "rule": "limit",
+      "limit": {
+        "amount": 3,
+        "unit": "year"
+      },
+      "text": "3 years after code date",
+      "examples": "meat/poultry, soups, stews, pasta, potatoes, corn, carrots, spinach, peas, beets, beans, pumpkin"
+    },
+    {
+      "id": "can-high-acid",
+      "section": "Shelf stable",
+      "label": "Canned goods (high acidity)",
+      "rule": "limit",
+      "limit": {
+        "amount": 18,
+        "unit": "month"
+      },
+      "text": "18 months after code date",
+      "examples": "tomato products, fruits, sauerkraut, foods in vinegar-based sauces/dressings"
+    },
+    {
+      "id": "dry-staples",
+      "section": "Shelf stable",
+      "label": "Dry beans, rice, pasta, ramen",
+      "rule": "limit",
+      "limit": {
+        "amount": 2,
+        "unit": "year"
+      },
+      "text": "2 years after code date"
+    },
+    {
+      "id": "boxed",
+      "section": "Shelf stable",
+      "label": "Boxed/bagged goods: cereal, crackers, mixes, etc.",
+      "rule": "limit",
+      "limit": {
+        "amount": 1,
+        "unit": "year"
+      },
+      "text": "1 year after code date"
+    },
+    {
+      "id": "sauces",
+      "section": "Shelf stable",
+      "label": "Sauces, condiments, dressings",
+      "rule": "limit",
+      "limit": {
+        "amount": 1,
+        "unit": "year"
+      },
+      "text": "1 year after code date"
+    },
+    {
+      "id": "beverages",
+      "section": "Shelf stable",
+      "label": "Beverages",
+      "rule": "limit",
+      "limit": {
+        "amount": 1,
+        "unit": "year"
+      },
+      "text": "1 year after code date"
+    },
+    {
+      "id": "chips",
+      "section": "Shelf stable",
+      "label": "Chips",
+      "rule": "limit",
+      "limit": {
+        "amount": 2,
+        "unit": "month"
+      },
+      "text": "2 months after code date"
+    },
+    {
+      "id": "mayo",
+      "section": "Shelf stable",
+      "label": "Mayonnaise/cream-based items",
+      "rule": "limit",
+      "limit": {
+        "amount": 3,
+        "unit": "month"
+      },
+      "text": "3 months after code date"
+    },
+    {
+      "id": "baby",
+      "section": "Shelf stable",
+      "label": "Baby food/adult formula",
+      "rule": "discard_after_date",
+      "text": "Discard after date"
+    },
+    {
+      "id": "juice",
+      "section": "Dairy/cooler",
+      "label": "Juice",
+      "rule": "limit",
+      "limit": {
+        "amount": 3,
+        "unit": "week"
+      },
+      "text": "3 weeks after code date"
+    },
+    {
+      "id": "milk",
+      "section": "Dairy/cooler",
+      "label": "Milk",
+      "rule": "limit",
+      "limit": {
+        "amount": 1,
+        "unit": "week"
+      },
+      "text": "1 week after code date"
+    },
+    {
+      "id": "cheese-soft",
+      "section": "Dairy/cooler",
+      "label": "Cheese (soft)",
+      "rule": "limit",
+      "limit": {
+        "amount": 1,
+        "unit": "week"
+      },
+      "text": "1 week after code date"
+    },
+    {
+      "id": "cheese-hard",
+      "section": "Dairy/cooler",
+      "label": "Cheese (hard)",
+      "rule": "limit",
+      "limit": {
+        "amount": 1,
+        "unit": "month"
+      },
+      "text": "1 month after code date"
+    },
+    {
+      "id": "eggs",
+      "section": "Dairy/cooler",
+      "label": "Eggs",
+      "rule": "limit",
+      "limit": {
+        "amount": 3,
+        "unit": "week"
+      },
+      "text": "3 weeks after code date"
+    },
+    {
+      "id": "yogurt",
+      "section": "Dairy/cooler",
+      "label": "Yogurt, sour cream, dips",
+      "rule": "limit",
+      "limit": {
+        "amount": 2,
+        "unit": "week"
+      },
+      "text": "2 weeks after code date"
+    },
+    {
+      "id": "salsa",
+      "section": "Dairy/cooler",
+      "label": "Salsa, pesto",
+      "rule": "discard_after_date",
+      "text": "Discard after date"
+    },
+    {
+      "id": "hummus",
+      "section": "Dairy/cooler",
+      "label": "Hummus",
+      "rule": "limit",
+      "limit": {
+        "amount": 1,
+        "unit": "week"
+      },
+      "text": "1 week after code date"
+    },
+    {
+      "id": "prepared",
+      "section": "Dairy/cooler",
+      "label": "Prepared dishes or meals",
+      "rule": "limit",
+      "limit": {
+        "amount": 3,
+        "unit": "day"
+      },
+      "text": "3 days after code date"
+    },
+    {
+      "id": "salads",
+      "section": "Dairy/cooler",
+      "label": "Salads",
+      "rule": "limit",
+      "limit": {
+        "amount": 3,
+        "unit": "day"
+      },
+      "text": "3 days after code date"
+    },
+    {
+      "id": "frozen-meat",
+      "section": "Frozen",
+      "label": "All assorted meats/poultry",
+      "rule": "limit",
+      "limit": {
+        "amount": 2,
+        "unit": "month"
+      },
+      "text": "2 months after code date"
+    },
+    {
+      "id": "frozen-produce",
+      "section": "Frozen",
+      "label": "Fruits, vegetables",
+      "rule": "limit",
+      "limit": {
+        "amount": 6,
+        "unit": "month"
+      },
+      "text": "6 months after code date"
+    },
+    {
+      "id": "ice-cream",
+      "section": "Frozen",
+      "label": "Ice cream",
+      "rule": "limit",
+      "limit": {
+        "amount": 2,
+        "unit": "month"
+      },
+      "text": "2 months after code date"
+    },
+    {
+      "id": "bread-fresh",
+      "section": "Bread/pastry",
+      "label": "Fresh",
+      "rule": "limit",
+      "limit": {
+        "amount": 4,
+        "unit": "day"
+      },
+      "text": "4 days after code date"
+    },
+    {
+      "id": "bread-frozen",
+      "section": "Bread/pastry",
+      "label": "Frozen",
+      "rule": "limit",
+      "limit": {
+        "amount": 1,
+        "unit": "month"
+      },
+      "text": "1 month after code date"
+    },
+    {
+      "id": "bread-cream",
+      "section": "Bread/pastry",
+      "label": "Containing cream",
+      "rule": "inspect",
+      "text": "Throw away if not kept refrigerated/frozen"
+    },
+    {
+      "id": "produce-packaged",
+      "section": "Produce",
+      "label": "Packaged produce (bagged lettuce, etc.)",
+      "rule": "inspect",
+      "text": "Discard if moldy, has a slimy look or feel, or is overly soft or discolored"
+    },
+    {
+      "id": "produce-cut",
+      "section": "Produce",
+      "label": "Cut produce",
+      "rule": "inspect",
+      "text": "Discard if moldy, has a slimy look or feel, or is overly soft or discolored"
+    }
+  ]
+}
