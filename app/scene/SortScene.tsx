@@ -2,7 +2,6 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { CALL_WORDS, Table, type Snap } from "./table.ts";
-import { usePhotoRead, PHOTO_READ_LINE } from "../photo-read.ts";
 
 export default function SortScene() {
   const root = useRef<HTMLElement>(null);
@@ -13,7 +12,6 @@ export default function SortScene() {
   const table = useRef<Table | null>(null);
   const [snap, setSnap] = useState<Snap | null>(null);
   const [sound, setSound] = useState(false);
-  const photoRead = usePhotoRead();
 
   useEffect(() => {
     const t = new Table(canvas.current!, root.current!, grab.current!, setSnap);
@@ -64,7 +62,7 @@ export default function SortScene() {
         <span>{s && !first ? s.headline : "This can says 4193."}</span> <span>Keep it or bin it?</span>
       </h1>
 
-      {first && <p className="what">Pantry volunteers bin good food over stamps like this. Sort five.</p>}
+      {first && <p className="what">Pantry volunteers bin good food over stamps like this.</p>}
 
       <div className="top">
         <strong>Sort Table</strong>
@@ -93,9 +91,7 @@ export default function SortScene() {
       </div>
 
       <p className="hint">
-        Or push the can left or right. Then see the food bank chart line that decides.
-        <span className="keys"> Arrow keys work too.</span>
-        <small>Typed example {Math.min((s?.index ?? 0) + 1, s?.total ?? 5)} of {s?.total ?? 5}</small>
+        <small>{Math.min((s?.index ?? 0) + 1, s?.total ?? 5)} of {s?.total ?? 5}</small>
       </p>
 
       <div ref={work} className={`work${s?.working ? " on" : ""}`}>
@@ -135,7 +131,6 @@ export default function SortScene() {
 
       <div className="strip">
         <a className="go" href="#own">Type your own stamp</a>
-        <span className="photo">{PHOTO_READ_LINE[photoRead]}</span>
       </div>
     </section>
   );

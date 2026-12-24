@@ -6,7 +6,6 @@ import { CHARTS } from "../lib/charts.ts";
 import { decodeStamp, iso, sayDate, KIND_LABEL } from "../lib/decode.ts";
 import { judge } from "../lib/verdict.ts";
 import type { RecallResult } from "../lib/recall.ts";
-import { usePhotoRead, PHOTO_READ_WHY } from "./photo-read.ts";
 
 const CALL_WORDS = { KEEP: "KEEP", CHECK: "CHECK", TOSS: "TOSS", ASK: "ASK THE LEAD" } as const;
 
@@ -31,7 +30,6 @@ export default function OwnStamp() {
   const [rowId, setRowId] = useState("");
   const [isExample, setIsExample] = useState(false);
   const [tally, setTally] = useState(0);
-  const photoRead = usePhotoRead();
   const [brand, setBrand] = useState("");
   const [product, setProduct] = useState("");
   const [recall, setRecall] = useState<{ state: "idle" | "loading" } | { state: "done"; data: RecallResult } | { state: "error"; message: string }>({ state: "idle" });
@@ -102,7 +100,7 @@ export default function OwnStamp() {
 
       <section>
         <h2>The item</h2>
-        <p className="notice">{PHOTO_READ_WHY[photoRead]} Type the stamp exactly as printed on the item.</p>
+        <p className="notice">Type the stamp exactly as printed.</p>
         <label htmlFor="stamp">Date stamp</label>
         <input id="stamp" className="stamp" autoComplete="off" autoCapitalize="characters" spellCheck={false} placeholder="4193" value={stamp}
           onChange={(e) => { setStamp(e.target.value); setIsExample(false); }} />
@@ -214,7 +212,7 @@ export default function OwnStamp() {
           <span className="n">{tally}</span>
           <span>item{tally === 1 ? "" : "s"} kept today that {tally === 1 ? "was" : "were"} past the printed date.</span>
         </div>
-        <p className="hint">Counted on this phone only. The shared pantry tally is not connected yet.</p>
+        <p className="hint">Counted on this phone.</p>
       </section>
 
       <details className="fold">
@@ -223,7 +221,6 @@ export default function OwnStamp() {
           <li>The five items on the table are typed example stamps. They are not photos and never count in the tally.</li>
           <li>Each date is worked out in this browser by the decoder in lib/decode.ts. Each verdict comes from lib/verdict.ts and the chart file charts/arkansas-foodbank.json.</li>
           <li>Ink dots on tin are what was read. A pink sticker is what the code worked out.</li>
-          <li>{PHOTO_READ_WHY[photoRead]} No photo has been read on this page.</li>
           <li>Chart: <a href={chart.url} target="_blank" rel="noopener noreferrer">{chart.publisher}, {chart.title}</a>. There is one chart file, so there is no chart switch.</li>
           <li>Recall lookups use openFDA food enforcement data, which is updated weekly. No match does not clear an item.</li>
           <li>Sounds are made in the browser and stay off until you turn the switch on.</li>
