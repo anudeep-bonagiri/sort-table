@@ -87,6 +87,10 @@ export default function OwnStamp() {
   const read = photo?.state === "done" && photo.read.agreed && !sure; // read off a photo and not confirmed yet
   const verdict = today && decoded && row && !read ? decide(decoded, row, chart, today, { look: look?.key === thisItem ? look.answer : null, recall: known }) : null;
   const looking = photo !== null && photo.state !== "error"; // a photo is on screen, so typing steps aside
+  // The question comes up where the last button was. A double tap must not answer it, and "not sure" sits first.
+  const shown = useRef(0);
+  const asking = verdict?.first === "look" ? thisItem : null;
+  useEffect(() => { shown.current = Date.now(); }, [asking]);
   const figure = useRef<HTMLElement>(null);
   const sticker = useRef<HTMLElement>(null);
   useEffect(() => {
@@ -255,8 +259,8 @@ export default function OwnStamp() {
             ? <p className="why">{verdict.older} The stamp cannot tell them apart.</p>
             : <ul className="open">{known.state === "none" && known.open.map((o) => <li key={o}>{o}</li>)}</ul>}
           <div className="rowbtn">
-            <button onClick={() => setLook({ key: thisItem, answer: "no" })}>No</button>
             <button onClick={() => setLook({ key: thisItem, answer: "yes" })}>Yes, or not sure</button>
+            <button onClick={() => { if (Date.now() - shown.current > 600) setLook({ key: thisItem, answer: "no" }); }}>No</button>
           </div>
         </section>
       )}
