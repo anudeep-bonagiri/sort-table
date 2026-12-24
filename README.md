@@ -11,8 +11,13 @@ Pantry volunteers bin good food because date stamps are hard to read and "best b
 - **One published chart.** [charts/arkansas-foodbank.json](charts/arkansas-foodbank.json) is copied line by line from the [Arkansas Foodbank donation guidelines](https://arkansasfoodbank.org/wp-content/uploads/2025/07/Donation-Guidelines-Arkansas-Foodbank-7.25.pdf). Charts are data files, so adding one needs no code change.
 - **One screen.** Five typed example stamps to sort, then a form: type the stamp, pick the food type, see what was read, what code worked out and which chart line applied.
 - **Possible recall lookup.** Brand and product words are searched in openFDA food enforcement data. That data is updated weekly, so the screen only ever says "possible match" or "no match in this data". It never says an item is clear.
+- **A printout for people with no phone.** `/print` makes two pages from the same chart file. One is a sheet for the sort table with the oldest best by date to keep this week for each food. The other is a shelf sign in English and Spanish, so the family who takes the food home does not bin it over the date. A test checks that sheet and screen agree for every print day over four years. The Spanish has not been checked by a native speaker yet.
 - **A tally** of items kept past their printed date, stored on the phone.
 - **The photo read, on the server only.** `POST /api/read` takes one photo, asks Gemini to copy the stamp twice and gives back a stamp only when both reads match. Gemini copies text. It decides nothing. The code is in [lib/reader.ts](lib/reader.ts).
+
+## Why the printout
+
+Keeping a can at the sort table is half the job. In a January 2025 Harris Poll of 2,069 US adults, [88% said they discard food near or past the label date at least occasionally](https://refed.org/articles/confusion-over-food-date-labels-has-grown-according-to-new-national-survey). In a study of 105 food pantries, [volunteers who knew the food was fine still held it back](https://www.ksl.com/article/37827238), because they did not want clients to feel like second-class citizens. Paper covers the dates a person can read. The phone is for the stamps they cannot.
 
 ## Not built yet
 

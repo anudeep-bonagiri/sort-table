@@ -70,6 +70,16 @@ No dates gives ASK THE LEAD.
 
 An item counts toward "kept past its printed date" only when its type is best by, sell by or unlabelled, today is after the date, and the verdict is KEEP. Pack codes never count.
 
+## 7. The printed sheet
+
+`/print` gives each chart line one "keep if this or later" date, for best by, sell by and unlabelled dates only.
+
+- A sheet covers 7 days, today and the 6 after it. Dates are worked out for the last of those days, so the sheet never keeps something the chart would toss during its week. An item just older than the printed date goes to the lead, not the bin.
+- The printed date is the oldest one that gives KEEP on that last day, using the same limit sum as section 5. The day before it gives TOSS.
+- Limits counted in days or weeks are printed as a rule ("Up to 3 weeks past the date").
+- "Discard after date" lines say "Never past the date". "Inspect" lines show the chart's own words.
+- Pack codes are not on the sheet. They need the phone or the lead.
+
 ## Not handled yet
 
 - Maker specific codes with letters for months or plants.

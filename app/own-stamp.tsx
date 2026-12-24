@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { CHARTS } from "../lib/charts.ts";
 import { decodeStamp, iso, sayDate, KIND_LABEL } from "../lib/decode.ts";
@@ -200,6 +201,12 @@ export default function OwnStamp() {
           <button onClick={next}>Next item</button>
         </div>
       )}
+
+      <section>
+        <h2>For people with no phone</h2>
+        <p style={{ margin: 0 }}>Two pages from the same chart: this week&apos;s oldest dates to keep, for the sort table, and a shelf sign in English and Spanish, so the family who takes the food home keeps it too.</p>
+        <Link className="source" href={{ pathname: "/print", query: rowId ? { food: rowId } : {} }}>Print the table sheet and shelf sign</Link>
+      </section>
 
       <section>
         <h2>Today</h2>

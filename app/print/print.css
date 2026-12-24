@@ -1,0 +1,53 @@
+/* Two sheets of paper lying on the table. On paper, only the sheets print. */
+.paper { max-width: 46rem; margin: 0 auto; padding: 1rem 1rem 4rem; }
+.paper .bar { padding: 0.25rem 0 1.5rem; }
+.paper .bar a { display: inline-flex; align-items: center; min-height: 44px; color: var(--cream); font: 800 15px/1 var(--mono); font-stretch: 75%; word-spacing: -0.3em; text-underline-offset: 4px; }
+.paper h1 { margin: 0.5rem 0 0.6rem; font: 800 clamp(24px, 6.6vw, 40px)/1.14 var(--mono); font-stretch: 75%; letter-spacing: -0.02em; word-spacing: -0.3em; text-wrap: balance; }
+.paper .bar p { margin: 0 0 1rem; max-width: 34rem; }
+.paper label { display: block; font-weight: 700; margin-bottom: 0.3rem; }
+.paper select { display: block; width: 100%; max-width: 30rem; min-height: 48px; padding: 0.6rem 0.75rem; border: 2px solid var(--ink); border-radius: 3px; background: #fffdf6; color: var(--ink); }
+.paper button { min-height: 50px; margin: 0.9rem 0; padding: 0 1.3rem; border: 0; border-radius: 3px; background: var(--cream); color: var(--ink); font-weight: 700; cursor: pointer; }
+.paper .bar .note { margin: 0; font-size: 0.92rem; }
+.paper :focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
+
+.sheet { background: #fffdf6; color: var(--ink); padding: 1.4rem 1.1rem; margin-bottom: 1.5rem; box-shadow: 0 3px 0 rgba(16, 20, 15, 0.22); }
+.sheet h2 { margin: 0 0 0.6rem; font: 800 1.45rem/1.15 var(--mono); font-stretch: 75%; letter-spacing: -0.02em; word-spacing: -0.3em; text-wrap: balance; }
+.sheet p { margin: 0 0 0.7rem; }
+.sheet .rules { margin: 0 0 0.9rem; padding: 0.6rem 0.8rem 0.6rem 1.9rem; border: 2px solid var(--ink); }
+.sheet table { width: 100%; border-collapse: collapse; }
+.sheet th { text-align: left; padding: 0.8rem 0 0.25rem; font: 700 0.95rem/1.2 var(--text); }
+.sheet td { padding: 0.3rem 0; border-top: 1px solid var(--ink); vertical-align: top; }
+.sheet td:first-child { padding-right: 0.8rem; }
+.sheet td + td { width: 45%; }
+.sheet small { display: block; font-size: 0.82em; line-height: 1.25; }
+.sheet .date { font: 800 0.92rem/1.5 var(--mono); font-stretch: 75%; word-spacing: -0.25em; }
+.sheet .from { margin: 1rem 0 0; font-size: 0.8rem; line-height: 1.35; overflow-wrap: anywhere; }
+
+.sign div + div { margin-top: 1.4rem; padding-top: 1.4rem; border-top: 3px solid var(--ink); }
+.sign .baby { margin-top: 1.4rem; padding: 0.6rem 0.8rem; border: 2px solid var(--ink); }
+.sign .foods { font-weight: 700; }
+.sign h2 { font-size: 1.7rem; }
+.sign .long { font-size: 1.15rem; }
+.sign .long b { display: inline-block; margin-right: 0.3rem; font: 800 2.6rem/1 var(--mono); font-stretch: 75%; letter-spacing: -0.02em; word-spacing: -0.3em; }
+
+@page { size: letter; margin: 0.5in; }
+@media print {
+  body { background: #fff; }
+  .paper { max-width: none; padding: 0; }
+  .paper .bar { display: none; }
+  .sheet { background: none; box-shadow: none; padding: 0; margin: 0; break-inside: avoid; }
+  .sheet + .sheet { break-before: page; }
+  .sheet:not(.sign) { font-size: 10pt; line-height: 1.2; }
+  .sheet p { margin-bottom: 5pt; }
+  .sheet .rules { margin-bottom: 4pt; padding-top: 4pt; padding-bottom: 4pt; }
+  .sheet:not(.sign) h2 { font-size: 19pt; }
+  .sheet th { padding: 5pt 0 1.5pt; font-size: 10pt; }
+  .sheet td { padding: 1.6pt 0; }
+  .sheet .date { font-size: 10pt; line-height: 1.2; }
+  .sheet .from { margin-top: 6pt; font-size: 7.5pt; }
+  .sign { font-size: 15pt; line-height: 1.3; }
+  .sign p { margin-bottom: 9pt; }
+  .sign h2 { font-size: 30pt; }
+  .sign .long { font-size: 19pt; }
+  .sign .long b { font-size: 50pt; }
+}
