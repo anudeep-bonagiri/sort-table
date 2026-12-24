@@ -371,7 +371,7 @@ export class Table {
 
   private pointerDown(e: PointerEvent) {
     if (this.phase !== "idle" && !(this.phase === "done" && this.cur.verdict.call === "ASK")) return;
-    void this.loadMatter();
+    void this.loadMatter().catch(() => {});
     this.touched = true;
     this.pointer = e.pointerId;
     this.grab.setPointerCapture(e.pointerId);
@@ -439,8 +439,10 @@ export class Table {
     this.phase = "fly";
     this.flyTo = where;
     this.emit();
-    await this.loadMatter();
-    const M = this.M!, body = this.body!;
+    // On a slow connection the sliding code can arrive late or not at all. The throw still has to land.
+    await Promise.race([this.loadMatter().catch(() => {}), new Promise((ok) => setTimeout(ok, 500))]);
+    if (!this.M || !this.body) return this.land(where);
+    const M = this.M, body = this.body;
     const t = this.target(where);
     const dx = t.x - it.x, dy = t.y - it.y, d = Math.hypot(dx, dy) || 1;
     // With this much table drag a can travels about 17 steps of its starting speed. Give it enough to arrive.
@@ -564,7 +566,7 @@ export class Table {
         it.x = L.cx - 12 * k * k;
         it.rot = -0.05 * k * k;
       }
-      if (e > 1200 && !this.M) void this.loadMatter();
+      if (e > 1200 && !this.M) void this.loadMatter().catch(() => {});
     } else if (this.phase === "fly" && this.M && this.body && this.engine) {
       this.acc += dt;
       while (this.acc >= 16.67) {

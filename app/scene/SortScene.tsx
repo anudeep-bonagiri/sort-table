@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { usePhotoOn } from "../photo-read.ts";
 import { CALL_WORDS, Table, type Snap } from "./table.ts";
 
 export default function SortScene() {
@@ -12,6 +13,7 @@ export default function SortScene() {
   const table = useRef<Table | null>(null);
   const [snap, setSnap] = useState<Snap | null>(null);
   const [sound, setSound] = useState(false);
+  const own = usePhotoOn() ? "Photograph your own stamp" : "Type your own stamp";
 
   useEffect(() => {
     const t = new Table(canvas.current!, root.current!, grab.current!, setSnap);
@@ -123,14 +125,14 @@ export default function SortScene() {
             The chart says {CALL_WORDS.KEEP.toLowerCase()} for {final.keeps} of these five, toss for {final.tosses}, check or ask the lead for {final.others}. Typed examples, not in today&apos;s kept tally.
           </p>
           <div className="acts">
-            <a className="go" href="#own">Type your own stamp</a>
+            <a className="go" href="#own">{own}</a>
             <button className="again" onClick={() => act("again")}>Sort them again</button>
           </div>
         </div>
       )}
 
       <div className="strip">
-        <a className="go" href="#own">Type your own stamp</a>
+        <a className="go" href="#own">{own}</a>
       </div>
     </section>
   );

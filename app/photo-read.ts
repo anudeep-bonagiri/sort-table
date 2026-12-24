@@ -1,32 +1,52 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import type { DoubleRead } from "../lib/reader.ts";
 
-// What the server says about the photo read. "off" means GEMINI_API_KEY is not set there.
-export type PhotoRead = "checking" | "off" | "on" | "unknown";
-
-export function usePhotoRead(): PhotoRead {
-  const [state, setState] = useState<PhotoRead>("checking");
+// Asked once per page. True only when the server says it holds a Gemini key, and the photo button is drawn only then.
+let asked: Promise<boolean> | null = null;
+export function usePhotoOn(): boolean {
+  const [on, setOn] = useState(false);
   useEffect(() => {
-    fetch("/api/read")
-      .then((r) => (r.ok ? r.json() : null))
-      .then((b) => setState(b && typeof b.connected === "boolean" ? (b.connected ? "on" : "off") : "unknown"))
-      .catch(() => setState("unknown"));
+    asked ??= fetch("/api/read").then((r) => (r.ok ? r.json() : null)).then((b) => b?.connected === true).catch(() => false);
+    void asked.then(setOn);
   }, []);
-  return state;
+  return on;
 }
 
-// One short line for the page. With a key the server can read a photo, but this page has no photo button yet.
-export const PHOTO_READ_LINE: Record<PhotoRead, string> = {
-  checking: "Photo read: checking",
-  off: "Photo read: not connected",
-  on: "Photo read: key is set, no photo button on this page yet",
-  unknown: "Photo read: could not be checked",
-};
+const LONGEST = 1600;
 
-export const PHOTO_READ_WHY: Record<PhotoRead, string> = {
-  checking: "Checking whether the photo read is connected.",
-  off: "Photo read is not connected. GEMINI_API_KEY is not set on the server.",
-  on: "The server has a key for the photo read, but this page has no photo button yet.",
-  unknown: "The server did not say whether the photo read is connected.",
-};
+/** A phone photo is bigger than the server takes and bigger than the read needs. */
+async function shrink(file: Blob): Promise<Blob> {
+  let bmp: ImageBitmap;
+  try {
+    bmp = await createImageBitmap(file);
+  } catch {
+    throw new Error("That file is not a photo this browser can open. Try a JPEG or PNG, or type the stamp.");
+  }
+  const k = Math.min(1, LONGEST / Math.max(bmp.width, bmp.height));
+  const c = document.createElement("canvas");
+  c.width = Math.round(bmp.width * k);
+  c.height = Math.round(bmp.height * k);
+  c.getContext("2d")!.drawImage(bmp, 0, 0, c.width, c.height);
+  bmp.close();
+  const out = await new Promise<Blob | null>((ok) => c.toBlob(ok, "image/jpeg", 0.9));
+  if (!out) throw new Error("The photo could not be prepared. Type the stamp instead.");
+  return out;
+}
+
+export async function readPhoto(file: Blob, chart: string, today: string): Promise<DoubleRead> {
+  const form = new FormData();
+  form.append("photo", await shrink(file), "stamp.jpg");
+  form.append("chart", chart);
+  form.append("today", today);
+  let res: Response;
+  try {
+    res = await fetch("/api/read", { method: "POST", body: form });
+  } catch {
+    throw new Error("The photo could not be sent. Type the stamp instead.");
+  }
+  const body = await res.json().catch(() => null);
+  if (!res.ok || !body) throw new Error(`The photo was not read. ${body?.error ?? ""} Type the stamp instead.`.replace(/\s+/g, " "));
+  return body as DoubleRead;
+}

@@ -1,5 +1,5 @@
 // stranger: a fresh clone in a temporary folder installs, passes its tests and runs with no key, using only what the README says.
-// With no key the page still gives a verdict for a typed stamp and says the photo read is not connected. No Gemini call is made.
+// With no key the page still gives a verdict for a typed stamp and shows no photo button. No Gemini call is made.
 // Run: PLAYWRIGHT=/path/to/playwright node checks/stranger.mjs   (starts and stops its own server; BASE_URL is not used)
 import { spawn, execFileSync } from "node:child_process";
 import { mkdtempSync, rmSync, readFileSync } from "node:fs";
@@ -45,9 +45,8 @@ try {
   await page.goto(`${url}/?stamp=4193&food=can-low-acid`, { waitUntil: "networkidle", timeout: 30000 });
   const call = (await page.locator(".verdict .call").innerText({ timeout: 10000 }).catch(() => "nothing")).trim();
   if (call !== "KEEP") await done(fail, "the typed stamp 4193 on a low-acid can to give KEEP with no key", `"${call}"`);
-  const text = await page.locator("body").innerText();
-  if (!/photo read[^.]{0,20}not connected/i.test(text)) await done(fail, 'the page to say the photo read is "not connected" with no key', "no such words");
-  await done(pass, `fresh clone: install and ${tests} tests pass, no-key page gives KEEP for typed 4193 and says photo read not connected, /api/read answers 503, ${Math.round((Date.now() - t0) / 1000)} s`);
+  if (await page.locator("#own input[type=file]").count()) await done(fail, "no photo button with no key", "a photo button");
+  await done(pass, `fresh clone: install and ${tests} tests pass, no-key page gives KEEP for typed 4193 and shows no photo button, /api/read answers 503, ${Math.round((Date.now() - t0) / 1000)} s`);
 } catch (e) {
   await done(fail, "the clone to install and run", String(e.message).split("\n")[0]);
 }

@@ -1,11 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { CHARTS } from "../lib/charts.ts";
 import { decodeStamp, iso, sayDate, KIND_LABEL } from "../lib/decode.ts";
 import { judge } from "../lib/verdict.ts";
 import type { RecallResult } from "../lib/recall.ts";
+import type { DoubleRead, Read } from "../lib/reader.ts";
+import { readPhoto, usePhotoOn } from "./photo-read.ts";
 
 const CALL_WORDS = { KEEP: "KEEP", CHECK: "CHECK", TOSS: "TOSS", ASK: "ASK THE LEAD" } as const;
 
@@ -18,6 +20,15 @@ const EXAMPLES = [
   { stamp: "A70319R 23:16", row: "boxed" },
 ];
 
+// Two drawings for people with no can in hand. The page calls them drawings wherever they show.
+const DRAWN = [
+  { file: "drawn-can.jpg", label: "A drawn can" },
+  { file: "drawn-can-glare.jpg", label: "One with glare" },
+];
+
+type Photo = { state: "reading"; url: string } | { state: "done"; url: string; read: DoubleRead } | { state: "error"; url: string | null; message: string };
+const saw = (r: Read) => (r.lines.length ? r.lines.join(" ") : "could not read it");
+
 function localToday(): string {
   const d = new Date();
   return iso(d.getFullYear(), d.getMonth() + 1, d.getDate());
@@ -29,6 +40,9 @@ export default function OwnStamp() {
   const [stamp, setStamp] = useState("");
   const [rowId, setRowId] = useState("");
   const [isExample, setIsExample] = useState(false);
+  const photoOn = usePhotoOn();
+  const [photo, setPhoto] = useState<Photo | null>(null);
+  const turn = useRef(0); // only the newest photo may change the page
   const [tally, setTally] = useState(0);
   const [brand, setBrand] = useState("");
   const [product, setProduct] = useState("");
@@ -54,12 +68,46 @@ export default function OwnStamp() {
   const sections = useMemo(() => [...new Set(chart.rows.map((r) => r.section))], [chart]);
   const decoded = today && stamp.trim() ? decodeStamp(stamp, today) : null;
   const verdict = today && decoded && row ? judge(decoded, row, today) : null;
+  const looking = photo !== null && photo.state !== "error"; // a photo is on screen, so typing steps aside
+  const figure = useRef<HTMLElement>(null);
+  useEffect(() => {
+    // The picture at the top, the answer right under it.
+    if (photo?.state === "done") figure.current?.scrollIntoView({ block: "start" });
+  }, [photo]);
+
+  async function takePhoto(file: Blob, drawn = false) {
+    if (!today) return;
+    const mine = ++turn.current;
+    const url = URL.createObjectURL(file);
+    setPhoto({ state: "reading", url });
+    setStamp("");
+    setRowId("");
+    setIsExample(drawn);
+    try {
+      const read = await readPhoto(file, chartId, today);
+      if (mine !== turn.current) return;
+      setPhoto({ state: "done", url, read });
+      if (read.agreed) {
+        setStamp(read.stamp!);
+        setRowId(read.row ?? "");
+      }
+    } catch (e) {
+      if (mine === turn.current) setPhoto({ state: "error", url: null, message: e instanceof Error ? e.message : "The photo was not read." });
+    }
+  }
+
+  async function takeDrawing(file: string) {
+    const res = await fetch("/drawn/".concat(file)).catch(() => null);
+    if (res?.ok) void takePhoto(await res.blob(), true);
+  }
 
   function next() {
     if (verdict?.pastPrintedKept && !isExample && tallyKey) {
       localStorage.setItem(tallyKey, String(tally + 1));
       setTally(tally + 1);
     }
+    turn.current++;
+    setPhoto(null);
     setStamp("");
     setRowId("");
     setIsExample(false);
@@ -87,42 +135,71 @@ export default function OwnStamp() {
       </header>
 
       <section>
-        <h2>Chart in use</h2>
-        <select aria-label="Shelf-life chart" value={chartId} onChange={(e) => setChartId(e.target.value)}>
-          {CHARTS.map((c) => (
-            <option key={c.id} value={c.id}>{c.name}</option>
-          ))}
-          {CHARTS.length < 2 && <option disabled>Second chart: not added yet</option>}
-        </select>
-        <p className="hint">Copied line by line from the published chart. The pantry lead picks the chart.</p>
-        <a className="source" href={chart.url} target="_blank" rel="noopener noreferrer">{chart.publisher}: {chart.title}</a>
+        <h2>The item</h2>
+        {photoOn && (
+          <div className="photo">
+            <label className="shoot">
+              <input type="file" accept="image/*" onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ""; if (f) void takePhoto(f); }} />
+              {looking ? "Take another photo" : "Take a photo of the stamp"}
+            </label>
+            {!looking && <p className="hint">Get close, so the stamp fills the picture. No can in hand? Try a drawing.</p>}
+            <div className="chips">
+              {DRAWN.map((d) => <button key={d.file} className="chip" data-sample onClick={() => void takeDrawing(d.file)}>{d.label}</button>)}
+            </div>
+            {photo?.state === "error" && <p className="warn" role="alert">{photo.message}</p>}
+            {photo && photo.state !== "error" && (
+              <figure ref={figure} aria-busy={photo.state === "reading"}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={photo.url} alt={isExample ? "The drawn can" : "Your photo"} />
+                <figcaption aria-live="polite">
+                  {photo.state === "reading" ? <p>Two AI models are reading it.</p> : (
+                    <>
+                      <p>First look <b className="mono">{saw(photo.read.reads[0])}</b></p>
+                      <p>Second look <b className="mono">{saw(photo.read.reads[1])}</b></p>
+                      {photo.read.agreed && <p><strong>They match.</strong> Does the picture say that too?</p>}
+                    </>
+                  )}
+                </figcaption>
+              </figure>
+            )}
+          </div>
+        )}
+        {!looking && <>
+          <label htmlFor="stamp">{photoOn ? "Or type the stamp as printed" : "Type the stamp exactly as printed"}</label>
+          <input id="stamp" className="stamp" autoComplete="off" autoCapitalize="characters" spellCheck={false} placeholder="4193" value={stamp}
+            onChange={(e) => { turn.current++; setPhoto(null); setStamp(e.target.value); setIsExample(false); }} />
+        </>}
+        {(!looking || decoded) && <>
+          <label htmlFor="food">Food type (chart line)</label>
+          <select id="food" value={rowId} onChange={(e) => setRowId(e.target.value)}>
+            <option value="">Pick the food type</option>
+            {sections.map((s) => (
+              <optgroup key={s} label={s}>
+                {chart.rows.filter((r) => r.section === s).map((r) => (
+                  <option key={r.id} value={r.id}>{r.label}</option>
+                ))}
+              </optgroup>
+            ))}
+          </select>
+        </>}
+        {!looking && <>
+          {row?.examples && <p className="hint">Examples: {row.examples}</p>}
+          <p className="hint" style={{ marginTop: "0.9rem" }}>No item in hand? Try a typed example. These are not photos and do not count in the tally.</p>
+          <div className="chips">
+            {EXAMPLES.map((ex) => (
+              <button key={ex.stamp} className="chip" onClick={() => { turn.current++; setPhoto(null); setStamp(ex.stamp); setRowId(ex.row); setIsExample(true); }}>{ex.stamp}</button>
+            ))}
+          </div>
+        </>}
+        {looking && <button className="plain" onClick={() => { turn.current++; setPhoto(null); }}>Type it instead</button>}
       </section>
 
-      <section>
-        <h2>The item</h2>
-        <p className="notice">Type the stamp exactly as printed.</p>
-        <label htmlFor="stamp">Date stamp</label>
-        <input id="stamp" className="stamp" autoComplete="off" autoCapitalize="characters" spellCheck={false} placeholder="4193" value={stamp}
-          onChange={(e) => { setStamp(e.target.value); setIsExample(false); }} />
-        <label htmlFor="food">Food type (chart line)</label>
-        <select id="food" value={rowId} onChange={(e) => setRowId(e.target.value)}>
-          <option value="">Pick the food type</option>
-          {sections.map((s) => (
-            <optgroup key={s} label={s}>
-              {chart.rows.filter((r) => r.section === s).map((r) => (
-                <option key={r.id} value={r.id}>{r.label}</option>
-              ))}
-            </optgroup>
-          ))}
-        </select>
-        {row?.examples && <p className="hint">Examples: {row.examples}</p>}
-        <p className="hint" style={{ marginTop: "0.9rem" }}>No item in hand? Try a typed example. These are not photos and do not count in the tally.</p>
-        <div className="chips">
-          {EXAMPLES.map((ex) => (
-            <button key={ex.stamp} className="chip" onClick={() => { setStamp(ex.stamp); setRowId(ex.row); setIsExample(true); }}>{ex.stamp}</button>
-          ))}
-        </div>
-      </section>
+      {photo?.state === "done" && !photo.read.agreed && !decoded && (
+        <section className="verdict ASK" aria-live="polite">
+          <p className="call">{CALL_WORDS.ASK}</p>
+          <p className="why" style={{ margin: 0 }}>{photo.read.reads.some((r) => saw(r).includes("?")) ? "Part of the stamp is hidden." : photo.read.reads.some((r) => !r.lines.length) ? "The stamp could not be read." : "The two looks saw different stamps."} Nothing was guessed. Try a closer photo, or hand it to the lead.</p>
+        </section>
+      )}
 
       {decoded && !row && (
         <section><p className="why" style={{ margin: 0 }}>Pick the food type to get a verdict.</p></section>
@@ -134,7 +211,7 @@ export default function OwnStamp() {
           <p className="why">{verdict.why}</p>
           <dl>
             <div className="row">
-              <dt>Read <span className="tag">{isExample ? "typed example" : "typed by you"}</span></dt>
+              <dt>Read <span className="tag">{photo?.state === "done" ? (isExample ? "AI, from a drawing" : "AI, from your photo") : isExample ? "typed example" : "typed by you"}</span></dt>
               <dd className="mono">{decoded.raw}</dd>
             </div>
             <div className="row">
@@ -201,6 +278,18 @@ export default function OwnStamp() {
       )}
 
       <section>
+        <h2>Chart in use</h2>
+        <select aria-label="Shelf-life chart" value={chartId} onChange={(e) => setChartId(e.target.value)}>
+          {CHARTS.map((c) => (
+            <option key={c.id} value={c.id}>{c.name}</option>
+          ))}
+          {CHARTS.length < 2 && <option disabled>Second chart: not added yet</option>}
+        </select>
+        <p className="hint">Copied line by line from the published chart. The pantry lead picks the chart.</p>
+        <a className="source" href={chart.url} target="_blank" rel="noopener noreferrer">{chart.publisher}: {chart.title}</a>
+      </section>
+
+      <section>
         <h2>For people with no phone</h2>
         <p style={{ margin: 0 }}>Two pages from the same chart: this week&apos;s oldest dates to keep, for the sort table, and a shelf sign in English and Spanish, so the family who takes the food home keeps it too.</p>
         <Link className="source" href={{ pathname: "/print", query: rowId ? { food: rowId } : {} }}>Print the table sheet and shelf sign</Link>
@@ -215,9 +304,16 @@ export default function OwnStamp() {
         <p className="hint">Counted on this phone.</p>
       </section>
 
+      <section>
+        <h2>How often is it wrong?</h2>
+        <p style={{ margin: 0 }}>The date decoder was run on 136 real maker codes, most of them from FDA recall notices.</p>
+        <Link className="source" href="/how-often-wrong">See every code and what it got</Link>
+      </section>
+
       <details className="fold">
         <summary>What the table above runs on, and its limits</summary>
         <ul>
+          {photoOn && <li>A photo goes to two Gemini models, which copy the stamp and pick a chart line. They decide nothing. If the two do not match, the item goes to the lead.</li>}
           <li>The five items on the table are typed example stamps. They are not photos and never count in the tally.</li>
           <li>Each date is worked out in this browser by the decoder in lib/decode.ts. Each verdict comes from lib/verdict.ts and the chart file charts/arkansas-foodbank.json.</li>
           <li>Ink dots on tin are what was read. A pink sticker is what the code worked out.</li>
