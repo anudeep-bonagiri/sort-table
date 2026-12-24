@@ -246,8 +246,9 @@ export class Table {
       const cy = Math.min(head + gap + R, H - text - R);
       // The barrel and the box stop 24px short of the can.
       const side = W / 2 - R - 24;
-      const rb = W * 0.2;
-      const bh = W * 0.46;
+      // They shrink with the can, so they stay clear of the words above and below it.
+      const rb = Math.min(W * 0.2, R * 0.85);
+      const bh = Math.min(W * 0.46, R * 1.6);
       st.setProperty("--gap", `${gap}px`);
       L = {
         W, H, portrait, cx: W / 2, cy, R,

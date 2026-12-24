@@ -35,7 +35,7 @@ export function sheetLines(chart: Chart, today: string): SheetLine[] {
     if (row.rule === "discard_after_date") return { row, oldest: null, words: "Never past the date" };
     if (row.rule === "inspect") return { row, oldest: null, words: row.text };
     const { amount, unit } = row.limit!;
-    if (row.frozenBy) return { row, oldest: null, words: `Frozen by its date: up to ${amount} ${unit}s past it. Not sure? Ask the lead` };
+    if (row.frozenBy) return { row, oldest: null, words: "Must be frozen by its date. Past it, ask the lead" };
     if (unit === "day" || unit === "week") return { row, oldest: null, words: `Up to ${amount} ${unit}${amount === 1 ? "" : "s"} past the date` };
     return { row, oldest: oldestKeep(row, end), words: "" };
   });
