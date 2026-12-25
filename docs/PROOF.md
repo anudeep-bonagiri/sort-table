@@ -229,3 +229,28 @@ A month with no day counts as right if the month is right. If it gives dates and
 **Fair to say:** our decoder was improved on 49 of these codes. So the 87 kept back are counted on their own too.
 
 **What decides the picture.** It is made from this test only if ours has fewer than half as many wrong dates as each chatbot, on all 136 and on the 87 kept back. The numbers are published here either way.
+
+## 2026-12-24 Ours against asking a chatbot: the results
+
+Run once per model after the two commits above. All 136 questions got an answer from both. It cost $0.52: $0.46 for Gemini and $0.06 for Claude, and about 2 cents more for the wiring check. Every reply is saved in `measure/chatbot-gemini-3.6-flash.json` and `measure/chatbot-claude-haiku-5-5.json`, and `node measure/chatbot.mjs --score --wrong` counts them again.
+
+All 136 codes:
+
+- Ours: 51 right with one date, 10 right in a list, 6 right by the digits, 67 to a person, **2 wrong**.
+- Gemini Flash: 41, 40, 6, 40 to a person, **9 wrong**.
+- Claude Haiku: 49, 29, 5, 40 to a person, **13 wrong**.
+
+The 87 kept back:
+
+- Ours: 31, 9, 5, 42 to a person, **0 wrong**.
+- Gemini Flash: 25, 27, 5, 25 to a person, **5 wrong**.
+- Claude Haiku: 31, 20, 4, 25 to a person, **7 wrong**.
+
+So the bar set before the run is met, and the picture is made. What it does not say:
+
+- **The chatbots got the right date on more codes**: 87 and 83, ours 67. Ours is not better at reading codes. It gives fewer wrong dates because it stops more often.
+- When ours does give a date it is wrong 2 times in 69. Gemini is wrong 9 times in 96 and Claude 13 in 96.
+- 9 against 2 is a small gap on 136 codes. One more try could move it by a few.
+- The chatbots were told they could list several dates or say they can't tell. Most people would not ask that carefully.
+- They had no web search and no photo. ChatGPT was not asked.
+- Our 2 wrong are both in the half used for improving it.

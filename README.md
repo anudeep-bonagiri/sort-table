@@ -45,6 +45,10 @@ Each code was read as of the day its source was published. A code from 2014 read
 
 **20 photos of real packages**, taken by strangers and shared on Wikimedia Commons: 3 right with one date, 6 right beside other dates, 11 sent to the lead, 0 wrong. It is a small test, mostly packs from outside the US, with no day-of-year code in it.
 
+**Against asking a chatbot**, on the same 136 codes and by the same rule: ours gave 2 wrong dates, Gemini Flash 9 and Claude Haiku 13. The chatbots also got more dates right (87 and 83, ours 67), because ours sends 67 to a person and they send 40. The question and the scoring were committed before the run. `node measure/chatbot.mjs --score` counts the saved answers again.
+
+![Wrong dates out of 136 codes: Sort Table 2, Gemini Flash 9, Claude Haiku 13. Sort Table sends 67 codes to a person, the chatbots 40](docs/media/ours-vs-theirs.png)
+
 Two models can still agree on a wrong number. On 32 drawings made for a test they did that twice.
 
 Every code and photo is on the page [/how-often-wrong](https://anudeepb.tech/hackathon/forgehacks/how-often-wrong). How the tests were made, and what they do not show, is in [docs/PROOF.md](docs/PROOF.md).

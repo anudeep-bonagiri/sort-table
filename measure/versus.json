@@ -1,0 +1,56 @@
+{
+ "ours": {
+  "all": {
+   "codes": 136,
+   "right": 51,
+   "right, with more than one date": 10,
+   "right by the digits, source is a day off": 6,
+   "asks a person": 67,
+   "wrong": 2
+  },
+  "keptBack": {
+   "codes": 87,
+   "right": 31,
+   "right, with more than one date": 9,
+   "right by the digits, source is a day off": 5,
+   "asks a person": 42,
+   "wrong": 0
+  }
+ },
+ "gemini-3.6-flash": {
+  "all": {
+   "codes": 136,
+   "right": 41,
+   "right, with more than one date": 40,
+   "right by the digits, source is a day off": 6,
+   "asks a person": 40,
+   "wrong": 9
+  },
+  "keptBack": {
+   "codes": 87,
+   "right": 25,
+   "right, with more than one date": 27,
+   "right by the digits, source is a day off": 5,
+   "asks a person": 25,
+   "wrong": 5
+  }
+ },
+ "claude-haiku-5-5": {
+  "all": {
+   "codes": 136,
+   "right": 49,
+   "right, with more than one date": 29,
+   "right by the digits, source is a day off": 5,
+   "asks a person": 40,
+   "wrong": 13
+  },
+  "keptBack": {
+   "codes": 87,
+   "right": 31,
+   "right, with more than one date": 20,
+   "right by the digits, source is a day off": 4,
+   "asks a person": 25,
+   "wrong": 7
+  }
+ }
+}

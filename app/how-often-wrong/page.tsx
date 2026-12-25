@@ -3,12 +3,16 @@ import Link from "next/link";
 import codes from "../../measure/results.json" with { type: "json" };
 import photos from "../../measure/real-photos.json" with { type: "json" };
 
+import versus from "../../measure/versus.json" with { type: "json" };
+
 export const metadata: Metadata = {
   title: "How often is Sort Table wrong?",
   description: "The date decoder on 136 published maker codes, and the photo read on 20 real package photos.",
 };
 
 const all = codes.totals.all, kept = codes.totals.heldOut;
+const gemini = versus["gemini-3.6-flash"].all, haiku = versus["claude-haiku-5-5"].all;
+const rightOf = (t: typeof gemini) => t.right + t["right, with more than one date"] + t["right by the digits, source is a day off"];
 const dated = (t: typeof all) => t.codes - t["to the lead"];
 const now = codes.totals.asToday, oneDigit = codes.rows.filter((r) => /^\d{4}$/.test(r.stamp) && r.dates.length > 0).length;
 const SHORT: Record<string, string> = {
@@ -37,6 +41,7 @@ export default function HowOftenWrong() {
           <li><b>{all["to the lead"]}</b> to the lead</li>
           <li><b>{all.wrong}</b> wrong</li>
         </ul>
+        <p><strong>Asked the same codes, Gemini Flash gave {gemini.wrong} wrong dates and Claude Haiku gave {haiku.wrong}.</strong> They also got more right ({rightOf(gemini)} and {rightOf(haiku)}, ours {rightOf(versus.ours.all)}), because they send fewer to a person.</p>
         <p>Each code was read as of the day its source was published. That matters: {oneDigit} of them have one digit for the year, and that digit comes round every ten years.</p>
         <details>
           <summary>The {kept.codes} codes kept back</summary>
