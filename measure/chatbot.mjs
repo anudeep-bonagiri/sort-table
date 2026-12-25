@@ -10,8 +10,8 @@ import path from "node:path";
 
 const here = import.meta.dirname;
 const MODELS = ["gemini-3.6-flash", "claude-haiku-5-5"];
-// Dollars per million tokens in and out, set high for Gemini so the $1 stop comes early and not late.
-const PRICE = { "gemini-3.6-flash": [1, 5], "claude-haiku-5-5": [0.1, 0.5] };
+// Dollars per million tokens in and out on December 24, 2026. Gemini's is the batch price, half the normal one.
+const PRICE = { "gemini-3.6-flash": [0.375, 1.875], "claude-haiku-5-5": [0.1, 0.5] };
 const STOP = 1;
 const say = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 
@@ -32,11 +32,32 @@ async function post(url, headers, body) {
 async function ask(model, text) {
   if (model.startsWith("gemini")) {
     const b = await post(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { "x-goog-api-key": process.env.GEMINI_API_KEY }, { contents: [{ parts: [{ text }] }] });
-    const u = b.usageMetadata ?? {};
-    return { reply: (b.candidates?.[0]?.content?.parts ?? []).filter((p) => !p.thought).map((p) => p.text ?? "").join(""), tokensIn: u.promptTokenCount ?? 0, tokensOut: (u.candidatesTokenCount ?? 0) + (u.thoughtsTokenCount ?? 0) };
+    return geminiAnswer(b);
   }
   const b = await post("https://api.anthropic.com/v1/messages", { "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" }, { model, max_tokens: 8000, messages: [{ role: "user", content: text }] });
   return { reply: b.content.filter((c) => c.type === "text").map((c) => c.text).join(""), tokensIn: b.usage.input_tokens, tokensOut: b.usage.output_tokens };
+}
+
+const geminiAnswer = (b) => {
+  const u = b?.usageMetadata ?? {};
+  return { reply: (b?.candidates?.[0]?.content?.parts ?? []).filter((p) => !p.thought).map((p) => p.text ?? "").join(""), tokensIn: u.promptTokenCount ?? 0, tokensOut: (u.candidatesTokenCount ?? 0) + (u.thoughtsTokenCount ?? 0) };
+};
+
+// The same model and settings through Gemini's batch service, which costs half and answers a set of questions at once.
+async function askBatch(model, texts) {
+  const auth = { "x-goog-api-key": process.env.GEMINI_API_KEY }, base = "https://generativelanguage.googleapis.com/v1beta/";
+  const job = await post(`${base}models/${model}:batchGenerateContent`, auth, { batch: { display_name: "sort-table-chatbot", input_config: { requests: { requests: texts.map((text, i) => ({ request: { contents: [{ parts: [{ text }] }] }, metadata: { key: String(i) } })) } } } });
+  for (;;) {
+    await new Promise((ok) => setTimeout(ok, 15000));
+    const s = await (await fetch(base + job.name, { headers: auth })).json();
+    const state = s.metadata?.state ?? "";
+    if (/FAILED|CANCELLED|EXPIRED/.test(state) || s.error) throw new Error(`batch ${state} ${s.error?.message ?? ""}`);
+    if (!s.done && !/SUCCEEDED/.test(state)) continue;
+    const list = s.response?.inlinedResponses?.inlinedResponses ?? s.metadata?.output?.inlinedResponses?.inlinedResponses ?? [];
+    const out = new Array(texts.length);
+    list.forEach((r, i) => { out[+(r.metadata?.key ?? i)] = geminiAnswer(r.response); });
+    return out;
+  }
 }
 
 /** The dates on the last DATE line. An empty list means it did not give one. */
@@ -85,15 +106,26 @@ if (args.includes("--score")) {
   } else {
     if (existsSync(file(model))) throw new Error("Already run once. One try each is the rule.");
     const rows = new Array(codes.length);
-    let next = 0, spent = 0;
-    await Promise.all(Array.from({ length: 6 }, async () => {
-      while (next < codes.length && spent < STOP) {
-        const i = next++, c = codes[i], r = await ask(model, question(c.stamp, c.asOf));
-        spent += cost(r);
-        rows[i] = { stamp: c.stamp, asOf: c.asOf, ...r };
+    let spent = 0;
+    if (model.startsWith("gemini")) {
+      // Two halves, so the second is only sent if the first says the whole thing stays under the stop.
+      const half = Math.ceil(codes.length / 2);
+      for (const [from, to] of [[0, half], [half, codes.length]]) {
+        if (from && spent * 2 > STOP) throw new Error(`stopped: the first half cost $${spent.toFixed(3)}`);
+        const got = await askBatch(model, codes.slice(from, to).map((c) => question(c.stamp, c.asOf)));
+        got.forEach((r, i) => { const c = codes[from + i]; spent += cost(r); rows[from + i] = { stamp: c.stamp, asOf: c.asOf, ...r }; });
       }
-    }));
-    await writeFile(file(model), JSON.stringify({ model, ranOn: new Date().toLocaleDateString("en-CA"), mostItCouldCost: +spent.toFixed(4), rows }, null, 1) + "\n");
-    console.log(model, rows.filter(Boolean).length, "answers, at most $", spent.toFixed(3));
+    } else {
+      let next = 0;
+      await Promise.all(Array.from({ length: 6 }, async () => {
+        while (next < codes.length && spent < STOP) {
+          const i = next++, c = codes[i], r = await ask(model, question(c.stamp, c.asOf));
+          spent += cost(r);
+          rows[i] = { stamp: c.stamp, asOf: c.asOf, ...r };
+        }
+      }));
+    }
+    await writeFile(file(model), JSON.stringify({ model, ranOn: new Date().toLocaleDateString("en-CA"), dollars: +spent.toFixed(4), rows }, null, 1) + "\n");
+    console.log(model, rows.filter(Boolean).length, "answers, $", spent.toFixed(3));
   }
 }

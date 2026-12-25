@@ -214,7 +214,7 @@ This part was committed before any of the 136 questions was asked. A volunteer w
 >
 > End with one line: DATE: and the date as YYYY-MM-DD, or YYYY-MM if there is no day. If it could be more than one date, list them all. If you can't tell, write DATE: can't tell.
 
-**Who is asked.** `gemini-3.6-flash`, which is one of the two models inside Sort Table, and `claude-haiku-5-5`. No system prompt, default settings, no web search. One try per code. A failed connection is tried again, an answer never is. The run stops if it could have cost $1.
+**Who is asked.** `gemini-3.6-flash`, which is one of the two models inside Sort Table, and `claude-haiku-5-5`. No system prompt, default settings, no web search. One try per code. A failed connection is tried again, an answer never is. The run stops at $1. Gemini is asked through its batch service, the same model at half the price, because at the normal price 136 answers would pass that. To check the wiring, both were asked about `4193`, which is not one of the 136. Both listed July 11, 2024 among other dates.
 
 **How an answer is scored.** The same function scores ours and the chatbots, on the same 136 codes and the same days:
 
