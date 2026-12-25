@@ -254,3 +254,7 @@ So the bar set before the run is met, and the picture is made. What it does not 
 - The chatbots were told they could list several dates or say they can't tell. Most people would not ask that carefully.
 - They had no web search and no photo. ChatGPT was not asked.
 - Our 2 wrong are both in the half used for improving it.
+
+## 2026-12-25: a second reading of the 20 package photos
+
+Another AI reader copied all 20 stamps without seeing the first list, then the two were compared. No date changed. One stamp was corrected: 14.jpg shows "11.04.G1.", not "11.04.21." (the 2 is damaged). Scored again with `node measure/photos.mjs measure/real-photos --recount`: still 9 right, 11 to the lead, 0 wrong. No person has checked the list yet.
