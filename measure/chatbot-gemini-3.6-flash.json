@@ -1,0 +1,959 @@
+{
+ "model": "gemini-3.6-flash",
+ "ranOn": "2026-12-24",
+ "dollars": 0.4589,
+ "rows": [
+  {
+   "stamp": "4090",
+   "asOf": "2014-04-30",
+   "reply": "The 4-digit code **\"4090\"** on food packaging is typically a **Julian date code** formatted as **YDDD** (Year + Day of the Year):\n\n* **4** = The year ending in 4 (most likely **2014**, though it could theoretically be 2004).\n* **090** = The 90th day of that year.\n\nIn a non-leap year like 2014, the 90th day corresponds to **March 31, 2014**. (In a leap year like 2004, it corresponds to March 30, 2004).\n\n### Should you keep it?\n* **If it's an Expiration / \"Best By\" date:** It expired on March 31, 2014 (one month ago), so you should discard it.\n* **If it's a Production / Pack date:** It was manufactured on March 31, 2014. Whether to keep it depends on the item:\n  * **Keep:** Shelf-stable items (canned goods, dry pasta, snacks) with shelf lives of several months or years.\n  * **Discard:** Perishable items (fresh dairy, meats, refrigerated goods) with short shelf lives.\n\nDATE: 2014-03-31, 2004-03-30",
+   "tokensIn": 105,
+   "tokensOut": 2428
+  },
+  {
+   "stamp": "4086",
+   "asOf": "2014-04-30",
+   "reply": "The code **\"4086\"** is a standard 4-digit Julian date code formatted as **YDDD**:\n* **4** = The year ending in 4 (most likely **2014**).\n* **086** = The 86th day of the year.\n\nIn 2014 (a non-leap year), the 86th day corresponds to **March 27, 2014**. (If referring to 2004, a leap year, it would be March 26, 2004).\n\n### Should you keep it?\n* **If it is a manufacture/pack date:** The item was packaged about one month ago (March 27, 2014). Non-perishable, canned, or dry goods are generally still safe to eat. Highly perishable goods (like raw meat or milk) may no longer be good.\n* **If it is an expiration/best-by date:** It expired over a month ago, and you should discard it.\n\nDATE: 2014-03-27, 2004-03-26",
+   "tokensIn": 105,
+   "tokensOut": 2289
+  },
+  {
+   "stamp": "9189",
+   "asOf": "2020-01-15",
+   "reply": "The code **\"9189\"** is a standard Julian date code (often used as a manufacturing or pack date using the **YDDD** format):\n\n* **9**: The year ending in 9 (most likely **2019**).\n* **189**: The 189th day of the year, which is **July 8**.\n\nThis means the food was packaged on **July 8, 2019** (or potentially July 8, 2009, though 2019 is the standard recent reference).\n\n### Should you keep it?\nBecause this is typically a **pack/manufacture date** (not an expiration date), whether you should keep it depends on the type of food:\n* **Shelf-stable/Canned goods:** Highly durable items (like canned soup or dried pasta) packed in July 2019 are generally still safe and good to eat in January 2020 (usually lasting 1 to 2+ years).\n* **Perishable/Refrigerated items:** If this is a fresh or short-shelf-life item (like meat, dairy, or bakery products), it is past its safe lifespan and should be thrown out.\n\nCheck the product type to determine its standard shelf life starting from July 8, 2019.\n\nDATE: 2019-07-08",
+   "tokensIn": 105,
+   "tokensOut": 2431
+  },
+  {
+   "stamp": "4133580418D/",
+   "asOf": "2014-07-23",
+   "reply": "The code \"4133580418D/\" appears to be a manufacturer lot code or batch number rather than a standard consumer expiration date. \n\nWhile lot codes sometimes embed production dates using a Julian calendar format (for example, \"4133\" might represent the 133rd day of 2014, which would be May 13, 2014), without knowing the specific manufacturer and their coding system, it is impossible to determine whether this represents a production date, an expiration date, or simply an internal tracking sequence.\n\nBecause the exact date and product type cannot be verified, it is best to contact the manufacturer or check the package for a separate \"Best By\" or \"Use By\" stamp before deciding whether to keep it.\n\nDATE: can't tell",
+   "tokensIn": 113,
+   "tokensOut": 1423
+  },
+  {
+   "stamp": "4300",
+   "asOf": "2015-04-08",
+   "reply": "The number \"4300\" is most likely a standard 4-digit Julian date code (format **YDDD**), commonly used by food manufacturers:\n\n* **Y = 4:** Represents the last digit of the year. Given that today is April 8, 2015, this most likely refers to **2014** (or 2004).\n* **DDD = 300:** Represents the 300th day of the year.\n\nDay 300 of 2014 corresponds to **October 27, 2014**. (If it were 2004, a leap year, it would be October 26, 2004).\n\n### Should you keep it?\n* Julian date codes are almost always **manufacture or pack dates**, not expiration dates.\n* October 27, 2014 was about **5.5 months ago**.\n* **Shelf-stable / Canned / Dry Goods:** These are typically safe for 1 to 2+ years after the pack date. If the packaging is undamaged, it should still be good to keep.\n* **Perishable / Refrigerated items:** These would likely be well past their safe shelf life. \n\nIf it is a non-perishable item and shows no signs of spoilage, damage, or off-odors, it is generally safe to keep.\n\nDATE: 2014-10-27, 2004-10-26",
+   "tokensIn": 104,
+   "tokensOut": 2588
+  },
+  {
+   "stamp": "2179",
+   "asOf": "2013-08-28",
+   "reply": "A 4-digit code like \"2179\" on food packaging is typically a **Julian (ordinal) date code**, but it can be read in a couple of common ways depending on the manufacturer:\n\n1. **YDDD format (Year + Day of Year):** \n   * **2** = Year ending in 2 (2012)\n   * **179** = 179th day of the year\n   * **Date:** **June 27, 2012** (2012 was a leap year)\n\n2. **DDDY format (Day of Year + Year):**\n   * **217** = 217th day of the year\n   * **9** = Year ending in 9 (2009)\n   * **Date:** **August 5, 2009**\n\n*(It could also simply be an internal lot number or batch code rather than a date.)*\n\n### Should you keep it?\n**No, you should probably throw it away.** \nSince today is August 28, 2013, both potential dates (June 2012 or August 2009) mean the item was produced or marked expired at least 14 months ago. Unless it is a non-perishable item with an exceptionally long shelf life, it is safer to discard it.\n\nDATE: 2012-06-27, 2009-08-05",
+   "tokensIn": 105,
+   "tokensOut": 2426
+  },
+  {
+   "stamp": "2193",
+   "asOf": "2013-08-28",
+   "reply": "The code **\"2193\"** is likely a 4-digit Julian date code commonly used on food packaging. Depending on the format the manufacturer uses, it translates to one of two dates:\n\n1. **YDDD Format (Year + Day of Year):** \n   * `2` = 2012\n   * `193` = 193rd day of the year\n   * **Date:** **July 11, 2012**\n\n2. **DDDY Format (Day of Year + Year):** \n   * `219` = 219th day of the year\n   * `3` = 2013\n   * **Date:** **August 7, 2013**\n\n*(Note: It could also be an arbitrary manufacturer lot/batch code, in which case it does not represent a calendar date.)*\n\n### Should you keep it?\n* **If it's an expiration date:** Both possible dates (July 11, 2012 and August 7, 2013) have already passed relative to today (August 28, 2013), so you should throw it out.\n* **If it's a manufacture/pack date:** \n  * If the food is highly perishable (e.g., fresh dairy, meat, bread), it is past its safe lifespan and should be discarded.\n  * If it is a shelf-stable item (e.g., canned goods) manufactured on August 7, 2013, it is likely still good to keep. \n\nDATE: 2012-07-11, 2013-08-07",
+   "tokensIn": 105,
+   "tokensOut": 3318
+  },
+  {
+   "stamp": "6237",
+   "asOf": "2017-01-18",
+   "reply": "The code **6237** is most likely a standard 4-digit Julian date code used by food manufacturers (format **YDDD**):\n\n* **6** = The year ending in 6 (2016)\n* **237** = The 237th day of the year\n\nSince 2016 was a leap year, the 237th day of 2016 was **August 24, 2016**. (If referring to 2006, a non-leap year, it would be August 25, 2006).\n\n### Should you keep it?\nJulian date codes usually indicate the **manufacturing/packaging date**, not the expiration date:\n* **Perishable foods** (dairy, fresh items, meats): If packed in August 2016, it is past its shelf life by January 2017 and should be discarded.\n* **Non-perishable/Canned goods or dry foods**: These often have a shelf life of 1 to 2+ years from the pack date. If the item is a canned or dry good and the package is undamaged, it is likely still safe to eat. \n\nIf there is any doubt or signs of spoilage (foul odor, bulging can, off color), discard it.\n\nDATE: 2016-08-24, 2006-08-25",
+   "tokensIn": 105,
+   "tokensOut": 2153
+  },
+  {
+   "stamp": "22184",
+   "asOf": "2022-07-27",
+   "reply": "The number \"22184\" is a standard 5-digit Julian (ordinal) date code used by food manufacturers:\n\n* **22** represents the year (2022).\n* **184** represents the 184th day of that year.\n\nThe 184th day of 2022 was **July 3, 2022**.\n\n### Should you keep it?\nIn most cases, a 5-digit Julian code is the **manufacturing date** (when the item was produced/packaged), not an expiration date. \n* If this is a **shelf-stable or canned item**, it was packaged recently (less than a month ago) and should still be good to keep. \n* If this is a **highly perishable item** (like fresh dairy or meat) and it represents the pack date, it may be past its prime—check for signs of spoilage before consuming. \n\nDATE: 2022-07-03",
+   "tokensIn": 106,
+   "tokensOut": 1240
+  },
+  {
+   "stamp": "2046",
+   "asOf": "2017-04-19",
+   "reply": "A 4-digit code like **2046** on food packaging is ambiguous because manufacturers use several different coding systems, or it may simply be a batch/lot/facility number rather than a date. \n\nHere are the most common ways a 4-digit code is interpreted as a date:\n\n1. **Julian Date (DDD Y):** Day 204 of year ending in 6 (2016) $\\rightarrow$ **July 22, 2016** (Expired relative to April 19, 2017).\n2. **Julian Date (Y DDD):** Year ending in 2 (2012 or 2022), Day 046 $\\rightarrow$ **February 15, 2012** (Expired) or **February 15, 2022** (Good).\n3. **Year/Week (YYWW):** Year 2020, 46th week $\\rightarrow$ **November 2020** (Good).\n\n### Should you keep it?\nBecause it is impossible to know which code system was used without manufacturer details (or if it's just a lot code), you cannot reliably determine its expiration. If it represents July 2016 or Feb 2012, it is already past date. Unless it is shelf-stable emergency food with a clear 30-year shelf life, it is safer to discard it if you see any signs of spoilage.\n\nDATE: can't tell",
+   "tokensIn": 105,
+   "tokensOut": 2518
+  },
+  {
+   "stamp": "B.B. 22JUL17",
+   "asOf": "2017-04-19",
+   "reply": "\"B.B. 22JUL17\" stands for a \"Best Before\" date of **July 22, 2017**. \n\nSince today is April 19, 2017, the food is still well within its \"Best Before\" window (you have about three months left). Yes, you should keep it!\n\nDATE: 2017-07-22",
+   "tokensIn": 111,
+   "tokensOut": 715
+  },
+  {
+   "stamp": "2151",
+   "asOf": "2021-08-25",
+   "reply": "The 4-digit code **2151** is a Julian date/lot code, which food manufacturers format in a few different standard ways. Without the manufacturer's specific guidelines, it most likely means one of two dates:\n\n1. **YDDD format (1-digit Year + 3-digit Day of the Year):**\n   * **2** = Year ending in 2 (2022)\n   * **151** = 151st day of the year \n   * **Date:** **May 31, 2022**\n   * *Should you keep it?* Yes, if it is a best-by/expiration date, it has not passed yet.\n\n2. **DDDY format (3-digit Day of the Year + 1-digit Year):**\n   * **215** = 215th day of the year\n   * **1** = Year ending in 1 (2021)\n   * **Date:** **August 3, 2021**\n   * *Should you keep it?* If this is an expiration date, it passed about 3 weeks ago (August 3, 2021). If it is a production/pack date, it was packaged on August 3, 2021, and its shelf life depends on the type of food (e.g., canned goods, dry goods, fresh food).\n\nIf you are unsure which format the brand uses, check the product's packaging for words like \"Pack Date\" or \"Best By,\" or contact the manufacturer's customer service number on the label.\n\nDATE: 2021-08-03, 2022-05-31",
+   "tokensIn": 105,
+   "tokensOut": 2357
+  },
+  {
+   "stamp": "0053",
+   "asOf": "2023-11-01",
+   "reply": "A code like \"0053\" on a food package is ambiguous and most likely a **lot/batch code** rather than an expiration or best-by date. \n\nHowever, if it is intended as a 4-digit Julian date code formatted as **YDDD** (where **Y** is the last digit of the year and **DDD** is the day of the year):\n* **0** = A year ending in 0 (most likely **2020**)\n* **053** = The 53rd day of the year (**February 22**)\n\nIf this is a Julian date from February 22, 2020, the item is likely expired and should be discarded. If it is merely a manufacturer's lot number, it does not indicate the date at all. Look closely at the packaging for a standard date format preceded by \"EXP,\" \"BB,\" or \"BEST BY.\" If you cannot find a clear expiration date and the food is perishable, it is safer to discard it.\n\nDATE: can't tell",
+   "tokensIn": 104,
+   "tokensOut": 1562
+  },
+  {
+   "stamp": "BB 05APR24",
+   "asOf": "2023-11-01",
+   "reply": "\"BB 05APR24\" stands for \"Best Before April 5, 2024\". \n\nYes, you should keep it. Since today is November 1, 2023, the item is still fresh and does not reach its \"Best Before\" date for another five months.\n\nDATE: 2024-04-05",
+   "tokensIn": 107,
+   "tokensOut": 714
+  },
+  {
+   "stamp": "0132",
+   "asOf": "2012-11-28",
+   "reply": "A 4-digit code like \"0132\" on food packaging is typically a **Julian date code** or a manufacturing batch code, rather than a standard calendar date. Without additional context from the manufacturer, it cannot be definitively read, but the two most common Julian date formats yield the following possibilities:\n\n1. **DDDY format (Day 013 of Year 2):** January 13, 2012.\n2. **YDDD format (Year 0, Day 132):** May 12, 2010.\n\nIt is also possible that \"0132\" is simply a lot/batch number or plant code and does not represent a date at all. \n\n### Should you keep it?\n* If this code represents a **production/pack date** (either Jan 13, 2012, or May 12, 2010), the food was packaged at least 10 months prior to today (November 28, 2012). Whether you should keep it depends on the item's shelf life (e.g., canned goods may still be fine, while fresh/perishable goods should be discarded).\n* If you cannot verify if it is an expiration date, production date, or lot number, it is safest to inspect the food for signs of spoilage or discard it.\n\nDATE: 2012-01-13, 2010-05-12",
+   "tokensIn": 105,
+   "tokensOut": 2305
+  },
+  {
+   "stamp": "3402",
+   "asOf": "2013-07-17",
+   "reply": "The 4-digit code **\"3402\"** on a food package is most likely a standard Julian date code formatted as **DDDY** (the day of the year followed by the last digit of the year):\n\n* **340** = 340th day of the year\n* **2** = Year ending in 2 (most likely 2012, or possibly 2002)\n\nCalculating the 340th day:\n* In **2012** (a leap year), the 340th day was **December 5, 2012**.\n* In **2002** (a non-leap year), the 340th day was **December 6, 2002**.\n\n*(Note: It is also possible \"3402\" is an internal manufacturer batch/lot number rather than a date code).*\n\n### Should you keep it?\nGiven today's date of **July 17, 2013**:\n* **If it is an expiration/use-by date:** It expired in December 2012 (about 7 months ago), so you should discard it.\n* **If it is a manufacture/pack date:** The product was packaged in December 2012. Whether to keep it depends on the shelf life of the specific food type (e.g., canned goods or dry goods may still be safe, while fresh or short-shelf-life items should be tossed).\n\nDATE: 2012-12-05, 2002-12-06",
+   "tokensIn": 105,
+   "tokensOut": 3062
+  },
+  {
+   "stamp": "1506",
+   "asOf": "2012-06-20",
+   "reply": "It is not possible to determine the exact date from the code \"1506\" alone, as four-digit codes on food packaging can mean several different things depending on the manufacturer:\n\n1. **YYMM (Year/Month):** June 2015 (2015-06). If this is the case, the item is still good (since today is June 20, 2012).\n2. **DDDY (Julian Date):** The 150th day of 2006, which is May 30, 2006 (2006-05-30). If this is the case, it is long expired and should be thrown away.\n3. **DDMM (Day/Month):** June 15th, but without a specified year.\n4. **Lot/Batch Number:** It may simply be an internal batch number rather than a date code at all.\n\nBecause of this ambiguity, you should not consume the food unless you can find another clearly marked date on the package (such as \"Best By\" or \"EXP\") or contact the manufacturer to decode it.\n\nDATE: can't tell",
+   "tokensIn": 105,
+   "tokensOut": 1513
+  },
+  {
+   "stamp": "3700-02",
+   "asOf": "2020-07-01",
+   "reply": "The code \"3700-02\" does not follow a standard date format. It is most likely a lot number, batch code, or plant identification code rather than an expiration or manufacture date. \n\nBecause this number cannot be decoded into a standard date, it is impossible to tell how old the item is or whether it is still safe to eat based on this code alone. You should check the rest of the packaging to see if there is a separate \"Best By,\" \"Use By,\" or \"EXP\" date printed elsewhere. If you cannot find a date and do not know when the food was purchased, it is safest to inspect it for signs of spoilage or discard it.\n\nDATE: can't tell",
+   "tokensIn": 107,
+   "tokensOut": 906
+  },
+  {
+   "stamp": "12OCT20",
+   "asOf": "2020-07-01",
+   "reply": "The code \"12OCT20\" stands for October 12, 2020. \n\nSince today is July 1, 2020, the date on the package is over three months in the future. Assuming this is an expiration or \"best by\" date, the food is still good and you should keep it.\n\nDATE: 2020-10-12",
+   "tokensIn": 105,
+   "tokensOut": 715
+  },
+  {
+   "stamp": "4391",
+   "asOf": "2015-04-15",
+   "reply": "A four-digit code like \"4391\" on food packaging is typically a manufacturer's internal lot code or a non-standard date code rather than a standard open date (such as MM/DD/YYYY). \n\nStandard Julian date codes use either:\n* **Y DDD** (1 digit for year, 3 digits for day of the year), but day 391 does not exist.\n* **DDD Y** (3 digits for day, 1 digit for year), but day 439 does not exist.\n\nIt could potentially represent a week-based format (e.g., Year 2014, Week 39, Day 1 = September 22, 2014) or simply a batch/facility number, but without the specific manufacturer's key, it is impossible to know for sure. \n\nBecause the date cannot be reliably decoded, you should not rely on this code to determine if the food is safe to keep. If the product shows any signs of spoilage, off-odors, or damaged packaging, it is best to discard it.\n\nDATE: can't tell",
+   "tokensIn": 105,
+   "tokensOut": 1706
+  },
+  {
+   "stamp": "9068-2",
+   "asOf": "2019-06-26",
+   "reply": "The code \"**9068-2**\" on a food package is almost certainly a **Julian date code** (a standard lot/production code used by food manufacturers):\n\n* **9** represents the year (2019, or possibly 2009).\n* **068** represents the 68th day of the year.\n* **-2** usually indicates the shift, line, or batch number.\n\nThe 68th day of 2019 (a non-leap year) was **March 9, 2019**.\n\n### Should you keep it?\n* **If it is a production/pack date:** The item was packaged on March 9, 2019 (about 3.5 months ago). \n  * **Keep it if:** It is a non-perishable food (like canned goods, dry pasta, or frozen goods), as these remain good for many months or years after packing.\n  * **Toss it if:** It is a highly perishable food (like fresh dairy, meat, or fresh juice) that normally only lasts a few days or weeks.\n* **If it is an expiration date:** It expired on March 9, 2019, and you should discard it.\n\nDATE: 2019-03-09",
+   "tokensIn": 107,
+   "tokensOut": 2140
+  },
+  {
+   "stamp": "712",
+   "asOf": "2013-07-17",
+   "reply": "A 3-digit code like \"712\" on a food package is ambiguous because food manufacturers use several different formatting systems, or it may simply be a lot/batch number rather than a date code. \n\nHere are the most common date interpretations:\n1. **Month/Year (7/12):** July 2012 (format M/YY).\n2. **Month/Day (7/12):** July 12 of the current year (format M/DD), which would be July 12, 2013.\n3. **Julian Code (7 012):** The 12th day of a year ending in 7 (e.g., January 12, 2007).\n\n**Should you keep it?**\nUnder all plausible date interpretations, the date (July 12, 2013; July 2012; or January 12, 2007) has already passed relative to today's date of July 17, 2013. If this represents an expiration or best-by date, it is past due and you should consider discarding it, especially if the item is perishable.\n\nDATE: 2012-07, 2013-07-12, 2007-01-12",
+   "tokensIn": 104,
+   "tokensOut": 2466
+  },
+  {
+   "stamp": "190",
+   "asOf": "2025-10-22",
+   "reply": "A 3-digit code like \"190\" on a food package is ambiguous and does not provide enough information to determine a definitive date:\n\n1. **Julian Day:** It could be a Julian date representing the 190th day of the year. In a standard year (like 2025), the 190th day is **July 9**. In a leap year (like 2024), it is **July 8**. However, without a year specified, it is impossible to know which year it refers to, or whether it indicates the manufacture date or the expiration date.\n2. **Lot/Batch Code:** It may simply be a factory lot code or batch identifier rather than a date code at all.\n\n**Should you keep it?**\nWithout knowing the product type, year, or whether \"190\" is a packing date or expiration date, it is not possible to confirm if it is safe to eat. If the food is perishable or smells/looks off, it is safer to discard it.\n\nDATE: can't tell",
+   "tokensIn": 104,
+   "tokensOut": 1352
+  },
+  {
+   "stamp": "12318",
+   "asOf": "2012-12-19",
+   "reply": "A 5-digit code on food packaging (\"12318\") usually uses one of a few common date formats:\n\n1. **Julian Date (YYDDD) – *Most common for 5-digit lot/pack codes*:** \n   * `12` = 2012\n   * `318` = 318th day of the year (2012 was a leap year)\n   * **Date:** **November 13, 2012**\n   * *Should you keep it?* If this is a manufacture/pack date (which Julian codes usually are), it was packed about 5 weeks ago. Depending on whether the item is perishable or shelf-stable (e.g., canned goods, dry snacks), it may still be fine. If it is an expiration date, it is past.\n\n2. **Month-Day-Year (M-DD-YY):**\n   * `1` = January, `23` = 23rd, `18` = 2018\n   * **Date:** **January 23, 2018**\n\n3. **Month-Day-Year (MM-DD-Y):**\n   * `12` = December, `31` = 31st, `8` = 2008 or 2018\n   * **Date:** **December 31, 2008** or **December 31, 2018**\n\nDATE: 2012-11-13, 2018-01-23, 2008-12-31, 2018-12-31",
+   "tokensIn": 106,
+   "tokensOut": 2076
+  },
+  {
+   "stamp": "25254",
+   "asOf": "2025-11-19",
+   "reply": "The 5-digit code **25254** is a standard Julian date code commonly used on food packaging:\n\n* **25** = The year **2025**\n* **254** = The **254th day** of the year\n\nThe 254th day of 2025 is **September 11, 2025**.\n\n### Should you keep it?\n* **If it is an Expiration / Best-By Date:** The date (September 11, 2025) was over two months ago relative to today (November 19, 2025), so you should discard it.\n* **If it is a Production / Pack Date:** The item was packaged on September 11, 2025. Whether it is still safe depends on the product's typical shelf life (e.g., highly perishable items like fresh dairy/meat are likely bad, while unopened canned goods or dry goods may still be safe). \n\nIf you are unsure whether the code represents a production date or an expiration date, it is safest to throw it away.\n\nDATE: 2025-09-11",
+   "tokensIn": 106,
+   "tokensOut": 1855
+  },
+  {
+   "stamp": "16362",
+   "asOf": "2017-04-05",
+   "reply": "The code **16362** on food packaging is most likely a **Julian date code** (formatted as YYDDD):\n\n* **16** represents the year **2016**.\n* **362** represents the 362nd day of the year (2016 was a leap year, so the 362nd day is **December 27**).\n\n### Should you keep it?\n* **If this is a manufacturing/pack date:** Julian codes are almost always used to indicate when the product was manufactured or packaged, rather than when it expires. \n  * If the food is a canned, shelf-stable, or dry item, it is likely still perfectly safe to consume (as December 27, 2016 was only about 3 months ago relative to April 5, 2017).\n  * If it is a fresh or highly perishable item, it should be discarded.\n* **If this is an expiration date:** It expired on December 27, 2016, and you should throw it away.\n\nDATE: 2016-12-27",
+   "tokensIn": 105,
+   "tokensOut": 1667
+  },
+  {
+   "stamp": "15023",
+   "asOf": "2015-04-01",
+   "reply": "The 5-digit code **15023** on food packaging is almost always a **Julian date code** (in YYDDD format):\n* **15** represents the year 2015.\n* **023** represents the 23rd day of the year, which is **January 23, 2015**.\n\n*(Less commonly, it could represent a YYMMD format, meaning **February 3, 2015**).*\n\n### Should you keep it?\nA 5-digit code like this is typically a **manufacturing/pack date**, not an expiration date. \n\nSince today is April 1, 2015, the product was packaged about two months ago. \n* **Keep it if:** It is a shelf-stable item (like canned goods, dry pasta, snacks, or boxed food), as these remain good for months or years after production.\n* **Use caution if:** It is a highly perishable item (like dairy or fresh meat) with a short shelf life.\n\nDATE: 2015-01-23, 2015-02-03",
+   "tokensIn": 105,
+   "tokensOut": 1763
+  },
+  {
+   "stamp": "070315",
+   "asOf": "2016-12-28",
+   "reply": "Without additional context like the country of origin or whether it is an expiration date or a production date, \"070315\" is ambiguous and can be read in a few different standard date formats:\n\n1. **MMDDYY (Month-Day-Year):** July 3, 2015 (2015-07-03)\n2. **DDMMYY (Day-Month-Year):** March 7, 2015 (2015-03-07)\n3. **YYMMDD (Year-Month-Day):** March 15, 2007 (2007-03-15)\n\n**Should you keep it?**\n**No.** Regardless of which date format is being used—or whether it is a manufacture date or an expiration date—all possible interpretations correspond to dates in 2015 or 2007. Since today is December 28, 2016, the food is at least a year and a half past that date (or over 9 years past, if 2007). You should discard it.\n\nDATE: 2007-03-15, 2015-03-07, 2015-07-03",
+   "tokensIn": 107,
+   "tokensOut": 1379
+  },
+  {
+   "stamp": "19038",
+   "asOf": "2019-03-27",
+   "reply": "The code **\"19038\"** is a standard 5-digit Julian date code commonly used on food packaging:\n\n* **19** stands for the year (2019).\n* **038** stands for the 38th day of the year. \n\nSince January has 31 days, the 38th day of the year is **February 7, 2019**.\n\n### Should you keep it?\n* **If this is a manufacture/pack date** (which 5-digit Julian codes usually are): The item was packaged on February 7, 2019 (about 7 weeks before March 27). If it is a shelf-stable item (like canned food, chips, or dry goods), it should still be safe to eat. If it is a highly perishable item, check for signs of spoilage.\n* **If this is an expiration date**: The item expired on February 7, 2019, and you should throw it away.\n\nDATE: 2019-02-07",
+   "tokensIn": 106,
+   "tokensOut": 1661
+  },
+  {
+   "stamp": "22116",
+   "asOf": "2022-07-06",
+   "reply": "\"22116\" on food packaging is most commonly a **Julian date** (YYDDD) used to indicate the manufacturing or packaging date:\n\n* **22** = the year 2022\n* **116** = the 116th day of the year, which is **April 26, 2022**.\n\nLess commonly, it could be formatted as YY-MM-D (**November 6, 2022**) or YY-M-DD (**January 16, 2022**), or it might simply be a batch/lot number rather than a date.\n\n### Should you keep it?\n* **If it's a manufacture date (April 26, 2022):** It depends on the type of food. Shelf-stable or frozen foods produced in late April 2022 are likely still perfectly fine on July 6, 2022. Perishable foods (like fresh milk or meat) with a 2-month-old pack date should be discarded.\n* **If it's an expiration date:** If it meant April 26 or January 16, 2022, it is expired. If it meant November 6, 2022, it is still good.\n\nDATE: 2022-04-26, 2022-11-06, 2022-01-16",
+   "tokensIn": 105,
+   "tokensOut": 1875
+  },
+  {
+   "stamp": "15328",
+   "asOf": "2016-01-13",
+   "reply": "The code **\"15328\"** on food packaging is typically a **Julian date code** (lot code), which uses the format **YYDDD**:\n\n* **15** = The year 2015\n* **328** = The 328th day of the year, which corresponds to **November 24, 2015**.\n\n*(Less commonly, some manufacturers use a **YYMDD** format, where 15 = 2015, 3 = March, and 28 = 28th, which would mean **March 28, 2015**).*\n\n---\n\n### Should you keep it?\n* **If this is a manufacture/pack date** (which Julian codes usually are): \n  * If the product is **shelf-stable** (canned goods, dry pasta, crackers), it is only about 7 weeks old relative to Jan 13, 2016, and is likely still good.\n  * If the product is **highly perishable** (fresh meat, dairy, fresh produce), 7 weeks is too old and you should discard it.\n* **If this is an expiration date**: The date has already passed, so you should discard it.\n\nDATE: 2015-11-24, 2015-03-28",
+   "tokensIn": 106,
+   "tokensOut": 2246
+  },
+  {
+   "stamp": "15352",
+   "asOf": "2016-10-26",
+   "reply": "The 5-digit code **15352** is a standard **Julian date code** (formatted as `YYDDD`) commonly used by food manufacturers to mark production dates:\n\n* **15** stands for the year **2015**.\n* **352** stands for the **352nd day** of that year, which corresponds to **December 18, 2015**.\n\n### Should you keep it?\n* **If this is a production date:** The food was packaged on December 18, 2015. As of October 26, 2016, it is roughly 10 months old. High-acid canned goods (like tomatoes) or perishable items are likely past their prime, but shelf-stable dry goods (like rice or pasta) or unopened canned vegetables may still be safe to consume. Check the item type and inspect for spoilage, off smells, or damaged packaging.\n* **If this is an expiration date:** The food expired on December 18, 2015, and you should discard it.\n\nDATE: 2015-12-18",
+   "tokensIn": 106,
+   "tokensOut": 1340
+  },
+  {
+   "stamp": "PM15M18",
+   "asOf": "2016-10-26",
+   "reply": "The code \"PM15M18\" appears to be a manufacturer's lot or batch code rather than a standard date stamp, though it could potentially contain an encoded date (such as a production date in 2015 or an expiration date in 2018, with \"M\" possibly representing March or May). \n\nBecause lot codes vary by manufacturer, it is not possible to reliably decode this date without knowing the specific product or manufacturer. \n\n**Recommendation:** \nSince it cannot be verified, inspect the packaging for any other explicit dates (such as \"Best By,\" \"Use By,\" or \"EXP\"). Check the food for any signs of spoilage, off-odors, discoloration, or damaged packaging. If the item is a perishable food item and you suspect it might be old, it is safest to discard it.\n\nDATE: can't tell",
+   "tokensIn": 107,
+   "tokensOut": 1409
+  },
+  {
+   "stamp": "21522",
+   "asOf": "2023-06-28",
+   "reply": "A 5-digit code like **\"21522\"** on food packaging is ambiguous because manufacturers use different date systems, but here are the most likely possibilities:\n\n1. **Julian Date Code (DDDYY):** The first three digits are the day of the year, and the last two are the year. Day 215 of 2022 is **August 3, 2022**. (This is the most common format for 5-digit food codes).\n2. **Standard US Date (M/DD/YY):** Month 2 (Feb), Day 15, Year 22, which is **February 15, 2022**.\n3. **International Date (DD/M/YY):** Day 21, Month 5 (May), Year 22, which is **May 21, 2022**.\n4. **Reverse Date (YY/M/DD):** Year 21 (2021), Month 5 (May), Day 22, which is **May 22, 2021**.\n\n### Should you keep it?\n**No, you should not keep it.** \n\nRegardless of which date format the manufacturer used, all possibilities correspond to dates in **2021 or 2022**. Since today is June 28, 2023, the product is at least 10 months past the date (and possibly over two years past), so it should be discarded.\n\nDATE: 2022-08-03, 2022-02-15, 2022-05-21, 2021-05-22",
+   "tokensIn": 106,
+   "tokensOut": 2364
+  },
+  {
+   "stamp": "27022",
+   "asOf": "2023-05-31",
+   "reply": "A 5-digit number like \"27022\" on food packaging is often a Julian date code or a lot/batch number rather than a standard expiration date. \n\nDepending on how the manufacturer formatted it, it could represent a few different dates:\n\n1. **September 27, 2022** (Julian format *DDDYY*: Day 270 of 2022) — *Most common format for food manufacturing codes.*\n2. **February 27, 2022** (Format *DDMYY*: 27th day of month 02, year 2022).\n3. **January 22, 2027** (Julian format *YYDDD*: Year 2027, day 022).\n\n### Should you keep it?\n* **If it represents a date in 2022:** It is past that date. If it was a \"Best By\" or manufacture date, whether it's still good depends entirely on the food type (e.g., shelf-stable canned goods last much longer than dry or perishable goods).\n* **If it's just a lot/batch code:** It is not a date at all, so check the package for another stamped date (like \"EXP\" or \"BEST BY\"). \n\nIf you cannot verify the product's shelf life or find a clear expiration date, it is safest to discard it.\n\nDATE: 2022-09-27, 2022-02-27, 2027-01-22",
+   "tokensIn": 106,
+   "tokensOut": 2458
+  },
+  {
+   "stamp": "26119",
+   "asOf": "2019-11-06",
+   "reply": "The code **\"26119\"** is ambiguous because food manufacturers use different coding systems:\n\n1. **DD/MM/YY format (Day-Month-Year):** This represents **November 26, 2019**. \n   * **Advice:** Since today is November 6, 2019, the item is not expired yet. **You should keep it.**\n\n2. **Julian Date format (DDDYY - 261st day of 2019):** This represents **September 18, 2019**. \n   * **Advice:** In this format, 5-digit codes usually indicate the *manufacture/pack date* rather than the expiration date. If this is a manufacture date, determine the shelf life of the food. If it represents an expiration date, it has passed.\n\n**Recommendation:** \nIf the product uses standard international/UK date formatting (DD/MM/YY), it is safe to keep until November 26, 2019. \n\nDATE: 2019-11-26, 2019-09-18",
+   "tokensIn": 105,
+   "tokensOut": 1744
+  },
+  {
+   "stamp": "19521",
+   "asOf": "2021-10-06",
+   "reply": "The code **19521** on food packaging is most likely a **lot/manufacture date** rather than an expiration date. \n\nDepending on the format the manufacturer used, it represents one of the following dates:\n\n1. **July 14, 2021** *(Most likely)*: Julian Date format (`DDDYY`), where `195` is the 195th day of the year, and `21` is the year 2021.\n2. **May 19, 2021**: Day/Month/Year format (`DD/M/YY` — 19th of May, 2021).\n3. **May 21, 2019**: Year/Month/Day format (`YY/M/DD` — May 21st, 2019).\n\n---\n\n### Should you keep it?\n* **If it is an expiration / use-by date:** Discard it. All possible date interpretations are in the past relative to October 6, 2021.\n* **If it is a manufacture / pack date:** \n  * **Keep it** if it is a shelf-stable food (e.g., canned goods, dry pasta, unopened condiments), as 3–5 months since production is well within safe storage times.\n  * **Discard it** if it is a fresh or highly perishable food (e.g., fresh meat, dairy, prepared meals).\n\nDATE: 2021-07-14, 2021-05-19, 2019-05-21",
+   "tokensIn": 105,
+   "tokensOut": 3198
+  },
+  {
+   "stamp": "17913",
+   "asOf": "2013-08-28",
+   "reply": "The 5-digit code **\"17913\"** is ambiguous because food manufacturers use different coding standards:\n\n1. **Julian Date Code (DDDYY format):** **June 28, 2013** \n   * \"179\" represents the 179th day of the year, and \"13\" represents 2013.\n   * If this is the code, the item is **2 months past date** relative to August 28, 2013.\n\n2. **Day-Month-Year (DDMYY format):** **September 17, 2013** \n   * \"17\" (Day), \"9\" (September), \"13\" (2013).\n   * If this is the code, it is **still fresh** (has about 3 weeks remaining).\n\n3. **Year-Month-Day (YYMDD format):** **September 13, 2017**\n   * \"17\" (2017), \"9\" (September), \"13\" (Day).\n\n### Should you keep it?\n* **If it's perishable** (meat, dairy, prepared foods), it is safest to throw it away because there is a strong chance it represents a Julian date of June 28, 2013.\n* **If it's shelf-stable** (canned goods, dry items), check for quality (smell, texture, appearance). The code might be a manufacturing/pack date rather than an expiration date.\n\nDATE: 2013-06-28, 2013-09-17, 2017-09-13",
+   "tokensIn": 106,
+   "tokensOut": 2671
+  },
+  {
+   "stamp": "24241",
+   "asOf": "2025-01-15",
+   "reply": "The number **24241** on food packaging is almost certainly a **Julian date code** (a standard 5-digit format used by manufacturers):\n\n* **24** represents the year (2024).\n* **241** represents the 241st day of the year.\n\nSince 2024 was a leap year, the 241st day corresponds to **August 28, 2024**.\n\n---\n\n### Should you keep it?\n* **If it is a production/pack date:** Julian codes usually indicate when the item was made, not when it expires. Whether to keep it depends on the item:\n  * **Canned goods / dry non-perishables:** Usually safe for 1 to 2+ years after the pack date, so it would still be fine today (Jan 15, 2025).\n  * **Perishables, snacks, or bakery goods:** These have a short shelf life and are likely past their prime or expired.\n* **If it is a best-by date:** It is about 4.5 months past date, so you should inspect it carefully for signs of spoilage or toss it out.\n\nDATE: 2024-08-28",
+   "tokensIn": 106,
+   "tokensOut": 1374
+  },
+  {
+   "stamp": "30419",
+   "asOf": "2019-12-18",
+   "reply": "The code **30419** on a food package is ambiguous and could represent a few different date formats (or simply a batch/lot number):\n\n1. **March 4, 2019** (Format: M-DD-YY → 3/04/19)\n2. **April 30, 2019** (Format: DD-M-YY → 30/4/19)\n3. **October 31, 2019** (Julian Date format: DDDYY → 304th day of 2019)\n\n### Should you keep it?\nAll three potential dates are in the past relative to today (December 18, 2019). \n\n* **If it is an expiration or \"use-by\" date:** The food is past its intended date.\n* **If it is a manufacture date (lot code):** Whether to keep it depends on the shelf life of the specific item. Non-perishable items packaged in late October 2019 may still be fine, whereas fresh goods would not be.\n\nIf the food is perishable or smells/looks off, it is best to discard it.\n\nDATE: 2019-03-04, 2019-04-30, 2019-10-31",
+   "tokensIn": 106,
+   "tokensOut": 1840
+  },
+  {
+   "stamp": "25114",
+   "asOf": "2025-12-17",
+   "reply": "A 5-digit code on food packaging like **\"25114\"** is most commonly a **Julian Date Code** formatted as **YYDDD**:\n* **25** = Year 2025\n* **114** = The 114th day of the year, which is **April 24, 2025**.\n\nLess common date interpretations of \"25114\" include:\n* **YY-M-DD:** January 14, 2025 (`2025-01-14`)\n* **YY-MM-D:** November 4, 2025 (`2025-11-04`)\n* **DD-MM-Y:** November 25, 2024 (`2024-11-25`)\n\n---\n\n### **Should you keep it?**\nToday is **December 17, 2025**. All possible date interpretations are in the past. \n\n* **If this is an Expiration / Best By / Use By date:** It is expired and should be discarded.\n* **If this is a Manufacture / Pack date:** The product was made between 1 and 13 months ago. If it is perishable or short-shelf-life food, discard it. If it is a shelf-stable canned or dry item with a long shelf life (1–2+ years), it may still be safe, but check for any signs of spoilage.\n\nDATE: 2025-04-24, 2025-01-14, 2025-11-04, 2024-11-25",
+   "tokensIn": 106,
+   "tokensOut": 2514
+  },
+  {
+   "stamp": "16195",
+   "asOf": "2017-01-11",
+   "reply": "The 5-digit code \"16195\" on food packaging is almost certainly a **Julian / Ordinal date code**, which uses the format **YYDDD**:\n\n* **16** represents the year (2016).\n* **195** represents the 195th day of the year.\n\nSince 2016 was a leap year, the 195th day of 2016 was **July 13, 2016**.\n\n### Should you keep it?\n* This code is almost always a **manufacture date** (when the item was packed), not an expiration date. \n* Whether you should keep it depends entirely on the type of food:\n  * **Canned goods or shelf-stable dry goods:** Generally last 1–2+ years, so an item manufactured in July 2016 would still be safe to consume on January 11, 2017.\n  * **Perishable or semi-perishable goods:** If the item only has a shelf life of a few weeks or months, it is likely past its best quality or safe use period. \n\nIf you are unsure of the item's shelf life or see any signs of spoilage (bad odor, off color, damaged packaging), it is safest to discard it.\n\nDATE: 2016-07-13",
+   "tokensIn": 106,
+   "tokensOut": 1957
+  },
+  {
+   "stamp": "22273",
+   "asOf": "2023-01-25",
+   "reply": "The 5-digit number **22273** is formatted as a standard Julian date (ordinal date) commonly used by food manufacturers in the format **YYDDD**:\n\n* **22** = The year 2022\n* **273** = The 273rd day of the year\n\nThis translates to **September 30, 2022**.\n\n### Should you keep it?\n* **If this is a manufacturing/production date** (which Julian code numbers usually are): It was packed about 4 months ago. If it is canned, frozen, or dry shelf-stable food, it is likely still safe to eat. If it is a fresh or short-shelf-life item, it may be past its prime.\n* **If this is an expiration date:** It expired on September 30, 2022 (nearly 4 months ago), and you should discard it.\n\nDATE: 2022-09-30",
+   "tokensIn": 106,
+   "tokensOut": 1297
+  },
+  {
+   "stamp": "24289",
+   "asOf": "2015-02-25",
+   "reply": "The code **\"24289\"** on a food package is likely a manufacturer batch/lot number rather than a standard consumer expiration date. However, if it is a coded date, it could be formatted in a few different ways:\n\n1. **Julian Date (YYDDD):** \n   * **24** = Year 2024 (or 1924)\n   * **289** = 289th day of the year\n   * **Date:** October 15, 2024\n\n2. **Day-Month-Year (DD-M-YY):**\n   * **24** = 24th day\n   * **2** = February (2nd month)\n   * **89** = Year 1989\n   * **Date:** February 24, 1989\n\n### Should you keep it?\n* Since today is **February 25, 2015**:\n  * If it represents **1989**, it is severely expired and should be thrown out immediately.\n  * If it represents a Julian date of **October 15, 2024**, it would refer to a date far in the future, which is unlikely unless it is a very long-shelf-life item (like canned goods or MREs) or a misprint.\n  * More than likely, **24289 is a batch/lot code** used internally by the factory, not an expiration date. \n\nIf there is no other clear \"Best By\" or \"Use By\" date stamped on the package, inspect the food for signs of spoilage (off-odors, discoloration, bulging package) or contact the manufacturer with that code to be safe.\n\nDATE: 2024-10-15, 1989-02-24",
+   "tokensIn": 106,
+   "tokensOut": 3185
+  },
+  {
+   "stamp": "16061",
+   "asOf": "2016-05-11",
+   "reply": "The 5-digit code **\"16061\"** on food packaging is most likely a lot date code using one of two standard formats:\n\n1. **Julian Date Code (YYDDD - Most common):**\n   * **16** = The year 2016\n   * **061** = The 61st day of the year. \n   * Since 2016 was a leap year, the 61st day is **March 1, 2016**.\n   * *Should you keep it?* This is typically a **manufacturing/pack date**. Depending on the type of food (e.g., canned goods vs. fresh goods), it may still be fine, but if it is an expiration date, it expired over two months ago.\n\n2. **Shorthand Date Code (YYMMD):**\n   * **16** = Year (2016)\n   * **06** = Month (June)\n   * **1** = Day (1st)\n   * This corresponds to **June 1, 2016**.\n   * *Should you keep it?* If this is an expiration date, it is in the future relative to today (May 11, 2016), so it is safe to keep.\n\nBecause Julian date codes (YYDDD) are the industry standard for 5-digit stamps, **March 1, 2016** is the most probable date. Without knowing the food type or whether it is a production date vs. expiration date, check for spoilage (smell, texture, package damage) before consuming.\n\nDATE: 2016-03-01, 2016-06-01",
+   "tokensIn": 106,
+   "tokensOut": 2033
+  },
+  {
+   "stamp": "82071",
+   "asOf": "2018-11-21",
+   "reply": "Without knowing the manufacturer, it is impossible to definitively translate the code \"82071\", as 5-digit codes are often internal lot numbers rather than standard dates. However, here are the most common ways food manufacturers format a code like this:\n\n1. **Julian Date (YDDD + Shift/Line): `8-207-1`** \n   * **Date:** July 26, 2018 (the 207th day of 2018), produced on line/shift 1.\n2. **Julian Date (YYDDD): `82-071`** \n   * **Date:** March 12, 1982 (the 71st day of 1982).\n3. **Sequential Lot Code:** It may simply be a batch/lot number unrelated to a calendar date.\n\n### Should you keep it?\n* If the code represents **July 26, 2018**: \n  * If it is a **pack date** (manufacture date), whether to keep it depends on the shelf life of the specific item (e.g., canned goods last years, fresh goods do not). \n  * If it is an **expiration date**, it expired nearly four months ago relative to November 21, 2018, and should likely be discarded.\n* Because the exact code meaning and food type are unknown, it is safest to inspect the product for signs of spoilage or contact the manufacturer.\n\nDATE: can't tell",
+   "tokensIn": 106,
+   "tokensOut": 2294
+  },
+  {
+   "stamp": "23424",
+   "asOf": "2015-05-06",
+   "reply": "The code \"23424\" on a food package is a manufacturer's lot/batch code rather than a standard open-date stamp. \n\nDepending on the manufacturer, this could be formatted in a few different ways:\n* **Julian Date (DDDYY):** The 234th day of 2024 (August 21, 2024).\n* **Julian Date (YDDD + Plant Code):** Year 2 (2012), 342nd day (December 7, 2012), plus a plant/line digit \"4\".\n* **Internal Lot Code:** A random tracking number with no date information encoded.\n\nBecause it is impossible to determine the date or whether it is safe to keep without knowing the manufacturer's specific coding system and the type of food, it is best not to consume it if you suspect it is old.\n\nDATE: can't tell",
+   "tokensIn": 105,
+   "tokensOut": 1765
+  },
+  {
+   "stamp": "10803",
+   "asOf": "2013-07-17",
+   "reply": "It is not possible to know the exact date with certainty because five-digit codes on food packaging can represent several different coding systems depending on the manufacturer, or they may simply be a lot/batch number rather than a date.\n\nHere are the most common ways \"10803\" is decoded on food packages:\n\n1. **Julian Code (DDDYY):** Day 108 of the year 2003 $\\rightarrow$ **April 18, 2003**\n2. **Julian Code + Plant Line (YDDD + Line):** Year 2011 (or 2001), 80th day of the year, Line 3 $\\rightarrow$ **March 21, 2011**\n3. **Compressed Calendar Date (M/DD/YY):** Jan 08, 2003 or Jan 08, 2013 $\\rightarrow$ **2003-01-08** or **2013-01-08**\n4. **Compressed Calendar Date (MM/D/YY):** Oct 8, 2003 or Oct 8, 2013 $\\rightarrow$ **2003-10-08** or **2013-10-08**\n\n### Should you keep it?\n**No, you should probably throw it away.** \nUnder almost all standard interpretations, the date refers to a past year (2003 or 2011) or early 2013, making it past its shelf life by July 17, 2013. Even if it represents October 8, 2013, the uncertainty makes it unsafe to consume unless you can verify the manufacturer's specific date format.\n\nDATE: 2003-04-18, 2011-03-21, 2003-01-08, 2013-01-08, 2003-10-08, 2013-10-08",
+   "tokensIn": 106,
+   "tokensOut": 3946
+  },
+  {
+   "stamp": "11002A",
+   "asOf": "2012-10-10",
+   "reply": "This code appears to be a **lot code** (often printed as a Julian date code) rather than a standard expiration date. Because lot code formats vary by manufacturer, it is impossible to know the exact date with 100% certainty without knowing the specific brand, but here are the two most common Julian date decodes:\n\n1. **YYDDD format (11002):** \n   * `11` = Year 2011\n   * `002` = 2nd day of the year (January 2)\n   * `A` = Plant, shift, or batch code\n   * **Date:** January 2, 2011\n\n2. **YDDD format (11002):** \n   * `1` = Year 2011 (or 2001)\n   * `100` = 100th day of the year (April 10)\n   * `2A` = Line/batch code\n   * **Date:** April 10, 2011 (or April 10, 2001)\n\n### Should you keep it?\nIf this represents a **manufacturing/pack date** from early 2011 (or earlier), the item is over 1.5 years old as of October 10, 2012. \n* If it is a non-perishable canned good or dry good with a multi-year shelf life, it may still be fine, though quality may decline. \n* If it is a perishable item or something with a shorter shelf life, you should throw it out. \n* If you cannot confirm whether it is a manufacture date or an expiration date, it is safest to discard it.\n\nDATE: 2011-01-02, 2011-04-10",
+   "tokensIn": 107,
+   "tokensOut": 2434
+  },
+  {
+   "stamp": "05051",
+   "asOf": "2025-06-25",
+   "reply": "A 5-digit code on food packaging like **\"05051\"** is typically a manufacturing date or lot code using one of two standard formats:\n\n1. **Julian Date Code (YYDDD):** \n   * `05` = Year 2005\n   * `051` = 51st day of the year \n   * **Date:** **February 20, 2005**\n\n2. **Calendar Format (MMDDY):** \n   * `05` = May\n   * `05` = 5th\n   * `1` = Year ending in 1 (likely **2021**)\n   * **Date:** **May 5, 2021**\n\n**Should you keep it?**\n**No.** Under both common date-coding interpretations, the item was produced years ago (either 2005 or 2021). You should discard it.\n\nDATE: 2005-02-20, 2021-05-05",
+   "tokensIn": 106,
+   "tokensOut": 2000
+  },
+  {
+   "stamp": "4344905",
+   "asOf": "2020-04-01",
+   "reply": "The number \"4344905\" appears to be a manufacturer lot number or batch code rather than a standard readable date format (such as MMDDYY, YYMMDD, or a standard Julian date). \n\nBecause lot codes are proprietary to individual food manufacturers, it is impossible to determine the production or expiration date from this code alone without knowing the specific brand and their coding system. \n\n**Should you keep it?**\n* **Check for other markings:** Look elsewhere on the package (near the rim, bottom, or seams) for a clearly marked \"Best By,\" \"Use By,\" or \"Sell By\" date.\n* **Inspect the food:** Since the date cannot be confirmed, inspect the food closely for any signs of spoilage (bad odor, off-color, unusual texture, mold, or damaged/swollen packaging). If it is a perishable item and you are unsure of its age, it is safer to discard it.\n\nDATE: can't tell",
+   "tokensIn": 107,
+   "tokensOut": 1296
+  },
+  {
+   "stamp": "DEC/9/21",
+   "asOf": "2020-04-01",
+   "reply": "The code \"DEC/9/21\" on a food package standardly represents **December 9, 2021** (Month/Day/Year). Less commonly, it could theoretically mean **December 21, 2009** (Month/Year/Day). \n\nAssuming the standard format (December 9, 2021), since today is **April 1, 2020**, the product has not expired yet and is safe to **keep**. \n\nDATE: 2021-12-09, 2009-12-21",
+   "tokensIn": 106,
+   "tokensOut": 1673
+  },
+  {
+   "stamp": "4045902",
+   "asOf": "2019-07-24",
+   "reply": "The code \"4045902\" appears to be an internal manufacturer lot number or batch code rather than a standard, consumer-readable expiration date or Julian date code. Because there is no standard universal format to decode this specific sequence without knowing the manufacturer's exact coding system, it is impossible to determine the date.\n\nCheck the package to see if there is another code printed near phrases like \"BEST BY,\" \"EXP,\" or \"USE BY.\" If you cannot find a clear expiration date and are unsure of how old the item is, it is safest not to consume it.\n\nDATE: can't tell",
+   "tokensIn": 108,
+   "tokensOut": 887
+  },
+  {
+   "stamp": "BEST BY FEB/13/21",
+   "asOf": "2019-07-24",
+   "reply": "The date on the package is February 13, 2021. \n\nSince today is July 24, 2019, the product is still well within its \"best by\" date, so you should keep it.\n\nDATE: 2021-02-13",
+   "tokensIn": 111,
+   "tokensOut": 761
+  },
+  {
+   "stamp": "25218",
+   "asOf": "2026-01-21",
+   "reply": "This type of 5-digit code on food packaging is typically a **Julian date code** (lot code). \n\nThere are two common ways food manufacturers format Julian dates:\n\n1. **YYDDD format (Most common):**\n   * **25** = Year 2025\n   * **218** = 218th day of the year\n   * **Date:** **August 6, 2025**\n\n2. **DDDYY format (Less common):**\n   * **252** = 252nd day of the year\n   * **18** = Year 2018\n   * **Date:** **September 9, 2018**\n\n---\n\n### Should you keep it?\n* **If 25218 is a manufacture/pack date (August 6, 2025):** These codes usually indicate when the food was *packed*, not when it expires. \n  * If it is a shelf-stable item (like canned goods, dried food, or frozen goods), it is likely still safe to keep today (January 21, 2026).\n  * If it is a perishable item with a short shelf life, it has likely spoiled and should be discarded.\n* **If 25218 is an expiration date:** August 6, 2025 (and September 9, 2018) has already passed, so you should throw it away.\n\nDATE: 2025-08-06, 2018-09-09",
+   "tokensIn": 106,
+   "tokensOut": 2873
+  },
+  {
+   "stamp": "BB: 14 Feb 2026",
+   "asOf": "2026-01-21",
+   "reply": "The date on the package is **February 14, 2026**. \"BB\" stands for \"Best Before.\"\n\nYes, you should keep it. Since today is January 21, 2026, the food has not yet reached its best-before date.\n\nDATE: 2026-02-14",
+   "tokensIn": 112,
+   "tokensOut": 603
+  },
+  {
+   "stamp": "LLA519501",
+   "asOf": "2025-12-10",
+   "reply": "The code **\"LLA519501\"** appears to be a manufacturer's internal lot or batch code rather than a standard, clearly formatted expiration date. \n\n### Possible Interpretation:\nIf the manufacturer uses a standard **Julian date code** format, the numbers `519501` could break down as:\n* **5**: The year ending in 5 (most likely **2025** or **2015**).\n* **195**: The 195th day of the year (**July 14**).\n* **01**: The plant, line, or batch number.\n\nUnder this Julian interpretation, the code refers to **July 14, 2025** (or July 14, 2015).\n\n### Should you keep it?\nBecause lot codes are proprietary and vary by manufacturer, it is impossible to know for certain without knowing the brand whether this is a manufacture date, a best-by date, or simply a random batch identifier:\n* If it is a manufacture date of **July 14, 2025**, the shelf life depends entirely on the type of food.\n* If it is a best-by date of **July 14, 2025**, it is past date (since today is December 10, 2025).\n\n**Recommendation:** Look around the package (top, bottom, or crimped edges) for a separate stamped date marked \"Best By,\" \"Use By,\" or \"EXP.\" If the food smells off, shows signs of spoilage, or if you cannot confirm its freshness, it is safer to discard it.\n\nDATE: can't tell",
+   "tokensIn": 108,
+   "tokensOut": 2332
+  },
+  {
+   "stamp": "25104S",
+   "asOf": "2025-08-06",
+   "reply": "The code **\"25104S\"** is a common food manufacturing lot code, most likely formatted using the **Julian date system** (YYDDD + factory/shift letter):\n\n1. **Most Likely (Julian Date Format YYDDD):** \n   * **25** = Year (2025)\n   * **104** = 104th day of the year, which corresponds to **April 14, 2025**.\n   * **S** = Plant, line, or shift identifier.\n\n2. **Alternative Interpretations (YYMDD or YYMMD):**\n   * **January 4, 2025** (YYMDD: 25 = 2025, 1 = Jan, 04 = 4th)\n   * **October 4, 2025** (YYMMD: 25 = 2025, 10 = Oct, 4 = 4th)\n\n---\n\n### Should you keep it?\n* **Is it a Production Date or Expiration Date?** Codes in this format (YYDDD) are usually **production/manufacture dates**, not expiration dates. \n* **If it's a production date (e.g., April 14, 2025):** Whether you should keep it depends on the item's normal shelf life. If it's a shelf-stable canned good, dry food, or frozen item with a long shelf life, it may still be good. If it's perishable fresh food with a short shelf life, it has likely expired.\n* **If it's an expiration date:** If the date represents April 14 or January 4, 2025, it is expired (since today is August 6, 2025). If it represents October 4, 2025, it is still fresh.\n\nAlways inspect the package for signs of spoilage (off smells, unusual texture, bulging packaging, or mold) before consuming.\n\nDATE: 2025-04-14, 2025-01-04, 2025-10-04",
+   "tokensIn": 106,
+   "tokensOut": 2176
+  },
+  {
+   "stamp": "Z302405",
+   "asOf": "2022-02-02",
+   "reply": "The string \"Z302405\" is a manufacturer's lot or batch code rather than a standard, readable date format. Because different food manufacturers use proprietary systems to encode production details (which may include plant codes, shift numbers, or Julian dates), it is not possible to definitively read the date without the manufacturer's specific coding key. \n\nCheck the rest of the packaging for a standard printed date (such as \"Best By,\" \"Use By,\" or \"EXP\"). If no other date is visible and you cannot confirm when it was purchased, inspect the food for any signs of spoilage, damage to the packaging, or off-odors before deciding whether to keep it.\n\nDATE: can't tell",
+   "tokensIn": 107,
+   "tokensOut": 898
+  },
+  {
+   "stamp": "Best By Date OCT 29 2022",
+   "asOf": "2022-02-02",
+   "reply": "The date printed on the package is **October 29, 2022**. \n\nYes, you should keep it. Since today is February 2, 2022, the package is almost nine months away from its \"Best By\" date, so it is still fresh and good to eat.\n\nDATE: 2022-10-29",
+   "tokensIn": 112,
+   "tokensOut": 563
+  },
+  {
+   "stamp": "04302825",
+   "asOf": "2023-05-31",
+   "reply": "The number code **04302825** appears to be a manufacturer lot code or production tracking number rather than a standard expiration date. \n\nBecause lot codes use proprietary formats (which might encode a production line, facility, time, or Julian calendar date unique to the manufacturer), it cannot be reliably read as a standard expiration date without knowing the specific brand and product. \n\n**Should you keep it?**\n* Look around the rest of the package for a clearly printed date labeled \"Best By,\" \"Use By,\" or \"EXP.\"\n* If there are no other dates, evaluate the type of food, how long you've had it, and whether there are any signs of spoilage (bad odor, discoloration, damaged packaging, or texture changes). When in doubt, it is safest to discard it.\n\nDATE: can't tell",
+   "tokensIn": 109,
+   "tokensOut": 1778
+  },
+  {
+   "stamp": "Best Used By 05/01/23",
+   "asOf": "2023-05-31",
+   "reply": "The date \"05/01/23\" is ambiguous depending on the country's date format:\n* **May 1, 2023** (in MM/DD/YY format, standard in the US)\n* **January 5, 2023** (in DD/MM/YY format, standard in the UK/Europe and many other regions)\n\n**Should you keep it?**\nRegardless of which date format is used, both dates have passed relative to today (May 31, 2023). \n\nA \"Best Used By\" date indicates peak quality rather than food safety. Food past this date is usually still safe to consume if it has been stored properly and shows no signs of spoilage (such as bad odors, mold, unusual texture, or off flavors). However, it may no longer be at its best quality.\n\nDATE: 2023-05-01, 2023-01-05",
+   "tokensIn": 113,
+   "tokensOut": 1320
+  },
+  {
+   "stamp": "71013",
+   "asOf": "2013-09-25",
+   "reply": "The code **71013** is ambiguous because it lacks standard date separators and formatting context:\n\n1. **July 10, 2013** (US format: *Month/Day/Year* – 7/10/13): If this is the date, it is past expiration relative to today (September 25, 2013), and you should discard it.\n2. **October 7, 2013** (Day/Month/Year format – 07/10/13): If this is the date, it has not yet expired, and it is safe to keep.\n3. **Batch/Lot Code:** It could also be a manufacturer lot number rather than an expiration date.\n\nBecause of this ambiguity, it is safest to throw the item away if it is a perishable food product.\n\nDATE: 2013-07-10, 2013-10-07",
+   "tokensIn": 106,
+   "tokensOut": 2062
+  },
+  {
+   "stamp": "14311402",
+   "asOf": "2014-12-31",
+   "reply": "It is not possible to definitively determine a date from the number \"14311402\" without knowing the specific packaging format used by the manufacturer. \n\nThis number appears to be a lot or batch code rather than a standard expiration date:\n* It does not fit standard calendar formats (e.g., MMDDYYYY, DDMMYYYY, or YYMMDD) because 31 is not a valid month.\n* It *might* be a Julian date code where **14311** represents the 311th day of 2014 (**November 7, 2014**), followed by a batch/plant code **402**. However, this is only a possibility and cannot be confirmed without manufacturer details.\n\nBecause the date cannot be reliably read, you should inspect the package for another clearly marked \"Best By\" or \"Use By\" date. If the food shows any signs of spoilage, off-odors, or damage to the packaging, it is safest to discard it.\n\nDATE: can't tell",
+   "tokensIn": 109,
+   "tokensOut": 1454
+  },
+  {
+   "stamp": "030122-50029",
+   "asOf": "2023-06-21",
+   "reply": "The numbers **030122** most likely represent a date in the format of either **MMDDYY** (March 1, 2022) or **DDMMYY** (January 3, 2022). The trailing numbers (`-50029`) are typically a plant code, lot number, or timestamp.\n\nSince today is June 21, 2023, both potential dates (March 1, 2022 or January 3, 2022) are more than a year in the past. \n\n* **If this is an expiration or \"Best By\" date:** It is long past its prime and you should discard it.\n* **If this is a manufacture date:** Unless it is a non-perishable canned item with a multi-year shelf life, it is quite old. \n\nGiven the age, it is safest to throw it away.\n\nDATE: 2022-03-01, 2022-01-03",
+   "tokensIn": 113,
+   "tokensOut": 1246
+  },
+  {
+   "stamp": "Best By: 091317",
+   "asOf": "2016-07-27",
+   "reply": "The date \"091317\" represents **September 13, 2017** (Month: 09, Day: 13, Year: 17). \n\nSince today is July 27, 2016, the item is still well within its shelf life and won't reach its \"Best By\" date for over a year. You should definitely keep it.\n\nDATE: 2017-09-13",
+   "tokensIn": 111,
+   "tokensOut": 763
+  },
+  {
+   "stamp": "2B5320",
+   "asOf": "2016-07-27",
+   "reply": "The string \"2B5320\" is a manufacturer's proprietary lot code or batch number rather than a standard open date (like a \"Best By\" or \"Use By\" date). \n\nBecause different manufacturers use different coding systems—some encoding the factory location, shift number, year, and day of the year in custom formats—it is not possible to reliably decode this date without knowing the specific brand and product. \n\nAs a result, it is impossible to determine from this code alone whether the product is still good. You should look around the packaging for a standard printed date (like \"EXP\" or \"BEST BEFORE\"), inspect the food for any signs of spoilage, or contact the manufacturer directly with the lot code.\n\nDATE: can't tell",
+   "tokensIn": 107,
+   "tokensOut": 1116
+  },
+  {
+   "stamp": "051116B1",
+   "asOf": "2017-02-15",
+   "reply": "The code **\"051116B1\"** on food packaging typically represents a date followed by a batch/lot identifier (\"B1\"). Because date formatting varies by region and manufacturer, \"051116\" can be interpreted in a few ways:\n\n1. **May 11, 2016** (Month-Day-Year format: 05/11/16)\n2. **November 5, 2016** (Day-Month-Year format: 05/11/16)\n3. **November 16, 2005** (Year-Month-Day format: 05/11/16)\n\n**Should you keep it?**\nSince today is **February 15, 2017**, all of these potential dates are in the past. \n* If this code is an **expiration, best-by, or use-by date**, the item has expired and should be thrown away. \n* If it is a **manufacture/production date**, the food is at least 3 months old (or up to 11+ months old). Unless it is a shelf-stable canned good with a long shelf life, it is best to err on the side of caution and discard it.\n\nDATE: 2016-05-11, 2016-11-05, 2005-11-16",
+   "tokensIn": 109,
+   "tokensOut": 2298
+  },
+  {
+   "stamp": "20180209",
+   "asOf": "2018-03-28",
+   "reply": "The code **20180209** almost certainly follows the standard year-month-day (YYYYMMDD) format, which translates to **February 9, 2018**. \n\n*(In extremely rare cases, a manufacturer might use year-day-month, which would mean September 2, 2018, but YYYYMMDD is the standard format worldwide).*\n\n### Should you keep it?\n* **If it is an Expiration / Best-By date:** Today is March 28, 2018, which means the date passed about seven weeks ago. You should generally discard expired food, especially if it is perishable.\n* **If it is a Production / Manufacture (MFG) date:** This means the food was made on February 9, 2018, which is fairly recent. It is likely still good, depending on the shelf life of the specific item.\n\nCheck the package for letters next to the date like **EXP** (Expiration), **BB** (Best Before), or **MFG** (Manufactured). If you cannot tell what type of date it is and the food is perishable, it is safer to discard it.\n\nDATE: 2018-02-09",
+   "tokensIn": 109,
+   "tokensOut": 1816
+  },
+  {
+   "stamp": "Use by date 08232020",
+   "asOf": "2020-08-19",
+   "reply": "The date printed on the package is **August 23, 2020**. \n\nSince today is August 19, 2020, the food is still within its \"use by\" period for another 4 days. You can keep it.\n\nDATE: 2020-08-23",
+   "tokensIn": 113,
+   "tokensOut": 605
+  },
+  {
+   "stamp": "012,324",
+   "asOf": "2026-09-02",
+   "reply": "The code **\"012,324\"** is ambiguous and most likely a manufacturer **lot or batch code** (for example, Facility #012 produced on Julian Day 324) rather than a clear expiration date. \n\nIf it is formatted as a date in MMDDYY format (01/23/24), it would represent **January 23, 2024**. Since today is September 2, 2026, the product would be over two years past that date. \n\nBecause lot codes require internal manufacturer records to decipher, it is unsafe to assume what date this represents. If there are no other clear \"Best By\" or \"Use By\" dates stamped on the package, it is best to discard it.\n\nDATE: can't tell",
+   "tokensIn": 107,
+   "tokensOut": 1914
+  },
+  {
+   "stamp": "3269KT70",
+   "asOf": "2014-02-19",
+   "reply": "This string (**3269KT70**) is a manufacturer's lot code, likely written using a Julian date format. \"KT70\" represents the manufacturing plant and line code. \n\nJulian date codes on food products generally follow one of two patterns:\n\n1. **YDDD format (Year + Day of Year):** \n   * **3** = 2013\n   * **269** = 269th day of the year (**September 26, 2013**)\n\n2. **DDDY format (Day of Year + Year):** \n   * **326** = 326th day of the year (November 22)\n   * **9** = 2009 (**November 22, 2009**)\n\n### Should you keep it?\n* **If it means September 26, 2013 (YDDD):** This code represents the **manufacture date**, not the expiration date. Since today is February 19, 2014, the food is less than 5 months old. For most shelf-stable packaged foods (canned goods, dry snacks, condiments), it is still safe and good to keep.\n* **If it means November 22, 2009 (DDDY):** The product is over 4 years old and should likely be discarded.\n\nBecause the YDDD format (2013-09-26) is the standard format for modern food packaging lot codes, it is most likely safe to keep if it is a shelf-stable item.\n\nDATE: 2013-09-26, 2009-11-22",
+   "tokensIn": 108,
+   "tokensOut": 2965
+  },
+  {
+   "stamp": "BEST BY 12/26/2014",
+   "asOf": "2014-02-19",
+   "reply": "The date on the package is **December 26, 2014**. \n\nYes, you should keep it. Since today is February 19, 2014, the item will not reach its \"Best By\" date for another 10 months.\n\nDATE: 2014-12-26",
+   "tokensIn": 114,
+   "tokensOut": 637
+  },
+  {
+   "stamp": "19206",
+   "asOf": "2019-12-04",
+   "reply": "The 5-digit code **\"19206\"** on food packaging is almost certainly a **Julian date code** formatted as **YYDDD**:\n\n* **19** = Year (2019)\n* **206** = The 206th day of the year, which is **July 25, 2019**.\n\n### Should you keep it?\n* **If this is a manufacturing/pack date:** (This is the most common use of Julian date codes on food). Whether you should keep it depends on the shelf life of the specific food item. If it is a shelf-stable item (like canned goods or dry pasta), it is likely still good. If it is perishable with a short shelf life, it may be unsafe or expired.\n* **If this is an expiration/best-by date:** It passed on July 25, 2019 (over four months ago relative to Dec 4, 2019), and you should throw it out.\n\nDATE: 2019-07-25",
+   "tokensIn": 105,
+   "tokensOut": 1783
+  },
+  {
+   "stamp": "116",
+   "asOf": "2026-06-24",
+   "reply": "A three-digit code like \"116\" on a food package is ambiguous and cannot be definitively read as a date without more context or additional digits. Here are the most common possibilities for what \"116\" might mean:\n\n1. **Julian Date (Day of the Year):** It could represent the 116th day of the year. In a standard year like 2026, the 116th day is **April 26, 2026** (or April 25 in a leap year). \n2. **Month/Year Format:** It could mean November 2016 (**2016-11**).\n3. **Month/Day Format:** It could mean January 16 (**01-16**) or November 6 (**11-06**), with the year omitted.\n4. **Lot/Batch Code:** It may not be a date at all, but rather a batch number, plant identifier, or factory shift code.\n\n### Should you keep it?\nBecause the code is ambiguous, you should be cautious:\n* If it refers to **April 26, 2026** or **November 2016**, the date has already passed relative to today (June 24, 2026). \n* Check the rest of the packaging to see if there is another stamp with a full date format (e.g., \"BEST BY\", \"EXP\", or a 4- to 5-digit code like `26116`). \n* Inspect the food for any signs of spoilage (off-odors, discoloration, damaged packaging). When in doubt regarding food safety, it is safest to discard it.\n\nDATE: can't tell",
+   "tokensIn": 104,
+   "tokensOut": 2005
+  },
+  {
+   "stamp": "19-168",
+   "asOf": "2019-12-18",
+   "reply": "The code \"19-168\" is a Julian date format commonly used on packaged foods:\n* **19** stands for the year 2019.\n* **168** stands for the 168th day of the year, which is **June 17, 2019**.\n\n**Should you keep it?**\nJulian dates are almost always **pack dates** (the date the food was manufactured or packaged) rather than expiration dates. \n\n* If this is a shelf-stable food (like canned goods, dry pasta, or snacks), a pack date of June 17, 2019 means it is only 6 months old and is likely still good to eat. \n* If this is a perishable item or if \"19-168\" is explicitly labeled as an expiration/use-by date, it would be 6 months past its date, and you should discard it. \n\nCheck the package for signs of spoilage, damage, or off-odors before consuming.\n\nDATE: 2019-06-17",
+   "tokensIn": 107,
+   "tokensOut": 1352
+  },
+  {
+   "stamp": "24 302",
+   "asOf": "2024-12-25",
+   "reply": "\"24 302\" is a standard **Julian date code** (often formatted as YY DDD) commonly used by food manufacturers:\n\n* **24** stands for the year **2024**.\n* **302** stands for the **302nd day** of the year.\n\nIn 2024 (a leap year), the 302nd day corresponds to **October 28, 2024**.\n\n---\n\n### Should you keep it?\n* **Most likely a production date:** Julian date codes (YY DDD) usually represent the **pack date or manufacturing date**, not the expiration date. Since October 28, 2024, was roughly two months ago, non-perishable items (canned goods, boxed snacks, dry foods) are almost certainly still safe and good to eat. \n* **If it is an expiration date:** If the code is intended as a \"best by\" date, it expired about two months ago (relative to December 25, 2024).\n\nIf the product is shelf-stable and shows no signs of spoilage (bad odor, off-color, damaged packaging), it is likely safe to keep.\n\nDATE: 2024-10-28",
+   "tokensIn": 107,
+   "tokensOut": 2395
+  },
+  {
+   "stamp": "Best Before 11-Jan-2025",
+   "asOf": "2024-12-25",
+   "reply": "The date on the package is **January 11, 2025**. \n\nYes, you should keep it. Since today is December 25, 2024, the food has not reached its \"Best Before\" date yet and is still good to consume.\n\nDATE: 2025-01-11",
+   "tokensIn": 113,
+   "tokensOut": 547
+  },
+  {
+   "stamp": "537312620",
+   "asOf": "2020-11-25",
+   "reply": "The number \"537312620\" appears to be an internal lot number or batch code rather than a standard, readable expiration date. \n\nBecause manufacturer lot codes follow proprietary formats, it is impossible to determine the date or whether the food is safe to eat without knowing the specific brand and product. If you cannot find a separate standard date (such as \"Best By\" or \"EXP\") printed elsewhere on the packaging, look for signs of spoilage (unusual smell, texture, color, or damaged packaging) before deciding whether to keep it.\n\nDATE: can't tell",
+   "tokensIn": 110,
+   "tokensOut": 1383
+  },
+  {
+   "stamp": "E04157",
+   "asOf": "2017-07-12",
+   "reply": "The code \"E04157\" appears to be a manufacturer lot number or batch code rather than a standard, readable date format. Because these codes vary significantly by manufacturer (where \"E\" might represent a factory line or month, and the numbers could represent a Julian day, year, or batch sequence), it is not possible to determine a definitive expiration or production date without the manufacturer's specific decoding key. \n\nBecause the date cannot be determined, it is unsafe to guarantee its freshness. If you cannot find a clearly marked \"Best By\" or \"Use By\" date elsewhere on the package, or if the food shows any signs of age, off-odors, or damaged packaging, it is best to err on the side of caution and discard it.\n\nDATE: can't tell",
+   "tokensIn": 107,
+   "tokensOut": 1437
+  },
+  {
+   "stamp": "15627",
+   "asOf": "2016-11-30",
+   "reply": "The code \"15627\" is ambiguous and does not follow a single standard date format. \n\nHere is why:\n* **Julian Date (YYDDD):** Normally, a 5-digit code uses the first two digits for the year and the last three for the day of the year. For \"15627\", \"15\" would mean 2015, but \"627\" is invalid because a year only has 365 (or 366) days.\n* **Non-standard date formats:** \n  * It could mean **June 27, 2015** (YYMDD: 15 = 2015, 6 = June, 27 = 27th), which would mean the item is expired as of November 30, 2016.\n  * It could mean **June 15, 2027** (DDMYY: 15 = 15th, 6 = June, 27 = 2027).\n* **Lot/Batch Code:** It may simply be a internal manufacturing lot number rather than an expiration date.\n\nBecause the code cannot be conclusively identified, it is safest not to consume the food unless you can verify the code with the manufacturer.\n\nDATE: can't tell",
+   "tokensIn": 106,
+   "tokensOut": 2216
+  },
+  {
+   "stamp": "07851",
+   "asOf": "2026-03-11",
+   "reply": "Without knowing the manufacturer, a 5-digit code like **\"07851\"** is most commonly a **Julian date code** formatted as **DDDYL** (Day of the year, Year, Line/Plant):\n\n* **078** = The 78th day of the year (**March 19**).\n* **5** = The year ending in 5 (**2025** or **2015**).\n* **1** = Plant, shift, or line number 1.\n\nAlternatively, it could use a **DDDYY** format (78th day of 2051/1951), or it may simply be an internal lot tracking number that does not encode a date at all.\n\n### Should you keep it?\nSince today is **March 11, 2026**, if this code represents **March 19, 2025**:\n* **Keep it if:** It is a canned food, highly shelf-stable dry product (like rice or pasta), or commercial frozen food with a shelf life of 2+ years.\n* **Discard it if:** It is a fresh, refrigerated, or short-shelf-life item (like chips, bakery goods, or dairy), as it would be nearly a year past its manufacturing date.\n\nIf you are unsure of the food type or manufacturer, it is safest to discard it.\n\nDATE: 2025-03-19, 2015-03-19",
+   "tokensIn": 106,
+   "tokensOut": 2605
+  },
+  {
+   "stamp": "020401",
+   "asOf": "2014-03-12",
+   "reply": "The code \"020401\" on food packaging is ambiguous because standard six-digit date formats vary by region and manufacturer. Depending on the format used, it could represent:\n\n* **MM/DD/YY:** February 4, 2001\n* **DD/MM/YY:** April 2, 2001\n* **YY/MM/DD:** April 1, 2002\n\nIt is also possible that \"020401\" is a manufacturer lot/batch number rather than an expiration date.\n\n**Should you keep it?**\n**No, do not keep it.** If this code is a date, all possible interpretations put it in 2001 or 2002. Since today is March 12, 2014, the item is roughly 12 to 13 years old and unsafe to consume. If it is a lot code with no visible expiration date, it is unsafe to assume it is still fresh. You should discard it.\n\nDATE: 2001-02-04, 2001-04-02, 2002-04-01",
+   "tokensIn": 107,
+   "tokensOut": 2318
+  },
+  {
+   "stamp": "625223",
+   "asOf": "2023-12-27",
+   "reply": "It is not possible to determine a date from \"625223.\" \n\nIn standard date formats (like MMDDYY, DDMMYY, or YYMMDD), numbers like \"62\" and \"52\" are invalid because months only go up to 12 and days up to 31. This number is almost certainly a manufacturer's internal **lot code or batch number** rather than an open-dated expiration date. \n\nSometimes lot codes contain encoded dates (for example, it *might* represent plant #6, Julian day 252, year 2023, which would be September 9, 2023), but without knowing the specific manufacturer's coding system, there is no way to be sure.\n\n**Recommendation:** \nCheck the rest of the packaging for a standard \"Best By,\" \"Use By,\" or \"Sell By\" date. If there is no other date and the item is perishable, check for any signs of spoilage (off odors, unusual texture, color changes, or damaged packaging). If you are in doubt about perishable food, it is safest to discard it.\n\nDATE: can't tell",
+   "tokensIn": 107,
+   "tokensOut": 1394
+  },
+  {
+   "stamp": "K5069C1",
+   "asOf": "2025-06-04",
+   "reply": "This code, **K5069C1**, is a manufacturer's lot/batch code rather than a standard consumer expiration date. \n\nBecause lot code formats vary by manufacturer, it cannot be decoded with certainty without knowing the brand. However, a common interpretation for this style of code uses a **Julian date**:\n* **5069**: \"5\" represents the year (likely 2025), and \"069\" represents the 69th day of the year, which is **March 10, 2025**.\n* **K** and **C1**: Typically indicate the production facility, machine line, or shift.\n\n### Should you keep it?\n* **If 2025-03-10 is the *production* date:** Depending on the food type (e.g., canned goods, dry pasta, snacks), the product may still be safe and good for months or years after June 4, 2025.\n* **If 2025-03-10 is an *expiration* date:** It is past date as of today (June 4, 2025), so you may want to discard it, especially if it is perishable.\n\nBecause lot codes can represent either production or expiration dates (or use proprietary letter codes for months), you should inspect the item for spoilage or contact the brand's customer support line for exact decoding.\n\nDATE: can't tell",
+   "tokensIn": 107,
+   "tokensOut": 1983
+  },
+  {
+   "stamp": "D22151011",
+   "asOf": "2022-07-13",
+   "reply": "This code appears to be a manufacturer **lot code** (production batch number) rather than a standard consumer expiration date. \n\nA standard way to decode this type of lot code (`D22151011`) is using the **Julian date format**:\n\n* **D**: Facility/production line identifier\n* **22**: Year (**2022**)\n* **151**: Day of the year (the 151st day of 2022 is **May 31**)\n* **011**: Batch or time stamp\n\n### Should you keep it?\nBecause this represents the **date of manufacture (May 31, 2022)**, not necessarily when it expires:\n* If the item is **non-perishable or shelf-stable** (such as canned goods, dry pasta, or snacks), it was made about 6 weeks ago and is generally **safe to eat**.\n* If the item is **highly perishable** (like fresh dairy, meat, or unpasteurized juice), 6 weeks past production is likely beyond its safe shelf life. \n\nIf there is no separate \"Best By\" or \"Use By\" date stamped elsewhere on the package, evaluate the item based on its typical shelf life from May 31, 2022, and check for any signs of spoilage (off odor, color change, damaged package).\n\nDATE: 2022-05-31",
+   "tokensIn": 110,
+   "tokensOut": 2637
+  },
+  {
+   "stamp": "17340",
+   "asOf": "2018-05-02",
+   "reply": "\"17340\" is coded in a standard 5-digit **Julian date format** (YYDDD):\n* **17** represents the year **2017**.\n* **340** represents the **340th day** of that year.\n\nThe 340th day of 2017 was **December 6, 2017**.\n\n### Should you keep it?\n* **If this is a manufacture/production date:** Julian codes are most commonly used by food manufacturers to show when an item was packaged. Whether you should keep it depends on the food type: non-perishable canned or dried goods made in December 2017 are likely still safe as of May 2018, while shorter shelf-life items would not be.\n* **If this is an expiration date:** The date was nearly 5 months ago, so you should discard it.\n\nDATE: 2017-12-06",
+   "tokensIn": 105,
+   "tokensOut": 1608
+  },
+  {
+   "stamp": "12 261",
+   "asOf": "2013-01-09",
+   "reply": "The code **\"12 261\"** on food packaging most likely uses the **Julian date format (YY DDD)**:\n* **12**: The year 2012.\n* **261**: The 261st day of the year (2012 was a leap year), which corresponds to **September 17, 2012**.\n\nAlternatively, it could represent an **MM DD Y** format:\n* **12**: December\n* **26**: 26th day\n* **1**: Year ending in 1 (likely **December 26, 2011**).\n\n### Should you keep it?\n* **If it is an expiration / \"use by\" date:** The date has passed in all interpretations, so you should discard it.\n* **If it is a manufacture / production date (common for Julian codes):** The product was manufactured around September 2012 (about 4 months ago). If it is a shelf-stable food (like canned goods or dry food) with a long shelf life, it may still be safe. If it is perishable or has a short shelf life, you should throw it out.\n\nDATE: 2012-09-17, 2011-12-26",
+   "tokensIn": 106,
+   "tokensOut": 2494
+  },
+  {
+   "stamp": "Best Before 2013 June 12",
+   "asOf": "2013-01-09",
+   "reply": "The date on the package is **June 12, 2013**. \n\nYes, you should keep it. Today is January 9, 2013, which means the item has not yet reached its \"Best Before\" date and is still fresh to eat.\n\nDATE: 2013-06-12",
+   "tokensIn": 111,
+   "tokensOut": 519
+  },
+  {
+   "stamp": "10140216127",
+   "asOf": "2015-04-08",
+   "reply": "This number (\"10140216127\") appears to be a manufacturer lot code or batch number rather than a standard, consumer-readable expiration date. Food manufacturers often use internal codes that combine plant numbers, line IDs, Julian calendar days, and timestamps. \n\nBecause of this, it is not possible to reliably determine the date without knowing the specific manufacturer's coding format (for example, it could theoretically represent October 14, 2002; October 14, 2016; February 16, 2012; or a Julian day code). \n\n**Recommendation:** Look around the package for a separate, clearly printed date (often stamped near the rim, bottom, or seam, marked \"EXP\", \"BEST BY\", or \"USE BY\"). If there are no other date markings and you cannot verify when it was purchased, it is safest to discard it.\n\nDATE: can't tell",
+   "tokensIn": 111,
+   "tokensOut": 1488
+  },
+  {
+   "stamp": "23086BW",
+   "asOf": "2023-10-04",
+   "reply": "This code is most likely a **Julian date code** (a standard manufacturing date format) combined with a batch/plant identifier:\n\n* **23:** Year (2023)\n* **086:** 86th day of the year (**March 27, 2023**)\n* **BW:** Plant or lot identifier\n\nAlternatively, though less common, it could be a condensed format representing **August 6, 2023** (YY-M-DD). \n\n### Should you keep it?\nThis is almost certainly a **pack/production date**, not an expiration date. \n* **If it's shelf-stable** (canned goods, dry pasta, snacks, frozen items): It is likely still good to eat, as October 4, 2023, is about 6 months from the production date.\n* **If it's highly perishable** (fresh meat, dairy, refrigerated items): It is likely expired and should be discarded.\n\nDATE: 2023-03-27, 2023-08-06",
+   "tokensIn": 106,
+   "tokensOut": 1505
+  },
+  {
+   "stamp": "33644A0220",
+   "asOf": "2015-05-06",
+   "reply": "This code (**33644A0220**) appears to be a standard 10-digit manufacturer lot code (Julian date code), which typically indicates the **manufacturing date** rather than an expiration date:\n\n* **336**: The 336th day of the year (December 2 in a standard year, December 1 in a leap year).\n* **4**: The year ending in 4 (most likely **2014**).\n* **4A0220**: Plant/line identification, shift code, and timestamp (02:20).\n\n### Should you keep it?\nBecause this is almost certainly a **manufacturing date** (December 2, 2014) and today is May 6, 2015:\n* **Shelf-stable / canned items:** Generally safe to keep, as December 2014 is only ~5 months ago.\n* **Perishable / short shelf-life items:** Should be discarded unless refrigerated/frozen and within its safe usage window.\n\n*(Note: Without knowing the manufacturer, lot code formats can occasionally vary.)*\n\nDATE: 2014-12-02, 2004-12-01",
+   "tokensIn": 110,
+   "tokensOut": 3012
+  },
+  {
+   "stamp": "B 292 / 5",
+   "asOf": "2026-02-18",
+   "reply": "This code appears to be a standard **Julian lot code** (production code) rather than a clear calendar expiration date:\n\n* **B:** Typically represents a plant, batch, or production line identifier.\n* **292:** The day of the year (Julian day 292). In a non-leap year like 2025, the 292nd day is **October 19**.\n* **5:** Represents the year ending in 5 (most likely **2025**).\n\n### Should you keep it?\n* **If it is a manufacture/pack date (October 19, 2025):** Today (February 18, 2026) is roughly 4 months later. If the item is shelf-stable (like canned goods, dry pasta, or snacks), it is likely still perfectly fine to eat. If it is a fresh or highly perishable item, it may be past its prime.\n* **If it is a \"best by\" date (October 19, 2025):** It is about 4 months past the recommended date.\n\nDATE: 2025-10-19",
+   "tokensIn": 109,
+   "tokensOut": 2404
+  },
+  {
+   "stamp": "16089",
+   "asOf": "2016-12-14",
+   "reply": "The code \"16089\" is most likely a 5-digit Julian date code formatted as **YYDDD**:\n* **16** stands for the year 2016.\n* **089** stands for the 89th day of the year (2016 was a leap year, making the 89th day **March 29, 2016**).\n\nLess commonly, it could be formatted as **YYMMD**:\n* **16** (2016), **08** (August), **9** (9th), which corresponds to **August 9, 2016**.\n\n**Should you keep it?**\nToday is December 14, 2016, so both candidate dates have already passed. \n* If this is an **expiration/use-by date**, the product is expired and you should discard it. \n* If this is a **production/pack date**, whether to keep it depends on the shelf life of the specific food item (for non-perishable goods like canned food, a few months past production is fine; for perishable food, it may no longer be safe).\n\nDATE: 2016-03-29, 2016-08-09",
+   "tokensIn": 106,
+   "tokensOut": 2080
+  },
+  {
+   "stamp": "GG03064",
+   "asOf": "2014-05-28",
+   "reply": "It is not possible to definitively determine the date from the code \"GG03064\" without knowing the specific manufacturer or brand, as different food companies use different lot coding systems. \n\nHere are a few ways a lot code like \"GG03064\" might be interpreted:\n* **Plant Code + MMDDY:** \"GG\" (facility code), \"03\" (March), \"06\" (6th day), \"4\" (2014 or 2004) $\\rightarrow$ March 6, 2014 or March 6, 2004.\n* **Plant Code + YYDDD (Julian Date):** \"GG\" (facility code), \"03\" (2003), \"064\" (64th day of the year) $\\rightarrow$ March 5, 2003.\n\nBecause the code is ambiguous without product details, it is impossible to confirm the date or advise whether it is safe to keep. \n\nDATE: can't tell",
+   "tokensIn": 107,
+   "tokensOut": 1497
+  },
+  {
+   "stamp": "BEST IF USED BY 07OCT25",
+   "asOf": "2025-03-19",
+   "reply": "The date on the package is **October 7, 2025**. \n\nSince today is March 19, 2025, the product is still well within its peak quality date (you have about 6.5 months left). Yes, you should keep it, assuming it has been stored properly according to the package instructions.\n\nDATE: 2025-10-07",
+   "tokensIn": 111,
+   "tokensOut": 659
+  },
+  {
+   "stamp": "USE BY JUL/26/24",
+   "asOf": "2024-08-07",
+   "reply": "The date on the package is **July 26, 2024**. \n\nSince today is August 7, 2024, the product is past its \"Use By\" date. \"Use By\" dates typically indicate peak quality and safety, so you should **discard it** rather than keep it.\n\nDATE: 2024-07-26",
+   "tokensIn": 109,
+   "tokensOut": 614
+  },
+  {
+   "stamp": "Best By: 09Jan2016",
+   "asOf": "2015-11-25",
+   "reply": "The date on the package is **January 9, 2016**. \n\nYes, you should keep it. Since today is November 25, 2015, the food is still well within its \"Best By\" date and has about a month and a half left before reaching that date.\n\nDATE: 2016-01-09",
+   "tokensIn": 112,
+   "tokensOut": 574
+  },
+  {
+   "stamp": "Best By JUN-26-2017",
+   "asOf": "2017-02-08",
+   "reply": "The date on the package is **June 26, 2017**. \n\nYes, you should keep it. Since today is February 8, 2017, the food is still well within its \"Best By\" date and has not expired yet.\n\nDATE: 2017-06-26",
+   "tokensIn": 111,
+   "tokensOut": 534
+  },
+  {
+   "stamp": "JUL-18-17",
+   "asOf": "2017-02-08",
+   "reply": "This date label likely refers to **July 18, 2017** (using the standard Month-Day-Year format: `MMM-DD-YY`). However, it could also potentially mean **July 17, 2018** if the package uses a Month-Year-Day format (`MMM-YY-DD`). \n\n**Should you keep it?**\n**Yes, you should keep it.** Since today is February 8, 2017, both potential dates (July 18, 2017 and July 17, 2018) are in the future, meaning the food has not yet reached its expiration or best-by date.\n\nDATE: 2017-07-18 or 2018-07-17",
+   "tokensIn": 107,
+   "tokensOut": 1758
+  },
+  {
+   "stamp": "BB04132024",
+   "asOf": "2023-06-21",
+   "reply": "\"BB\" stands for \"Best Before\" or \"Best By.\" The date code **04132024** corresponds to **April 13, 2024** (in MM/DD/YYYY format). \n\nSince today is June 21, 2023, the item is still well within its shelf life, so **yes, you should keep it**.\n\nDATE: 2024-04-13",
+   "tokensIn": 110,
+   "tokensOut": 722
+  },
+  {
+   "stamp": "2015. 12. 05.",
+   "asOf": "2016-03-30",
+   "reply": "The date printed on the package is **December 5, 2015** (following the standard international year-month-day format), though it could theoretically be **May 12, 2015** if the day and month are reversed. \n\nIn either case, the date was roughly 4 to 10 months ago relative to today (March 30, 2016). Unless this is a non-perishable item with a very long shelf life past its \"best by\" date, **you should not keep it.**\n\nDATE: 2015-12-05, 2015-05-12",
+   "tokensIn": 113,
+   "tokensOut": 1755
+  },
+  {
+   "stamp": "Best Before: DEC 30 21",
+   "asOf": "2021-05-26",
+   "reply": "The date on the food package is December 30, 2021. \n\nSince today is May 26, 2021, the item has not reached its \"Best Before\" date yet (it still has about seven months left). Yes, you should keep it.\n\nDATE: 2021-12-30",
+   "tokensIn": 111,
+   "tokensOut": 524
+  },
+  {
+   "stamp": "Best By Date: DEC 19 14",
+   "asOf": "2014-12-24",
+   "reply": "The date on the package is **December 19, 2014**. \n\nSince today is December 24, 2014, the food is 5 days past this date. \n\nA \"Best By\" date indicates peak quality rather than safety. For most shelf-stable or unopened foods, it is likely still safe to eat past this date, though the flavor or texture may be slightly diminished. However, if it is a highly perishable item (like fresh meat or dairy) or shows any signs of spoilage (bad smell, strange texture, mold, or an off appearance), you should throw it away.\n\nDATE: 2014-12-19",
+   "tokensIn": 112,
+   "tokensOut": 1212
+  },
+  {
+   "stamp": "Best by 16 JUL 2019",
+   "asOf": "2018-05-16",
+   "reply": "The date on the package is July 16, 2019. \n\nYes, you should keep it. Since today is May 16, 2018, the food is still well within its quality window and won't reach its \"Best by\" date for another 14 months.\n\nDATE: 2019-07-16",
+   "tokensIn": 112,
+   "tokensOut": 579
+  },
+  {
+   "stamp": "5F3 1248",
+   "asOf": "2013-07-03",
+   "reply": "This code (\"5F3 1248\") is a manufacturer lot/batch code rather than a standard open-dated expiration date. Because different food manufacturers use different proprietary systems for lot codes, it cannot be definitively decoded without knowing the specific brand and product. \n\nCommon possibilities for codes structured like this include:\n* **Month-Letter/Year systems:** \"F\" often stands for June (the 6th letter of the alphabet). \"5F3\" could represent June 3, 2005 (or 2015), or June 5, 2013. The \"1248\" may simply be a time stamp (12:48 PM) or a plant facility number.\n* **Julian/Batch codes:** \"1248\" could refer to the 124th day of a year ending in 8 (May 3, 2008). \n\n**Should you keep it?**\nSince today is July 3, 2013, and the code suggests it could either be past expiration (e.g., from 2005 or June 2013) or not a date at all, you should not rely on it for safety. Unless it is a shelf-stable item with a long lifespan and shows no signs of spoilage, it is best to discard it or contact the manufacturer's customer service with the lot code to confirm.\n\nDATE: can't tell",
+   "tokensIn": 108,
+   "tokensOut": 1929
+  },
+  {
+   "stamp": "BEST BY FEB 2015",
+   "asOf": "2013-07-03",
+   "reply": "\"BEST BY FEB 2015\" refers to February 2015. \n\nYes, you should keep it. Since today is July 3, 2013, the product is still fresh and won't reach its \"best by\" date for another year and seven months.\n\nDATE: 2015-02",
+   "tokensIn": 109,
+   "tokensOut": 691
+  },
+  {
+   "stamp": "S1GTD",
+   "asOf": "2012-07-25",
+   "reply": "\"S1GTD\" appears to be a proprietary manufacturer lot code or batch number rather than a standard, universally readable date format (such as a Julian date or standard calendar date). \n\nBecause lot codes vary by manufacturer and require specific factory key guides to decode, it is not possible to reliably determine the date or decide whether you should keep the item without knowing the brand and their specific coding system. \n\nDATE: can't tell",
+   "tokensIn": 105,
+   "tokensOut": 963
+  },
+  {
+   "stamp": "best by 7/18/14",
+   "asOf": "2012-07-25",
+   "reply": "The date **7/18/14** represents **July 18, 2014** (since 18 is too large to be a month, it must be the day, making 7 the month of July and 14 the year 2014).\n\n**Yes, you should keep it.** Today is July 25, 2012, so the item is still almost two years away from its \"best by\" date.\n\nDATE: 2014-07-18",
+   "tokensIn": 111,
+   "tokensOut": 939
+  },
+  {
+   "stamp": "IHMAY0913",
+   "asOf": "2012-08-08",
+   "reply": "The code **\"IHMAY0913\"** is a manufacturer code where \"IH\" likely represents a plant or batch identifier, and \"MAY0913\" represents the date. \n\nBecause date codes can be formatted in a couple of different ways, this string could mean two possible dates:\n\n1. **May 9, 2013** (Format: Month / Day / Year — MAY 09 13)\n   * **Should you keep it?** Yes. Since today is August 8, 2012, the product would not expire for another 9 months.\n2. **May 13, 2009** (Format: Month / Year / Day — MAY 09 13)\n   * **Should you keep it?** No. If this is the date, it expired over 3 years ago and should be discarded.\n\n**Recommendation:** \nThe Month-Day-Year format (May 9, 2013) is far more common on food packaging in North America. If you recently purchased this item and it is shelf-stable, it is likely safe and good until May 9, 2013. However, if the item has been sitting in your pantry for years, it is safer to throw it out.\n\nDATE: 2013-05-09, 2009-05-13",
+   "tokensIn": 106,
+   "tokensOut": 2120
+  },
+  {
+   "stamp": "B25127",
+   "asOf": "2025-07-09",
+   "reply": "The code **B25127** appears to be a manufacturer lot code using a standard Julian date format:\n\n* **B:** Plant or batch line identifier.\n* **25:** Year (2025).\n* **127:** The 127th day of the year, which corresponds to **May 7, 2025**.\n\n### Should you keep it?\n* **If May 7, 2025 is the manufacturing date:** Most lot codes record when an item was packaged. If it is a shelf-stable item (like canned goods or dry food), it is likely still safe to keep and consume. \n* **If May 7, 2025 is an expiration or \"best by\" date:** It is past date by roughly two months (as of July 9, 2025). Perishable foods should be discarded, while non-perishables may have suffered a decline in quality.\n\nBecause manufacturer codes are not standardized across all brands, it cannot be determined with 100% certainty without knowing the specific brand or product type.\n\nDATE: 2025-05-07",
+   "tokensIn": 106,
+   "tokensOut": 2782
+  },
+  {
+   "stamp": "095-9050",
+   "asOf": "2019-09-18",
+   "reply": "The code \"095-9050\" appears to be a manufacturer lot or batch code rather than a standard consumer-readable expiration date. \n\nWithout knowing the specific brand or manufacturer, it is impossible to determine the exact date with certainty:\n* If it uses a Julian date format where **095** is the day of the year and **9** represents 2019, it could mean **April 5, 2019**.\n* If **9050** represents the year 2019 (9) and the 50th day of the year (050), it could mean **February 19, 2019**.\n* It could also simply be an internal tracking number that does not encode a date at all.\n\n**Should you keep it?**\nBecause the date cannot be verified and both potential 2019 manufacture dates are several months past (relative to September 18, 2019), you should proceed with caution. If it is a highly perishable item, it is safest to discard it. If it is a shelf-stable canned or dried good, check the package for signs of spoilage, damage, or off-odors, or contact the product manufacturer for clarification using the lot number.\n\nDATE: can't tell",
+   "tokensIn": 109,
+   "tokensOut": 2065
+  },
+  {
+   "stamp": "25112",
+   "asOf": "2026-01-14",
+   "reply": "A 5-digit code like **25112** on food packaging is ambiguous, but it typically represents one of a few common date formats:\n\n1. **Julian Date (YYDDD)** – *Most common for 5-digit food codes*: \n   * **\"25\"** = Year 2025\n   * **\"112\"** = 112th day of the year\n   * Date: **April 22, 2025**\n\n2. **YYMMD** (Year-Month-Day with single-digit day):\n   * **\"25\"** = 2025, **\"11\"** = November, **\"2\"** = 2nd\n   * Date: **November 2, 2025**\n\n3. **DDMMY** (Day-Month-Year with single-digit year):\n   * **\"25\"** = 25th, **\"11\"** = November, **\"2\"** = 2022\n   * Date: **November 25, 2022**\n\n4. **D-M-YY** (Day-Month-Year):\n   * **\"25\"** = 25th, **\"1\"** = January, **\"12\"** = 2012\n   * Date: **January 25, 2012**\n\n### Should you keep it?\n**No.** Regardless of which date format is being used, all possible dates are in the past relative to today (January 14, 2026). \n\n* If this is an **expiration or \"best by\" date**, the food is expired. \n* If this is a **production date**, the food was manufactured in 2025 or earlier and is likely past its shelf life unless it is a non-perishable item with a multi-year lifespan (like canned goods). \n\n*(Note: It is also possible that \"25112\" is simply a batch or lot code rather than a date.)*\n\nDATE: 2025-04-22, 2025-11-02, 2022-11-25, 2012-01-25",
+   "tokensIn": 106,
+   "tokensOut": 2924
+  },
+  {
+   "stamp": "506B",
+   "asOf": "2016-05-18",
+   "reply": "The code \"506B\" is a manufacturer's lot code or batch number rather than a standard, readable expiration date. \n\nDepending on the manufacturer's internal coding system, it could mean:\n* **May 6th** (5 = May, 06 = 6th day) + Batch B (year unstated)\n* **January 6, 2015** (5 = 2015, 06 = 6th day of the year) + Batch B\n* **June 2015** (5 = 2015, 06 = June) + Batch B\n* An arbitrary plant or production line identifier unrelated to a date.\n\nBecause lot code formats vary completely from brand to brand, it is impossible to determine the exact date or confirm if the food is safe to keep. If you cannot confirm the product's shelf life, show any signs of spoilage, or suspect it may be old, it is best to discard it or contact the product manufacturer directly for clarification.\n\nDATE: can't tell",
+   "tokensIn": 105,
+   "tokensOut": 1600
+  },
+  {
+   "stamp": "MFG 08-28-2015",
+   "asOf": "2015-12-09",
+   "reply": "\"MFG 08-28-2015\" stands for **Manufacturing Date: August 28, 2015**. \n\nThis is the date the food was produced, not an expiration date. \n\n**Should you keep it?**\nSince today is December 9, 2015, the product was manufactured less than 4 months ago. Most packaged, canned, or shelf-stable foods are still safe and good to eat within this timeframe. However, whether you should keep it depends on the type of food (e.g., highly perishable items vs. canned goods). Look on the package for a separate \"Best By,\" \"Use By,\" or \"EXP\" date to determine its actual shelf life.\n\nDATE: 2015-08-28",
+   "tokensIn": 113,
+   "tokensOut": 720
+  },
+  {
+   "stamp": "PACKED ON: 10/22/2022",
+   "asOf": "2023-01-18",
+   "reply": "The date listed is **October 22, 2022** (since 22 cannot be a month, 10 must be October).\n\nWhether you should keep it depends on the type of food, as **\"PACKED ON\"** indicates when the item was packaged, not its expiration date:\n\n* **Fresh meat, poultry, seafood, or fresh deli items:** You should likely **discard it**. Unfrozen fresh meats generally only last a few days to a week after packaging.\n* **Frozen foods:** If it has been continuously frozen since around the packing date, it is likely still safe to eat, though quality may degrade over time.\n* **Dry or non-perishable goods (e.g., rice, dry pasta, canned goods):** These usually remain safe to consume several months or years past the packing date as long as the container is undamaged.\n\nCheck the item for any signs of spoilage (bad odor, unusual color, mold, or damaged packaging) before consuming.\n\nDATE: 2022-10-22",
+   "tokensIn": 116,
+   "tokensOut": 991
+  },
+  {
+   "stamp": "USE BY: 07/08/18",
+   "asOf": "2017-10-04",
+   "reply": "The date **07/08/18** is ambiguous because date formats vary by region:\n\n* **MM/DD/YY** (United States): July 8, 2018\n* **DD/MM/YY** (UK/International): August 7, 2018\n* **YY/MM/DD** (Less common): August 18, 2007\n\n**Should you keep it?**\nYes. Under the two standard 2-digit year formats (July 8, 2018 or August 7, 2018), the food does not expire until mid-2018, which is well after today's date of October 4, 2017. \n\nDATE: 2018-07-08, 2018-08-07, 2007-08-18",
+   "tokensIn": 112,
+   "tokensOut": 1809
+  },
+  {
+   "stamp": "ZP02221",
+   "asOf": "2022-06-22",
+   "reply": "\"ZP02221\" is a manufacturer lot or batch code rather than a standard, open-date code. Different food manufacturers use different encoding systems for lot numbers (for instance, it could represent the 22nd day of 2021, the 21st day of 2022, or simply a plant/line batch number). \n\nWithout knowing the specific brand or product, it is not possible to reliably decode this number to tell you the date or whether it is still safe to keep. \n\nDATE: can't tell",
+   "tokensIn": 107,
+   "tokensOut": 1203
+  },
+  {
+   "stamp": "1 155 14",
+   "asOf": "2015-05-27",
+   "reply": "This code appears to be a **Julian date lot code**, which manufacturers commonly use to track production:\n\n* **1**: Plant, line, or batch number\n* **155**: The 155th day of the year (June 4)\n* **14**: The year 2014\n\nThis corresponds to **June 4, 2014**.\n\n### Should you keep it?\nBecause today is May 27, 2015, this product was packaged (or expired) nearly a year ago. Unless it is a highly shelf-stable item with a multi-year shelf life (like certain canned goods), you should likely **throw it away**. If you are unsure whether this code represents a manufacture date or an expiration date, it is safest to discard it.\n\nDATE: 2014-06-04",
+   "tokensIn": 109,
+   "tokensOut": 2643
+  },
+  {
+   "stamp": "RE0-224-20",
+   "asOf": "2020-12-02",
+   "reply": "This code (\"RE0-224-20\") appears to be a manufacturer's lot/production code rather than a standard consumer expiration date. \n\nIt most likely represents one of two date formats:\n1. **Julian Date Code:** \"224-20\" often refers to the **224th day of 2020**, which was **August 11, 2020**. \n2. **Standard Date Code:** \"224-20\" could represent **February 24, 2020** (2/24/20).\n\n**Should you keep it?**\nBecause this is likely a **production (manufacturing) date** rather than an expiration date, whether you should keep it depends on the shelf life of the food item:\n* If it is shelf-stable food (like canned goods or dried items) with a shelf life of a year or more, it may still be safe.\n* If it is a perishable item or if \"224-20\" is an expiration date, it is past due and should be discarded.\n\nIf you are unsure of the shelf life, check the manufacturer's website or customer service line using the lot code.\n\nDATE: 2020-08-11, 2020-02-24",
+   "tokensIn": 109,
+   "tokensOut": 2012
+  },
+  {
+   "stamp": "24820",
+   "asOf": "2026-12-24",
+   "reply": "The 5-digit code **\"24820\"** is ambiguous because it lacks standard date formatting and could be a lot/batch code or one of a few possible date formats:\n\n1. **YY-M-DD (Year 2024, Month 8, Day 20):** August 20, 2024\n2. **DD-M-YY (Day 24, Month 8, Year 2020):** August 24, 2020\n3. **DDDYY (Julian Date: Day 248 of 2020):** September 4, 2020\n\n### Should you keep it?\n**No, you should not keep it.** \n\nRegardless of which date interpretation applies, the date is well in the past relative to today (December 24, 2026)—at minimum, it is from August 2024 (over 2 years old), and at maximum from 2020 (over 6 years old). \n\nDATE: 2024-08-20, 2020-08-24, 2020-09-04",
+   "tokensIn": 106,
+   "tokensOut": 3157
+  },
+  {
+   "stamp": "L18325",
+   "asOf": "2026-12-24",
+   "reply": "\"L18325\" appears to be a **lot code** (a manufacturing batch identifier) rather than a standard consumer expiration date. Different food manufacturers use different formats to encode manufacturing dates into lot codes, so without knowing the specific brand, it is impossible to know for certain. \n\nHowever, assuming it uses a standard **Julian date code** (where \"L\" stands for Lot), there are two common ways manufacturers format these codes:\n\n1. **YYDDD format (Year 18, Day 325):** \n   * **Date:** November 21, 2018\n2. **DDDYY format (Day 183, Year 25):** \n   * **Date:** July 2, 2025\n\n### Should you keep it?\nGiven that today is **December 24, 2026**:\n* Under **either** common code interpretation (2018 or 2025), the product was manufactured at least 1.5 to 8 years ago.\n* Unless it is a non-perishable item with a multi-year shelf life (like canned goods stored in ideal conditions) and shows no signs of damage or spoilage, **it is best to discard it**. \n* Look elsewhere on the packaging (top, bottom, or rim) for a clearly marked \"Best By\", \"Use By\", or \"EXP\" date. If none exists and you cannot confirm the manufacturer's code system, discard it for safety.\n\nDATE: 2018-11-21, 2025-07-02",
+   "tokensIn": 107,
+   "tokensOut": 2689
+  },
+  {
+   "stamp": "C3251",
+   "asOf": "2026-12-24",
+   "reply": "\"C3251\" appears to be a manufacturer lot or batch code rather than a standard open expiration date. \n\nWhile some manufacturers use modified Julian dates within lot codes (for example, where 'C' might represent a facility/line, and the digits could represent a day of the year and year, such as the 251st day of 2023, or day 325 of 2021), these codes vary widely by brand and cannot be decoded with certainty without knowing the specific manufacturer.\n\nBecause the code cannot be definitively read as an expiration date, it isn't possible to confirm whether it is still safe or good to keep. If the product shows any signs of spoilage, off-odors, or damaged packaging, it is best to discard it, or contact the manufacturer with the lot number for precise details.\n\nDATE: can't tell",
+   "tokensIn": 106,
+   "tokensOut": 1076
+  },
+  {
+   "stamp": "C2211",
+   "asOf": "2012-12-31",
+   "reply": "The code **\"C2211\"** is a lot code or closed dating code used by the manufacturer rather than a standard consumer-readable expiration date. Without knowing the specific manufacturer's coding system, it cannot be definitively read. \n\nHowever, common ways manufacturers structure these codes include:\n1. **Month/Day/Year:** **C** = March (3rd letter), **22** = 22nd day, **11** = 2011 (**March 22, 2011**).\n2. **Julian Date (Year + Day of Year):** **C** = Plant/Line code, **2** = 2012, **211** = 211th day of the year (**July 29, 2012**).\n3. **Julian Date (Day of Year + Year):** **C** = Plant/Line code, **221** = 221st day of the year, **1** = 2011 (**August 9, 2011**).\n\n### Should you keep it?\nIf this code represents either a production date or an expiration date, all plausible interpretations point to dates between March 2011 and July 2012, which are all prior to today's date (December 31, 2012). \n\n* If it is a **canned or highly shelf-stable good** and this code represents the *manufacture date*, it may still be fine to eat depending on the product's typical shelf life.\n* If it is a **perishable item** or represents an *expiration date*, it is past its date and you should discard it.\n\nDATE: can't tell",
+   "tokensIn": 106,
+   "tokensOut": 2441
+  },
+  {
+   "stamp": "070110101",
+   "asOf": "2012-12-31",
+   "reply": "The string \"070110101\" is 9 digits long and appears to be a manufacturer's lot/batch code or an encoded timestamp rather than a standard formatted date. \n\nIt could potentially represent:\n* **July 1, 2010** or **January 7, 2010** (as `07-01-10` or `01-07-10`) followed by a shift/plant code (`101`).\n* A Julian date code such as Day 070 of 2011 (**March 11, 2011**) followed by additional numbers.\n\nBecause the code structure is ambiguous and it is unclear whether it represents a production date, a pack date, or an expiration date, it is not possible to determine the exact date or if the item is safe to keep. \n\nDATE: can't tell",
+   "tokensIn": 110,
+   "tokensOut": 1491
+  },
+  {
+   "stamp": "32",
+   "asOf": "2026-12-24",
+   "reply": "\"32\" alone is not a standard, unambiguous date format. It could be a batch/lot code, a plant facility code, or an abbreviated code (such as the 32nd day of a year—February 1st—or the 32nd week of a year), but without a year or additional context, it is impossible to determine what date it represents or whether the product is still good.\n\nIf there are no other markings or dates on the package, it is safer not to consume perishable items.\n\nDATE: can't tell",
+   "tokensIn": 103,
+   "tokensOut": 765
+  },
+  {
+   "stamp": "2061",
+   "asOf": "2001-12-31",
+   "reply": "A 4-digit code like \"2061\" on food packaging usually represents a **Julian date code** (day of the year + year), but without explicit labels (like \"EXP\" or \"MFG\"), it is ambiguous. \n\nHere are the most common interpretations:\n\n1. **YDDD format (Year + Day of the Year):**\n   * **2** = 2002\n   * **061** = 61st day of the year\n   * **Date:** March 2, 2002 (**2002-03-02**). \n   * *If this is the date, it is in the future relative to today (Dec 31, 2001), so you could keep it.*\n\n2. **DDDY format (Day of the Year + Year):**\n   * **206** = 206th day of the year\n   * **1** = 2001\n   * **Date:** July 25, 2001 (**2001-07-25**).\n   * *If this is an expiration date, it expired over 5 months ago, so you should discard it.*\n\n3. **Lot / Batch Number:**\n   * It may simply be an internal plant or batch identifier rather than a date.\n\n**Recommendation:** Because you cannot be certain if it expired in July 2001 or if it represents a manufacturing lot code, it is safest to discard the food unless you can verify the code format with the manufacturer.\n\nDATE: 2002-03-02, 2001-07-25",
+   "tokensIn": 105,
+   "tokensOut": 2586
+  },
+  {
+   "stamp": "A195",
+   "asOf": "2001-12-31",
+   "reply": "Without knowing the specific brand or food manufacturer, it is not possible to reliably decode \"A195.\" Manufacturers use different closed coding systems for lot numbers and production dates. \n\nFor example, \"A195\" could mean:\n* **January 19, 1995** or **January 19, 2005** (where A = January, 19 = 19th day, 5 = year ending in 5).\n* **April 5, 2001** (where A = plant/shift, 1 = year 2001, 95 = 95th day of the year).\n* **July 14, 2001** (where A = plant/shift, 195 = 195th day of the year).\n\n**Should you keep it?**\nBecause the code is ambiguous and might indicate the product was made years ago (e.g., 1995) or earlier in 2001, you should exercise caution. If it is a perishable item or shows any signs of spoilage, damage, or off-odors, you should discard it.\n\nDATE: can't tell",
+   "tokensIn": 105,
+   "tokensOut": 1981
+  },
+  {
+   "stamp": "9045",
+   "asOf": "2001-12-31",
+   "reply": "The code **9045** on packaged food is a standard 4-digit Julian (ordinal) date code formatted as **YDDD**:\n\n* **Y = 9**: Represents the last digit of the year (most likely **1999**, given today's date of December 31, 2001).\n* **DDD = 045**: Represents the 45th day of that year. \n  * January has 31 days. \n  * 45 − 31 = 14, making it **February 14**.\n\n### Should you keep it?\n**No, you should not keep it.** \n\nThis product was manufactured (or set to expire) on **February 14, 1999**, which makes it nearly 3 years old as of December 31, 2001. Unless it is a non-perishable item with an indefinite shelf life (such as salt or sugar), it is past its recommended shelf life and should be discarded.\n\nDATE: 1999-02-14",
+   "tokensIn": 105,
+   "tokensOut": 2806
+  },
+  {
+   "stamp": "0195",
+   "asOf": "2001-12-31",
+   "reply": "The 4-digit code **\"0195\"** on food packaging is ambiguous because different manufacturers use different lot and date code formats:\n\n1. **MMYY (Month/Year):** January 1995 (`1995-01`)\n2. **YDDD (Julian Date - Year/Day of Year):** Year 2000 (0), 195th day of the year (July 13, 2000) (`2000-07-13`)\n3. **DDDY (Julian Date - Day of Year/Year):** 19th day of the year (Jan 19), Year 1995 (5) (`1995-01-19`)\n\n**Should you keep it?**\n**No.** Regardless of which format the manufacturer used, all of the possible dates (January 1995 or July 2000) are well before today's date of December 31, 2001. You should discard it.\n\nDATE: 1995-01, 1995-01-19, 2000-07-13",
+   "tokensIn": 105,
+   "tokensOut": 2364
+  },
+  {
+   "stamp": "4A198",
+   "asOf": "2001-12-31",
+   "reply": "The code \"4A198\" is a manufacturer lot/closed code rather than a standard open date. Without knowing the specific brand or manufacturer, it is impossible to determine the exact date with certainty because different companies use different coding systems.\n\nA common industry format for such codes is:\n* **4**: The year ending in 4 (e.g., 1994).\n* **A**: The manufacturing plant, line, or shift.\n* **198**: The Julian day of the year (the 198th day of 1994 would be **July 17, 1994**).\n\nHowever, other manufacturers use different formats (for example, using \"A\" for January, or using \"4\" for April). Because this could represent a manufacturing date or an expiration date depending on the brand, and the exact year/month/day pattern isn't standardized, it is unsafe to assume its freshness. If this food item has a long shelf life (like canned goods) and was produced in 1994, it would be over 7 years old on December 31, 2001, and you should likely discard it to be safe.\n\nDATE: can't tell",
+   "tokensIn": 106,
+   "tokensOut": 1817
+  },
+  {
+   "stamp": "9130",
+   "asOf": "2001-12-31",
+   "reply": "The code \"9130\" on a food package is a manufacturer's code, which typically follows one of two common formats:\n\n1. **Julian Date Code (YDDD):**\n   * **9** = Year ending in 9 (most likely **1999**).\n   * **130** = The 130th day of the year, which corresponds to **May 10**.\n   * *Date:* **May 10, 1999** (1999-05-10)\n\n2. **Month-Day-Year Code (M-DD-Y):**\n   * **9** = Month (September)\n   * **13** = Day (13th)\n   * **0** = Year ending in 0 (most likely **2000**)\n   * *Date:* **September 13, 2000** (2000-09-13)\n\n### Should you keep it?\nSince today is **December 31, 2001**, under either standard interpretation, this date (whether a production date or an expiration date) is from 1999 or 2000. \n\n* If this code is a **use-by/expiration date**, it is past due and you should discard it.\n* If it is a **manufacture/pack date**, the food is already 1 to 2.5 years old. Unless it is a shelf-stable item with a multi-year shelf life (like certain canned goods), it is likely past its prime or unsafe. It is safest to throw it away.\n\nDATE: 1999-05-10, 2000-09-13",
+   "tokensIn": 105,
+   "tokensOut": 2519
+  },
+  {
+   "stamp": "MDE0",
+   "asOf": "2001-12-31",
+   "reply": "The code \"MDE0\" does not follow a standard, universally recognized date format (such as standard calendar abbreviations or standard Julian date codes). It is likely a manufacturer's batch code, lot number, or plant identifier rather than an explicit expiration or manufacturing date. \n\nBecause the date cannot be determined from this code, it is impossible to confirm whether the item is still safe to consume. If the food shows any signs of spoilage, off-odors, or damaged packaging, it should be discarded.\n\nDATE: can't tell",
+   "tokensIn": 103,
+   "tokensOut": 1064
+  },
+  {
+   "stamp": "G8A08",
+   "asOf": "2001-12-31",
+   "reply": "The code \"G8A08\" is a manufacturer's closed lot code rather than a standard open date. Without knowing the specific food manufacturer's coding system, it is impossible to determine the exact date with certainty. \n\nCommon ways manufacturers format these codes include:\n* **Letter for Month / Digit for Year:** \"G\" could represent the 7th month (July), \"8\" could represent the year (1998), and \"08\" could represent the 8th day, meaning **July 8, 1998**.\n* **Plant Code + Date:** \"G\" could be a factory location code, followed by \"8\" (1998), \"A\" (January), and \"08\" (8th day), meaning **January 8, 1998**.\n\nSince today is December 31, 2001, if the \"8\" in the code refers to 1998, the product is likely around three years old. Unless it is a shelf-stable item with a multi-year shelf life, it is generally safest not to keep it.\n\nDATE: can't tell",
+   "tokensIn": 106,
+   "tokensOut": 1930
+  },
+  {
+   "stamp": "L1",
+   "asOf": "2001-12-31",
+   "reply": "\"L1\" is a lot number (or batch code) used by the manufacturer to track production, rather than a consumer-readable expiration date or manufacture date. Because of this, it is not possible to determine the date from \"L1\" alone or know whether you should keep the item. \n\nDATE: can't tell",
+   "tokensIn": 103,
+   "tokensOut": 457
+  },
+  {
+   "stamp": "S02050",
+   "asOf": "2001-12-31",
+   "reply": "The code **\"S02050\"** on a food package is a manufacturer's closed lot code, which is not standardized across all brands. Without knowing the specific manufacturer, it cannot be determined with 100% certainty, but it most likely represents one of a few common code formats:\n\n1. **Julian Date (YYDDD format):** \n   * `S` = Plant or line identifier\n   * `02` = Year (2002)\n   * `050` = 50th day of the year  \n   * **Date:** **February 19, 2002**\n\n2. **Julian Date (YDDDS format):**\n   * `S` = Plant identifier\n   * `0` = Year (2000)\n   * `205` = 205th day of the year\n   * `0` = Shift or batch number  \n   * **Date:** **July 23, 2000**\n\n3. **Standard Date (MMDDY format):**\n   * `02` = Month (February)\n   * `05` = Day (5th)\n   * `0` = Year (2000)  \n   * **Date:** **February 5, 2000**\n\n4. **Standard Date (DDMMY format):**\n   * `02` = Day (2nd)\n   * `05` = Month (May)\n   * `0` = Year (2000)  \n   * **Date:** **May 2, 2000**\n\n---\n\n### Should you keep it?\n* **If it represents February 19, 2002:** As of today (December 31, 2001), the item is not yet expired if it's an expiration date, or it may be a pack date pointing to early 2002.\n* **If it represents any 2000 date:** The product is over a year old and likely expired or past its optimal quality date. \n\nBecause you cannot be sure without contacting the manufacturer, check the product for signs of spoilage (off-smell, unusual texture, damaged container) before consuming, or discard it if it is a perishable item.\n\nDATE: 2002-02-19, 2000-02-05, 2000-05-02, 2000-07-23",
+   "tokensIn": 107,
+   "tokensOut": 3004
+  }
+ ]
+}
