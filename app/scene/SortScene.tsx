@@ -2,7 +2,8 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { usePhotoOn } from "../photo-read.ts";
-import { CALL_WORDS, Table, type Snap } from "./table.ts";
+import { CALL_WORDS } from "../words.ts";
+import { Table, type Snap } from "./table.ts";
 
 export default function SortScene() {
   const root = useRef<HTMLElement>(null);
@@ -132,7 +133,7 @@ export default function SortScene() {
       )}
 
       <div className="strip">
-        <a className="go" href="#own">{own}</a>
+        <a className="go" href="#run">See it read a photo</a>
       </div>
     </section>
   );

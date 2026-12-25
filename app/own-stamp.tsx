@@ -7,10 +7,9 @@ import { decodeStamp, iso, sayDate, KIND_LABEL } from "../lib/decode.ts";
 import { decide, type Facts, type Recall } from "../lib/decide.ts";
 import { otherDates } from "../lib/orders.ts";
 import { recallKey, type RecallResult } from "../lib/recall.ts";
-import type { DoubleRead, Read } from "../lib/reader.ts";
+import type { DoubleRead, Read } from "../lib/compare.ts";
 import { readPhoto, usePhotoOn } from "./photo-read.ts";
-
-const CALL_WORDS = { KEEP: "KEEP", CHECK: "CHECK", TOSS: "TOSS", ASK: "ASK THE LEAD" } as const;
+import { CALL_WORDS } from "./words.ts";
 
 // Typed examples so the screen can be tried without an item in hand. They are not photos and never count in the tally.
 const EXAMPLES = [
@@ -35,7 +34,7 @@ function localToday(): string {
   return iso(d.getFullYear(), d.getMonth() + 1, d.getDate());
 }
 
-export default function OwnStamp() {
+export default function OwnStamp({ tested }: { tested: string }) {
   const [today, setToday] = useState<string | null>(null);
   const [chartId, setChartId] = useState(CHARTS[0].id);
   const [stamp, setStamp] = useState("");
@@ -306,6 +305,7 @@ export default function OwnStamp() {
             </div>
           </dl>
           <p className="fixed">This is what the chart allows. It is not a safety test. Dents on the seam, rust, bulging or leaks: follow the lead's rules. This tool does not look at the package.</p>
+          <p className="fixed"><Link href="/how-often-wrong">{tested}</Link></p>
         </section>
       )}
 
@@ -371,12 +371,6 @@ export default function OwnStamp() {
           <span>item{tally === 1 ? "" : "s"} kept today that {tally === 1 ? "was" : "were"} past the printed date.</span>
         </div>
         <p className="hint">Counted on this phone.</p>
-      </section>
-
-      <section>
-        <h2>How often is it wrong?</h2>
-        <p style={{ margin: 0 }}>The date decoder was run on 136 real maker codes, most of them from FDA recall notices.</p>
-        <Link className="source" href="/how-often-wrong">See every code and what it got</Link>
       </section>
 
       <details className="fold">

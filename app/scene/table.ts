@@ -5,13 +5,13 @@ import { CHARTS } from "../../lib/charts.ts";
 import { decodeStamp, daysInMonth, isLeap, iso, parseIso, sayDate, KIND_LABEL, type Decoded } from "../../lib/decode.ts";
 import { decide } from "../../lib/decide.ts";
 import { judge, type Call, type ChartRow, type Verdict } from "../../lib/verdict.ts";
+import { CALL_WORDS } from "../words.ts";
 import { drawStamp, stampCols, stampLines } from "./dots.ts";
 import { Sounds } from "./sound.ts";
 
 const C = { green: "#17663B", tin: "#D5D9D2", cream: "#F1E8D0", grey: "#5E6660", ink: "#10140F", pink: "#FF6FA5" };
 const MONO = '"Martian Mono Variable", ui-monospace, monospace';
 const TEXT = '"Atkinson Hyperlegible", system-ui, sans-serif';
-export const CALL_WORDS: Record<Call, string> = { KEEP: "KEEP", CHECK: "CHECK", TOSS: "TOSS", ASK: "ASK THE LEAD" };
 
 type Shape = "can" | "box" | "tub" | "jar";
 // Typed example stamps, the same cases lib/*.test.ts checks. They are not photos and never count in the tally.

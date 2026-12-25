@@ -220,6 +220,30 @@ a.source { display: block; padding: 0.6rem 0 0.2rem; font-size: 0.92rem; }
 .own figcaption p:last-child { margin: 0; }
 .own figcaption .mono { display: block; width: fit-content; max-width: 100%; overflow-wrap: anywhere; letter-spacing: 0.04em; }
 
+/* the recorded run, right under the table */
+.run { padding-bottom: 0.5rem; scroll-margin-top: 0; }
+.run header { flex-wrap: wrap; gap: 0 1rem; }
+.run .chips { margin: 0; }
+.run .chips .chip { padding: 0.4rem 0.55rem; }
+.own button.chip[aria-pressed="true"] { background: var(--ink); color: var(--cream); }
+.run figure { align-items: start; }
+@media (max-width: 30rem) {
+  .run figure { display: block; }
+  .run figure img { height: 13rem; }
+  .run figcaption { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 0.75rem; }
+  .run figcaption p { margin: 0; }
+}
+.run figcaption small { display: block; font-size: 0.82rem; }
+.run figcaption em { display: block; font-style: normal; font-weight: 700; }
+.run figcaption .mono { font-size: 0.9rem; }
+.run figcaption .mono span { display: block; }
+.run .match { margin: 0.9rem 0 0; }
+.run a.light { display: inline-flex; align-items: center; min-height: 46px; padding: 0.6rem 1rem; border: 2px solid var(--ink); border-radius: 3px; font-weight: 700; text-decoration: none; }
+.run .tested { margin: 0.9rem 0 0; }
+.run .tested a, .run .credit a { color: var(--cream); }
+.run .tested a { font-weight: 700; }
+.run .credit { margin: 0.6rem 0 0; font-size: 0.88rem; color: var(--cream); }
+
 /* how often it is wrong */
 .proof h1 { margin: 0; }
 .proof header { flex-wrap: wrap; }

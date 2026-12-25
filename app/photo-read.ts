@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import type { DoubleRead } from "../lib/reader.ts";
+import type { DoubleRead } from "../lib/compare.ts";
 
 // Asked once per page. True only when the server says it holds a Gemini key, and the photo button is drawn only then.
 let asked: Promise<boolean> | null = null;

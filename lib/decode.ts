@@ -23,7 +23,7 @@ export const KIND_LABEL: Record<DateKind, string> = {
   use_by: "use by date",
   sell_by: "sell by date",
   pack: "pack date",
-  unlabelled: "date with no words",
+  unlabelled: "printed date",
 };
 
 const KIND_WORDS: [RegExp, DateKind][] = [

@@ -1,0 +1,42 @@
+{
+ "models": [
+  "gemini-2.5-flash",
+  "gemini-3.6-flash"
+ ],
+ "totals": {
+  "pictures": 1,
+  "right": 1,
+  "right, with more than one date": 0,
+  "to the lead": 0,
+  "wrong": 0,
+  "no answer": 0,
+  "first look copied the date": 1,
+  "second look copied the date": 1,
+  "a perfect copy would also go to the lead": 0
+ },
+ "rows": [
+  {
+   "file": "drawn-can.jpg",
+   "printed": "4193",
+   "how": "Drawn can",
+   "looks": [
+    "4193",
+    "4193"
+   ],
+   "copied": [
+    true,
+    true
+   ],
+   "asOf": "2026-12-24",
+   "food": [
+    "can-low-acid",
+    "can-low-acid"
+   ],
+   "result": "right",
+   "perfectCopyGoesToLead": false,
+   "datesOnScreen": [
+    "2024-07-11"
+   ]
+  }
+ ]
+}

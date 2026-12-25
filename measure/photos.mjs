@@ -42,7 +42,7 @@ if (process.argv.includes("--recount")) {
   let next = 0;
   await Promise.all(Array.from({ length: 4 }, async () => {
     while (next < files.length) {
-      const name = files[next++], want = truth[name], asOf = want.asOf ?? new Date().toISOString().slice(0, 10), printed = want.lines ?? [want.stamp];
+      const name = files[next++], want = truth[name], asOf = want.asOf ?? new Date().toLocaleDateString("en-CA"), printed = want.lines ?? [want.stamp];
       const row = { file: name, printed: printed.join(" / "), how: want.how, looks: [], copied: [], asOf, ...(want.page ? { page: want.page, license: want.license } : {}) };
       try {
         const r = await readTwice(await readFile(path.join(dir, name)), TYPE[name.split(".").pop().toLowerCase()] ?? "image/jpeg", CHARTS[0], asOf);
