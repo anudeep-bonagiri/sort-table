@@ -14,7 +14,11 @@ This file describes only what runs today.
 
 ## The AI reads, a person confirms, code decides
 
-![Two AI models read a drawn can. A person confirms it and says the can is not old, and it says keep. With glare on the stamp it says ask the lead](docs/media/photo.gif)
+![Two AI models read a real can stamped 21-09-2014. A person confirms it and it says toss. On the next lid the models disagree, and it says ask the lead](docs/media/read.gif)
+
+**See it read a photo** on the page plays three recorded runs, with or without a key: a real can, a real lid the two models disagree on, and a drawn can. The readings are the saved replies from December 24, 2026, word for word, in [measure/real-photos.json](measure/real-photos.json) and [measure/drawn-can.json](measure/drawn-can.json). The comparison, the question and the verdict run in your browser. The replies for the two real photos were saved without the AI's pick of the food, so the food line there is set by hand, and the page says so.
+
+With a Gemini key on the server there is also a button for your own photo. Then:
 
 1. The photo goes to two different Gemini models, `gemini-2.5-flash` and `gemini-3.6-flash`. Each copies every printed line, writes `?` for any character it cannot see, and picks the food's line from the chart. It may only pick a line that exists.
 2. [`pickStamp`](lib/stamp.ts) picks the line that counts. A best by date wins over a lot code. One `?`, or a second date it cannot read, stops everything.
@@ -25,7 +29,7 @@ This file describes only what runs today.
 
 Steps 2, 3, 5 and 6 are plain code with no AI. The rules, and which of them are mine and not the food bank's, are in [docs/DECODER_SPEC.md](docs/DECODER_SPEC.md).
 
-## How often is it wrong?
+## The test: 136 codes and 20 photos
 
 **136 date codes from 113 makers**, each published with its meaning, mostly in FDA recall notices:
 
@@ -93,4 +97,6 @@ npm run photos spike/photos   # two paid calls a photo. Tests the read on your o
 
 ## Who made what
 
-One student made this, alone, during the ForgeHacks week. I built it with Claude Code, an AI coding assistant, from my own idea and choices. The parts made by others: Next.js, React, matter-js, the open fonts Martian Mono and Atkinson Hyperlegible, the openFDA data, the Arkansas Foodbank chart and the Wikimedia Commons photos linked in [measure/real-photos.json](measure/real-photos.json).
+One student made this, alone, during the ForgeHacks week. Claude Code, an AI coding assistant, wrote most of the code and dug the 136 test codes out of FDA notices. I picked the problem and had the last word on the rules. The parts made by others: Next.js, React, matter-js, the open fonts Martian Mono and Atkinson Hyperlegible, the openFDA data, the Arkansas Foodbank chart and the Wikimedia Commons photos linked in [measure/real-photos.json](measure/real-photos.json).
+
+Two of those photos are in this repo, cropped and resized, under their own licenses: `public/recorded/condensed-milk-can.jpg` is by [Davebhanlds](https://commons.wikimedia.org/wiki/File:HK_food_drink_Longevity_brand_Sweetened_Milk_Mar-2014_best_use_date_a.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), and `public/recorded/can-lid.jpg` is by [Gaurav Dhwaj Khadka](https://commons.wikimedia.org/wiki/File:Manufacture_Date_and_Expiration_Date.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

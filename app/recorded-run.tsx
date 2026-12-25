@@ -12,7 +12,7 @@ import { CALL_WORDS } from "./words.ts";
 export interface Run {
   id: string;
   tab: string;
-  src: string;
+  src: string; // under public/. The deploy step adds the path in front of src={`/
   alt: string;
   looks: string[]; // the two saved replies, word for word, printed lines joined by " / "
   food: string; // the chart line used
@@ -73,7 +73,7 @@ export default function RecordedRun({ runs, models, tested }: { runs: Run[]; mod
         </div>
         <figure>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={run.src} alt={run.alt} />
+          <img src={`/${run.src}`} alt={run.alt} />
           <figcaption aria-live="polite">
             <p>First model <small>{models[0]}</small>{step < 1 ? <em>reading</em> : <b className="mono">{a.lines.map((l) => <span key={l}>{l}</span>)}</b>}</p>
             {step >= 1 && <p>Second model <small>{models[1]}</small>{step < 2 ? <em>reading</em> : <b className="mono">{b.lines.map((l) => <span key={l}>{l}</span>)}</b>}</p>}

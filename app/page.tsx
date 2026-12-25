@@ -14,16 +14,16 @@ const saved = (file: string) => photos.rows.find((r) => r.file === file)!;
 const milk = saved("44.jpg"), lid = saved("47.jpg");
 const RUNS: Run[] = [
   {
-    id: "milk", tab: "Real can", src: "/recorded/condensed-milk-can.jpg", alt: "The bottom of a can of condensed milk, stamped 21-09-2014",
+    id: "milk", tab: "Real can", src: "recorded/condensed-milk-can.jpg", alt: "The bottom of a can of condensed milk, stamped 21-09-2014",
     looks: milk.looks, food: "can-low-acid", foodBy: "hand", note: "Both also misread the clock time under it, 19:38. Only the date counts.",
     credit: { by: "Davebhanlds", license: milk.license, licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", page: milk.page },
   },
   {
-    id: "lid", tab: "They disagree", src: "/recorded/can-lid.jpg", alt: "A can lid with two dates, each printed twice in different numerals",
+    id: "lid", tab: "They disagree", src: "recorded/can-lid.jpg", alt: "A can lid with two dates, each printed twice in different numerals",
     looks: lid.looks, food: "can-low-acid", foodBy: "hand", note: "Both got the plain dates. The Arabic numerals beside them came out differently. The code does not take this format either.",
     credit: { by: "Gaurav Dhwaj Khadka", license: lid.license, licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", page: lid.page },
   },
-  { id: "drawn", tab: "Drawn can", src: "/drawn/drawn-can.jpg", alt: "A drawing of a can of sweet corn stamped 4193", note: "This one is a drawing.", looks: drawn.rows[0].looks, food: drawn.rows[0].food[0], foodBy: "ai" },
+  { id: "drawn", tab: "Drawn can", src: "drawn/drawn-can.jpg", alt: "A drawing of a can of sweet corn stamped 4193", note: "This one is a drawing.", looks: drawn.rows[0].looks, food: drawn.rows[0].food[0], foodBy: "ai" },
 ];
 
 export default function Page() {
