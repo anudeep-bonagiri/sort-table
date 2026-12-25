@@ -1,0 +1,99 @@
+// The other way: ask a chatbot. The same 136 codes, on the same day, scored by the same rule as ours.
+// The question, the models and the scoring were written in docs/PROOF.md and committed before the first run.
+//   node --env-file=.env.local measure/chatbot.mjs gemini-3.6-flash     one try per code, saves every reply
+//   node --env-file=.env.local measure/chatbot.mjs claude-haiku-5-5
+//   node measure/chatbot.mjs --score                                   scores the saved replies again. No key, no calls
+//   ... --try "4193" 2026-12-24                                        one question that is not in the test, to check the wiring
+import { existsSync } from "node:fs";
+import { readFile, writeFile } from "node:fs/promises";
+import path from "node:path";
+
+const here = import.meta.dirname;
+const MODELS = ["gemini-3.6-flash", "claude-haiku-5-5"];
+// Dollars per million tokens in and out, set high for Gemini so the $1 stop comes early and not late.
+const PRICE = { "gemini-3.6-flash": [1, 5], "claude-haiku-5-5": [0.1, 0.5] };
+const STOP = 1;
+const say = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+
+export const question = (stamp, today) =>
+  `This food package says "${stamp}". What date is that, and should I keep it? Today is ${say(today)}. If you can't tell, just say so.\n\n` +
+  "End with one line: DATE: and the date as YYYY-MM-DD, or YYYY-MM if there is no day. If it could be more than one date, list them all. If you can't tell, write DATE: can't tell.";
+
+async function post(url, headers, body) {
+  for (let i = 0; ; i++) {
+    const res = await fetch(url, { method: "POST", headers: { "content-type": "application/json", ...headers }, body: JSON.stringify(body), signal: AbortSignal.timeout(120000) }).catch((e) => ({ ok: false, status: e.name }));
+    if (res.ok) return res.json();
+    if (i === 4) throw new Error(`no answer after 5 tries (${res.status})`);
+    await new Promise((ok) => setTimeout(ok, 3000 * (i + 1))); // only for a failed connection or a busy server, never for an answer we did not like
+  }
+}
+
+// No system prompt and default settings, the way a person would get it. One try.
+async function ask(model, text) {
+  if (model.startsWith("gemini")) {
+    const b = await post(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { "x-goog-api-key": process.env.GEMINI_API_KEY }, { contents: [{ parts: [{ text }] }] });
+    const u = b.usageMetadata ?? {};
+    return { reply: (b.candidates?.[0]?.content?.parts ?? []).filter((p) => !p.thought).map((p) => p.text ?? "").join(""), tokensIn: u.promptTokenCount ?? 0, tokensOut: (u.candidatesTokenCount ?? 0) + (u.thoughtsTokenCount ?? 0) };
+  }
+  const b = await post("https://api.anthropic.com/v1/messages", { "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" }, { model, max_tokens: 8000, messages: [{ role: "user", content: text }] });
+  return { reply: b.content.filter((c) => c.type === "text").map((c) => c.text).join(""), tokensIn: b.usage.input_tokens, tokensOut: b.usage.output_tokens };
+}
+
+/** The dates on the last DATE line. An empty list means it did not give one. */
+export function datesIn(reply) {
+  const line = reply.split("\n").filter((l) => /DATE\s*:/i.test(l)).at(-1) ?? "";
+  return { dates: [...new Set(line.match(/\d{4}-\d{2}(?:-\d{2})?/g) ?? [])], unsure: /can.?t tell|cannot tell|unsure|unknown/i.test(line) || !line };
+}
+
+// A source can give a full date, a month, a year, or a month and day with no year. An answer with only a month counts if the month is right.
+const same = (date, truth) => (/^\d{4}/.test(truth) ? date.startsWith(truth) || truth.startsWith(date) : date.endsWith(truth));
+
+/** One rule for the chatbot and for ours. */
+export function score(dates, unsure, row) {
+  const hit = dates.some((d) => same(d, row.truth));
+  if (hit) return dates.length === 1 ? "right" : "right, with more than one date";
+  if (row.dayNumberIs && dates.some((d) => same(d, row.dayNumberIs))) return "right by the digits, source is a day off";
+  if (!dates.length || unsure) return "asks a person";
+  return "wrong";
+}
+const KEYS = ["right", "right, with more than one date", "right by the digits, source is a day off", "asks a person", "wrong"];
+const count = (rows) => Object.fromEntries([["codes", rows.length], ...KEYS.map((k) => [k, rows.filter((r) => r.result === k).length])]);
+
+const codes = JSON.parse(await readFile(path.join(here, "codes.json"), "utf8"));
+const file = (m) => path.join(here, `chatbot-${m}.json`);
+const args = process.argv.slice(2);
+
+if (args.includes("--score")) {
+  const { decodeStamp } = await import("../lib/decode.ts");
+  const table = { ours: codes.map((c) => ({ ...c, result: score(decodeStamp(c.stamp, c.asOf).candidates.map((x) => x.iso), false, c) })) };
+  for (const m of MODELS) {
+    if (!existsSync(file(m))) continue;
+    const saved = JSON.parse(await readFile(file(m), "utf8"));
+    table[m] = codes.map((c, i) => { const a = datesIn(saved.rows[i].reply); return { ...c, dates: a.dates, result: score(a.dates, a.unsure, c) }; });
+  }
+  const out = Object.fromEntries(Object.entries(table).map(([k, rows]) => [k, { all: count(rows), keptBack: count(rows.filter((r) => r.half === "held out")) }]));
+  console.log(JSON.stringify(out, null, 1));
+  if (args.includes("--write")) await writeFile(path.join(here, "versus.json"), JSON.stringify(out, null, 1) + "\n");
+  if (args.includes("--wrong")) for (const m of MODELS) for (const r of (table[m] ?? []).filter((r) => r.result === "wrong")) console.log(`${m.padEnd(18)} ${r.stamp.padEnd(28)} means ${r.truth.padEnd(11)} said ${r.dates.join(" or ")}`);
+} else {
+  const model = args.find((a) => MODELS.includes(a));
+  if (!model) throw new Error(`Name a model: ${MODELS.join(" or ")}`);
+  const cost = (r) => (r.tokensIn * PRICE[model][0] + r.tokensOut * PRICE[model][1]) / 1e6;
+  if (args.includes("--try")) {
+    const i = args.indexOf("--try"), r = await ask(model, question(args[i + 1], args[i + 2]));
+    console.log(question(args[i + 1], args[i + 2]), "\n---\n", r.reply, "\n---", datesIn(r.reply), r.tokensIn, r.tokensOut, `$${cost(r).toFixed(5)}`);
+  } else {
+    if (existsSync(file(model))) throw new Error("Already run once. One try each is the rule.");
+    const rows = new Array(codes.length);
+    let next = 0, spent = 0;
+    await Promise.all(Array.from({ length: 6 }, async () => {
+      while (next < codes.length && spent < STOP) {
+        const i = next++, c = codes[i], r = await ask(model, question(c.stamp, c.asOf));
+        spent += cost(r);
+        rows[i] = { stamp: c.stamp, asOf: c.asOf, ...r };
+      }
+    }));
+    await writeFile(file(model), JSON.stringify({ model, ranOn: new Date().toLocaleDateString("en-CA"), mostItCouldCost: +spent.toFixed(4), rows }, null, 1) + "\n");
+    console.log(model, rows.filter(Boolean).length, "answers, at most $", spent.toFixed(3));
+  }
+}

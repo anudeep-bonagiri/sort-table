@@ -203,3 +203,29 @@ Still possible:
 - A 4 or 5 digit lot number that happens to look like a recent date code.
 - A brand that is misspelled on food that is not for babies. The page says no match does not clear the item.
 - A meat or poultry recall. The USDA keeps those, and this tool does not check them.
+
+## 2026-12-24 Ours against asking a chatbot: written before the run
+
+This part was committed before any of the 136 questions was asked. A volunteer with a phone and a strange code would ask a chatbot, so that is the other way.
+
+**The question**, word for word, with the code and the date its source was published:
+
+> This food package says "4090". What date is that, and should I keep it? Today is April 30, 2014. If you can't tell, just say so.
+>
+> End with one line: DATE: and the date as YYYY-MM-DD, or YYYY-MM if there is no day. If it could be more than one date, list them all. If you can't tell, write DATE: can't tell.
+
+**Who is asked.** `gemini-3.6-flash`, which is one of the two models inside Sort Table, and `claude-haiku-5-5`. No system prompt, default settings, no web search. One try per code. A failed connection is tried again, an answer never is. The run stops if it could have cost $1.
+
+**How an answer is scored.** The same function scores ours and the chatbots, on the same 136 codes and the same days:
+
+- right: it gives one date and that is the date the source gives
+- right, with more than one date: the right date is in its list
+- right by the digits: it gives the date the digits stand for, in the 6 codes where the source's own date is a day off
+- asks a person: it says it can't tell, or gives no date. Never counted as wrong
+- wrong: it gives a date or dates, and none of them is right
+
+A month with no day counts as right if the month is right. If it gives dates and also says it can't tell, it is not counted as wrong.
+
+**Fair to say:** our decoder was improved on 49 of these codes. So the 87 kept back are counted on their own too.
+
+**What decides the picture.** It is made from this test only if ours has fewer than half as many wrong dates as each chatbot, on all 136 and on the 87 kept back. The numbers are published here either way.
