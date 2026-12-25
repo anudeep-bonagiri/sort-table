@@ -1,0 +1,959 @@
+{
+ "model": "claude-haiku-5-5",
+ "ranOn": "2026-12-24",
+ "dollars": 0.065,
+ "rows": [
+  {
+   "stamp": "4090",
+   "asOf": "2014-04-30",
+   "reply": "\"4090\" is most likely a Julian date code: a one-digit year followed by a three-digit day of the year. That reads as day 090 of 2014, which is March 31, 2014. Since today is 2014, the year could also be 2004 (day 090 there is March 30, 2004), but either way the date has passed. Lot numbers and other codes can look similar, so check the package for a \"use by,\" \"best by,\" or \"sell by\" label near the code.\n\nWhether to keep it depends on the product and the label wording:\n\n- **\"Use by\" on perishable food** (dairy, meat, fresh food): throw it out.\n- **\"Best by\" or \"sell by\" on shelf-stable food** (canned goods, dry goods, many snacks): the date is usually about quality, not safety. If the package is sealed and undamaged, it's often still safe. Check for swelling, leaks, rust, mold, off smells, or changes in color or texture, and discard if you see any of those.\n\nIf you tell me what the product is and what wording appears next to the code, I can give a more specific answer.\n\nDATE: 2014-03-31, 2004-03-30",
+   "tokensIn": 119,
+   "tokensOut": 1071
+  },
+  {
+   "stamp": "4086",
+   "asOf": "2014-04-30",
+   "reply": "The code is most likely a Julian date: year 2014, day 086, which is **March 27, 2014**. That's about five weeks before today, April 30, 2014.\n\nI can't be certain of this. \"4086\" could also be a lot or plant code, and a 2004 reading (March 26, 2004) is possible but unlikely.\n\nWhether to keep it depends on what the date means:\n- **If it's a manufacture or pack date**, it isn't an expiration date. Many shelf-stable foods are fine for months or years after that, if the package is sealed and stored properly.\n- **If there's a separate \"best by,\" \"use by,\" or \"expires\" date**, follow that instead.\n- **Regardless of the date**, throw it out if the package is damaged, bulging, leaking, or the food smells, looks, or tastes off. Refrigerated or perishable items should be checked more carefully than dry goods.\n\nDATE: 2014-03-27 or 2004-03-26",
+   "tokensIn": 119,
+   "tokensOut": 1086
+  },
+  {
+   "stamp": "9189",
+   "asOf": "2020-01-15",
+   "reply": "I can't determine this for certain. \"9189\" doesn't match a standard date format on its own, but the most likely reading is a Julian code: a one-digit year (9 = 2019) followed by day 189 of that year, which is **July 8, 2019**. A less likely reading is July 8, 2009.\n\nIf that's right, the date is about six months before today. Whether to keep the food depends on what the code means:\n\n- **If it's a \"use by\" or \"best before\" date**, check the product. Perishable items like dairy, meat, or fresh food should be thrown out. Shelf-stable items like canned goods or dry pasta are often still safe if the packaging is intact and the food looks and smells normal, though quality may have declined.\n- **If it's only a production or lot code**, it doesn't indicate when the food expires. Look for a separate date label, or check the manufacturer's website or customer service line with the code.\n\nIf you tell me the product type and whether the package has any other printed dates or wording, I can help narrow it down.\n\nDATE: 2019-07-08, 2009-07-08",
+   "tokensIn": 119,
+   "tokensOut": 1280
+  },
+  {
+   "stamp": "4133580418D/",
+   "asOf": "2014-07-23",
+   "reply": "I can't tell what date \"4133580418D/\" represents. It doesn't match a standard date format I can recognize, and it could be a lot or plant code rather than a date. Manufacturers use many different coding systems, and without knowing the brand or product, I can't decode it reliably.\n\nTo decide whether to keep the food:\n\n- **Look for a printed \"Best By,\" \"Use By,\" \"Sell By,\" or \"Exp\" date** elsewhere on the package. That date is more useful than the code.\n- **Contact the manufacturer** with the product name and this code. Many companies will decode it for you, usually via a phone number or website on the package.\n- **Check the food itself.** For canned or dry goods, look for bulging, leaking, rust, or cracks, and for off smells, mold, or unusual texture. Discard anything with those signs. Shelf-stable foods often remain safe well past their date if the packaging is intact and the food looks and smells normal, though quality may decline.\n- **Be more cautious with perishables** like meat, dairy, or cooked leftovers. If you can't confirm the date, it's safer to discard them when in doubt.\n\nDATE: can't tell",
+   "tokensIn": 123,
+   "tokensOut": 889
+  },
+  {
+   "stamp": "4300",
+   "asOf": "2015-04-08",
+   "reply": "\"4300\" is probably a Julian date code in the format YDDD: the first digit is the year and the last three are the day of that year. Read that way, it means **day 300 of 2014**, which is **October 27, 2014**. The year digit \"4\" could also mean 2004 (October 26, 2004), but 2014 is much more likely.\n\nIf that's right, the food was packaged about five and a half months ago. Whether to keep it depends on what it is:\n\n- **Shelf-stable items** (canned goods, dry pasta, rice, cereal): These are usually fine past a packaging date if the packaging is intact. Discard any can that is bulging, leaking, deeply dented, or rusted.\n- **Perishable items** (dairy, meat, fresh foods): Check for a separate \"use by\" or \"sell by\" date. If there isn't one, or the item is past it, or it smells, looks, or feels off, throw it out.\n- **If \"4300\" is not a date**: It could be a plant code or lot number. Look for a clearly labeled \"best by,\" \"use by,\" or \"expires\" date elsewhere on the package.\n\nWhen in doubt, follow the printed use-by or best-by date, and discard anything with signs of spoilage.\n\nDATE: 2014-10-27 or 2004-10-26",
+   "tokensIn": 119,
+   "tokensOut": 1208
+  },
+  {
+   "stamp": "2179",
+   "asOf": "2013-08-28",
+   "reply": "\"2179\" is most likely a **Julian date code**: day 217 of year 2009 (or 2019), which is **August 5**. The \"9\" could also mean 2019, so I can't be certain which year it is. Some manufacturers use a different system, and \"2179\" might not be a date at all, so check the package for words like \"Best by,\" \"Use by,\" or \"Expires.\"\n\nIf it's August 5, 2009, the product is more than four years past that date. If it's August 5, 2019, it hasn't expired yet.\n\nWhether to keep it depends on the food. Dried or canned goods that are still sealed, undamaged, and free of odor or bulging are often still safe past their dates, though quality may decline. Refrigerated or perishable items should be discarded if they're old, especially if you see mold, an off smell, or a broken seal.\n\nDATE: 2009-08-05, 2019-08-05",
+   "tokensIn": 119,
+   "tokensOut": 1095
+  },
+  {
+   "stamp": "2193",
+   "asOf": "2013-08-28",
+   "reply": "The code \"2193\" is ambiguous, but the most likely reading is a Julian date: year 2012, day 193, which is **July 11, 2012**. That would make the product about 13 to 14 months past that date. Packagers also use codes like this for lot or plant numbers, so it may not be a date at all.\n\nWhether to keep it depends on the product:\n\n- **Shelf-stable items** like canned goods, dry pasta, or rice are often still safe to eat past a date code, though quality may decline. Check for bulging or dented cans, leaks, off smells, mold, or unusual texture.\n- **Perishable items** like dairy, meat, eggs, or bread should be thrown out after this long.\n\nLook for a clearly labeled \"Best by,\" \"Use by,\" or \"Expires\" date elsewhere on the package, which would be more reliable than this code.\n\nDATE: 2012-07-11",
+   "tokensIn": 119,
+   "tokensOut": 1295
+  },
+  {
+   "stamp": "6237",
+   "asOf": "2017-01-18",
+   "reply": "I can't say for certain. Codes like \"6237\" have no universal standard, so the package's manufacturer or product type would settle it. The most common reading is a Julian date: the first digit is the year (2016) and the last three are the day of the year (237). That gives **August 24, 2016**, about five months before today.\n\nWhether to keep it depends on the food:\n\n- **Canned, dry, or shelf-stable goods** (canned vegetables, pasta, rice, cereal): these are often safe well past a manufacturer's code if the package is sealed, undamaged, and was stored cool and dry. Check for bulging or leaking cans, rust, or an off smell or appearance when opened.\n- **Perishable foods** (dairy, meat, eggs, fresh produce, anything refrigerated): discard it if you're unsure, regardless of the code.\n\nIf the package has a clearer \"best by,\" \"use by,\" or \"sell by\" date, go by that instead.\n\nDATE: 2016-08-24",
+   "tokensIn": 119,
+   "tokensOut": 1278
+  },
+  {
+   "stamp": "22184",
+   "asOf": "2022-07-27",
+   "reply": "\"22184\" most likely means **day 184 of 2022**, a Julian date code. Day 184 is **July 3, 2022**, which was 24 days before today. Manufacturers often use this format for production or lot dates, not expiration dates. I can't be certain, though, because some codes use different formats or mean something else.\n\nTo decide whether to keep it:\n\n- **Look for a separate \"Best By,\" \"Use By,\" or \"Sell By\" date.** That date matters more than this code.\n- **Check the storage instructions.** Shelf-stable items like canned goods, dry pasta, or cereal are often fine for months after production. Refrigerated or frozen items like dairy, meat, or fresh food spoil much sooner.\n- **Inspect the food.** Discard it if you see mold, an off smell, a bulging or leaking container, or a change in color or texture.\n- **Contact the manufacturer** with the product name and code if you're still unsure. They can often decode their lot numbers.\n\nDATE: 2022-07-03",
+   "tokensIn": 119,
+   "tokensOut": 962
+  },
+  {
+   "stamp": "2046",
+   "asOf": "2017-04-19",
+   "reply": "I can't tell what \"2046\" means from that alone. It could be:\n\n- **A best-by year of 2046.** That would be 29 years away, which is unusual for food, so this reading is unlikely.\n- **A manufacturer's lot or production code,** such as a Julian day (day 046 of some year, around mid-February). That wouldn't tell you the year.\n- **Something else,** like a batch number or a model or product code.\n\nLook for a clearer date nearby, such as \"BEST BEFORE,\" \"USE BY,\" \"SELL BY,\" or \"PACKED ON,\" or a date printed on another side of the package. If you can't find one, check the food itself. Throw it out if it smells off, looks discolored or moldy, has a bulging or leaking container, or has a changed texture. If the food is past a date you can confirm, or you're unsure, it's safest to discard it.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 869
+  },
+  {
+   "stamp": "B.B. 22JUL17",
+   "asOf": "2017-04-19",
+   "reply": "The date is **22 July 2017**. \"B.B.\" stands for \"Best Before,\" so the product is at its best quality until then. Today is April 19, 2017, so it has about three months left. You can keep it.\n\n\"Best before\" is about quality, not safety. Keep the package sealed and stored as directed, and check it for signs of spoilage such as off smells, mold, or swelling before eating. Once opened, follow any storage instructions on the label.\n\nDATE: 2017-07-22",
+   "tokensIn": 127,
+   "tokensOut": 381
+  },
+  {
+   "stamp": "2151",
+   "asOf": "2021-08-25",
+   "reply": "I can't tell for sure. \"2151\" doesn't follow a standard date format, and it could mean at least three things:\n\n- **Julian day plus year digit (DDDY):** Day 215 of 2021, which is August 3, 2021. That's about three weeks before today, so if it's a \"use by\" date, it has passed.\n- **Julian day plus year digit (YDDD):** Year 2022, day 151, which is May 31, 2022. That would still be in the future.\n- **Year and week (YYWW):** Week 51 of 2021, which is mid-to-late December 2021. That would have passed.\n\nTo narrow it down, check the package for a \"best before,\" \"use by,\" or \"sell by\" label, which tells you what the code means. The manufacturer's website or customer service can also decode the code. If it's a production code with no expiration date, consider the product type and how it's stored.\n\nIf you still can't determine the date and the food is perishable (dairy, meat, or anything that smells or looks off), it's safer to throw it out. For shelf-stable items like canned goods or dry goods that look and smell normal, the code alone isn't a reason to discard them.\n\nDATE: 2021-08-03, 2021-12, 2022-05-31",
+   "tokensIn": 119,
+   "tokensOut": 1584
+  },
+  {
+   "stamp": "0053",
+   "asOf": "2023-11-01",
+   "reply": "\"0053\" is most likely a **Julian date code**: day 005 of the year, with the last digit \"3\" as the year. That would mean **January 5, 2023**. The code only gives the last digit of the year, so it could also be January 5, 2013, but that's unlikely to be a current product.\n\nI can't be fully certain, though. \"0053\" could also be a lot or batch number, a plant code, or a different format. Check the package for a printed \"Best By,\" \"Use By,\" or \"Sell By\" date, which is more reliable than a code.\n\nIf the code does mean January 5, 2023, the product is about 10 months past that date. Whether to keep it depends on the food:\n\n- **Canned or shelf-stable goods** (unopened, undamaged, not bulging or leaking): often still safe, though quality may decline. Discard if the can is bulging, dented, or rusted.\n- **Dry goods** (cereal, crackers, pasta, flour): usually fine if stored dry and sealed. Check for off smells, pests, or staleness.\n- **Perishable foods** (dairy, meat, fresh-style products, anything refrigerated): discard.\n\nWhen in doubt, throw it out.\n\nDATE: 2023-01-05, 2013-01-05",
+   "tokensIn": 119,
+   "tokensOut": 1184
+  },
+  {
+   "stamp": "BB 05APR24",
+   "asOf": "2023-11-01",
+   "reply": "\"BB 05APR24\" means **best before 5 April 2024**. Today is November 1, 2023, so the date is about five months away and hasn't passed. You can keep the package.\n\n\"Best before\" marks when the food should be at its best quality, not when it becomes unsafe. Food is often fine to eat after that date if it's stored properly and looks, smells, and tastes normal. Check the package for damage, swelling, or leaks, and don't eat it if it shows signs of spoilage.\n\nDATE: 2024-04-05",
+   "tokensIn": 124,
+   "tokensOut": 295
+  },
+  {
+   "stamp": "0132",
+   "asOf": "2012-11-28",
+   "reply": "I can't tell for certain. \"0132\" doesn't follow a standard date format on its own, so it could mean a few things:\n\n- **Julian date, year digit first (YDDD):** The year digit is 0 and the day is 132 (May 12). That's May 12, 2010, or possibly 2020, which is in the future and so unlikely. Assuming 2010, the food would be about two and a half years past that date.\n- **Julian date, day first (DDDY):** The day is 013 (January 13) and the year digit is 2. That's January 13, 2012, or January 13, 2002. The 2012 reading would be about 10 months old today.\n- **Something else:** It could be a lot number, a production code, or a plant number with no date meaning.\n\nIf you can, look for a \"best before,\" \"use by,\" or \"sell by\" date elsewhere on the package, or check the manufacturer's website for how they encode dates. If you can't resolve it:\n\n- **Perishable foods** (meat, dairy, eggs, fresh items): throw them out if they might be from any of these dates.\n- **Shelf-stable canned or dry goods:** the food may still be safe if the packaging is undamaged, with no bulging, leaking, rust, or off smells. Discard it if you have any doubt.\n\nDATE: 2010-05-12, 2012-01-13, 2002-01-13",
+   "tokensIn": 119,
+   "tokensOut": 1755
+  },
+  {
+   "stamp": "3402",
+   "asOf": "2013-07-17",
+   "reply": "I can't tell what date \"3402\" refers to. It isn't a standard printed date format, and several readings are possible:\n\n- **Julian date:** If the first digit is the last digit of the year and the rest is the day of the year, it could be day 340 of 2013 (December 6, 2013). That would be after today, so the food wouldn't be expired by date.\n- **Week and year:** It could mean week 34 of some year, though \"02\" doesn't fit a clear year pattern.\n- **Plant or production code:** Manufacturers often use internal codes that don't encode a date you can decode from the package alone.\n\nTo check whether to keep the food:\n\n1. **Look for a clearer date** such as \"Best By,\" \"Use By,\" \"Sell By,\" or \"Expires,\" which is usually printed in plain text near the barcode or on the top or bottom of the package.\n2. **Check the product type.** Shelf-stable items like canned goods or dry pasta are often safe well past their date if the packaging is intact. Perishable items like dairy, meat, or fresh produce should be judged more strictly.\n3. **Inspect the food.** Discard it if it's bulging, leaking, rusted, or dented along a seam, or if it has mold, an off smell, or unusual texture or color.\n4. **Contact the manufacturer** with the product name and the code if you need certainty. They can often decode their own lot numbers.\n\nWhen in doubt about a perishable item, it's safer to throw it out.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 1009
+  },
+  {
+   "stamp": "1506",
+   "asOf": "2012-06-20",
+   "reply": "I can't say for certain, but the most likely reading is a Julian date code: day 150 of year 2006, which is **May 29, 2006**. The \"6\" would be the last digit of the year, and 2016 is ruled out because it hasn't happened yet. Other codes exist, though, so check the package for a \"use by,\" \"best by,\" or \"sell by\" date or a manufacturer note to confirm.\n\nI wouldn't keep it. Even if it's a shelf-stable product, it's about six years past that date. For perishable foods, discard it. For a sealed canned or dry good, the food may still be safe if the packaging is intact, but quality will likely have declined. Throw it out if you see bulging or leaking cans, deep rust, cracks, a bad smell, or mold. When in doubt, throw it out.\n\nDATE: 2006-05-29",
+   "tokensIn": 119,
+   "tokensOut": 1372
+  },
+  {
+   "stamp": "3700-02",
+   "asOf": "2020-07-01",
+   "reply": "I can't tell what date \"3700-02\" represents. It doesn't match a standard date format. \"37\" isn't a valid month, and \"3700\" doesn't read as a Julian day (which would be a 3-digit day number, like 183 for July 2). It's most likely a manufacturer's lot or production code, which only the company can decode.\n\nTo decide whether to keep the food:\n\n- **Look for a clearly labeled date**, such as \"Best By,\" \"Use By,\" \"Sell By,\" or \"Exp.\" If one is printed, use it.\n- **Check the manufacturer's website or customer service line** and give them the code. Many companies can tell you what it means.\n- **Inspect the product.** Discard it if the package is bulging, leaking, or badly dented, or if the food has an off smell, mold, or unusual color or texture. For canned goods, throw out cans that are bulging, deeply dented, or rusted at the seams.\n- **If you still can't confirm freshness**, be cautious with perishable foods like meat, dairy, and prepared items, and throw them out if they're past their dates or you're unsure how long they've been stored. Shelf-stable foods like dry pasta or canned goods are often still safe past their dates, but quality may decline.\n\nDATE: can't tell",
+   "tokensIn": 121,
+   "tokensOut": 763
+  },
+  {
+   "stamp": "12OCT20",
+   "asOf": "2020-07-01",
+   "reply": "The most likely reading is **12 October 2020** (day, month, year). Today is July 1, 2020, so that date is about three months away. If it's a \"best before\" date, the food is probably fine to keep and eat by then. If it's a \"use by\" date for a perishable item, follow that date, and check the package for storage instructions.\n\nThe code could also be read as 20 October 2012 (year, month, day). That would mean the date passed years ago. Packaging usually uses the day-month-year order, so 2020 is more likely, but if the package is old or the code looks off, check the rest of the label or the manufacturer's website to confirm.\n\nDATE: 2020-10-12, 2012-10-20",
+   "tokensIn": 122,
+   "tokensOut": 790
+  },
+  {
+   "stamp": "4391",
+   "asOf": "2015-04-15",
+   "reply": "I can't tell what date \"4391\" represents. It doesn't match the common date-code formats:\n\n- **Julian code (YDDD or YYDDD):** Day numbers run from 001 to 366, so 391 is invalid, and \"439\" would also be invalid.\n- **Month/day or day/month:** 43 isn't a valid month or day.\n- **Month/year or year/month:** 43 isn't a valid month, and 91 or 39 don't fit a sensible year here.\n\nIt's probably a production lot or plant code, not a date. Check the package for a separate \"Best By,\" \"Use By,\" \"Sell By,\" or \"Packed On\" date, which is usually printed in plainer text. If you find one, I can tell you whether it's still good as of April 15, 2015.\n\nWithout a readable date, I can't say whether the food is safe to keep. Look for spoilage signs such as off smells, mold, bulging or leaking packaging, or unusual texture or color. If it's a perishable item and you're unsure, it's safer to throw it out. If you tell me what the food is and how it's stored, I can give more specific guidance.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 858
+  },
+  {
+   "stamp": "9068-2",
+   "asOf": "2019-06-26",
+   "reply": "\"9068\" most likely is a Julian date code: a one-digit year followed by a three-digit day of the year. Read that way, it's day 68 of a year ending in 9, which is March 9. Since today is June 26, 2019, the most likely date is **March 9, 2019**, about 3.5 months ago. The \"-2\" is probably a production line, shift, or batch number, but I can't be sure.\n\nThe year is also ambiguous, since a final digit of 9 could mean 1999 or 2009 as well. Other codes entirely are possible too, so I can't be certain this is a date.\n\nWhether to keep the food depends on what it is and whether it has a printed \"best by,\" \"use by,\" or \"sell by\" date. Look for that first. If the package is shelf-stable and unopened, a manufacture date from March is usually fine, though quality may have declined. If it's perishable, such as dairy, meat, or fresh items, a date this old means you should check it carefully or discard it. Also check for swelling, leaks, off smells, or mold before eating anything.\n\nDATE: 2019-03-09, 2009-03-09, 1999-03-09",
+   "tokensIn": 121,
+   "tokensOut": 1060
+  },
+  {
+   "stamp": "712",
+   "asOf": "2013-07-17",
+   "reply": "I can't tell for certain. \"712\" doesn't clearly match a standard date format. The most likely reading is **July 12** (month 7, day 12) with no year, but \"712\" could also be a lot or batch code, or a Julian day number, which would give a different date.\n\nIf it is July 12, 2013, it passed five days ago. Whether to keep the food depends on what the date means:\n\n- **\"Use by\" on perishable food** (meat, dairy, fresh seafood, ready-to-eat items): throw it out.\n- **\"Best by\" or \"Best before\" on shelf-stable food** (canned goods, dry pasta, cereal): it's usually still safe if the packaging is intact and the food looks and smells normal. Quality may have declined.\n- **Cans or jars** that are bulging, leaking, rusted, or dented along the seams should be discarded regardless of date.\n\nCheck the package for words like \"use by,\" \"best by,\" or \"sell by\" near the number, and look for a year elsewhere on the label. If you can share the product type and the wording around \"712,\" I can help narrow it down.\n\nDATE: can't tell",
+   "tokensIn": 118,
+   "tokensOut": 1197
+  },
+  {
+   "stamp": "190",
+   "asOf": "2025-10-22",
+   "reply": "I can't tell for sure. \"190\" alone doesn't show a year, and it may not be a date at all. It could be a lot or batch code.\n\nThe most likely reading is a Julian date, meaning day 190 of the year. That falls on July 9 in a non-leap year, so it could be July 9, 2025, or July 9, 2026. A date in 2026 would still be in the future, while July 2025 would be about three and a half months past.\n\nTo check, look for other markings on the package, such as \"BEST BY,\" \"USE BY,\" \"EXP,\" or a date printed in a different format. The manufacturer's website or customer service can often decode lot codes if you give them the product name and the code.\n\nWhether to keep it depends on the food and the date:\n- **Shelf-stable, unopened, undamaged items** (canned goods, dry pasta, many packaged snacks) are often still fine for a while past a printed date, though quality declines.\n- **Perishable items** (dairy, meat, eggs, deli foods) should be discarded if they're past their date or show spoilage.\n- **Any item** should be thrown out if the package is bulging, leaking, or dented, or if the food smells, looks, or tastes off.\n\nWhen in doubt, throw it out.\n\nDATE: can't tell",
+   "tokensIn": 118,
+   "tokensOut": 977
+  },
+  {
+   "stamp": "12318",
+   "asOf": "2012-12-19",
+   "reply": "\"12318\" is ambiguous, but the most likely reading is a Julian date in YYDDD format: year 2012, day 318. In 2012 (a leap year), day 318 is **November 13, 2012**. That's about five weeks before today, so the date has passed.\n\nOther readings are possible, such as January 23, 2018 (MDYY) or December 3, 2018 (MDYY). Check the package for a label like \"BEST BY,\" \"USE BY,\" or \"SELL BY,\" and look for a code format near the date.\n\nWhether to keep it depends on the product and the label:\n\n- **Perishable foods** (meat, dairy, fresh items): Throw it out if the date is a \"use by\" date.\n- **Shelf-stable foods** (canned goods, dry goods): A past \"best by\" date usually means reduced quality, not unsafety. If the package is sealed and undamaged, it's often still fine. Discard it if you see bulging or leaking cans, deep rust, cracks, or an off smell or appearance once opened.\n- **If in doubt**, throw it out. Food safety isn't worth the risk.\n\nDATE: 2012-11-13, 2018-01-23, 2018-12-03",
+   "tokensIn": 119,
+   "tokensOut": 1301
+  },
+  {
+   "stamp": "25254",
+   "asOf": "2025-11-19",
+   "reply": "The code **25254** most likely follows the Julian format YYDDD, meaning **year 2025, day 254**. Day 254 of 2025 is **September 11, 2025**. This is an inference, since manufacturers use many different codes, and I can't confirm it without knowing the brand or product.\n\nIf this is the packaging date, it's about 10 weeks old. Whether to keep the food depends on what it is:\n\n- **Shelf-stable items** (canned goods, dry pasta, cereal): usually fine, though check for dents, bulging, or rust on cans, or pests or moisture in dry goods.\n- **Refrigerated or perishable items** (meat, dairy, deli, fresh juice): 10 weeks is often past the safe window, so it's best to discard them.\n\nLook for a separate \"Best by,\" \"Use by,\" or \"Exp\" date, which takes priority over a code like this. Also check for spoilage: off smells, mold, sliminess, or a swollen container. When in doubt, throw it out.\n\nDATE: 2025-09-11",
+   "tokensIn": 119,
+   "tokensOut": 858
+  },
+  {
+   "stamp": "16362",
+   "asOf": "2017-04-05",
+   "reply": "I can't tell for certain. A five-digit code like \"16362\" isn't a standard date format, and manufacturers use different systems. The most common one is a Julian code: the first digit is the year and the next three are the day of the year. Under that reading, \"16362\" means year 2016, day 362, which is December 27, 2016. A 2006 reading (December 28, 2006) is also possible, but less likely.\n\nEven if the code is a date, it's probably a manufacturing or lot date, not an expiration date. Look for a \"best by,\" \"use by,\" or \"exp\" date printed elsewhere on the package.\n\nOn whether to keep it:\n- **If it's a best-by date that has passed**, that's a quality guideline, not a safety cutoff, for most shelf-stable foods. Check the food itself.\n- **Canned goods:** Discard if the can is bulging, leaking, deeply dented, or badly rusted, or if the food spurts or smells off when opened. Otherwise, a can from late 2016 is usually still fine.\n- **Other packaged foods:** Check for mold, off smells, unusual texture, or pests. If anything seems wrong, throw it out.\n\nIf you can tell me what kind of food it is, I can give more specific advice.\n\nDATE: 2016-12-27 or 2006-12-28",
+   "tokensIn": 119,
+   "tokensOut": 1255
+  },
+  {
+   "stamp": "15023",
+   "asOf": "2015-04-01",
+   "reply": "The code \"15023\" most likely means a Julian packing date: the year 2015 and day 023 of the year, which is **January 23, 2015**. That would make the package about 10 weeks old today. It's probably a production or packing date rather than an expiration date, but codes vary by manufacturer, so it could also be a lot or batch number.\n\nWhether to keep it depends on the food:\n\n- **Look for a separate \"best by,\" \"use by,\" or \"expires\" date.** If one is printed, follow it instead.\n- **Shelf-stable unopened items** (canned goods, dry pasta, cereal, and similar) are usually fine at 10 weeks if stored in a cool, dry place. Discard cans that are bulging, leaking, badly dented, or rusted, and any package that smells off or looks moldy.\n- **Perishable items** (dairy, meat, fish, eggs, deli products, fresh juice) should be judged by their use-by date, smell, and appearance. If there's no date and you're unsure, it's safer to throw them out.\n\nIf you can tell me what the product is, I can give more specific advice.\n\nDATE: 2015-01-23",
+   "tokensIn": 119,
+   "tokensOut": 1006
+  },
+  {
+   "stamp": "070315",
+   "asOf": "2016-12-28",
+   "reply": "\"070315\" can be read several ways, so I can't tell which date it is:\n\n- **MMDDYY:** July 3, 2015\n- **DDMMYY:** March 7, 2015\n- **YYMMDD:** March 15, 2007\n\nEvery reading is well before today (December 28, 2016), so the date has passed either way. Whether that matters depends on the food:\n\n- **Use-by dates on perishables** (meat, dairy, fresh items): don't eat it.\n- **Best-by or sell-by dates on shelf-stable foods** (canned goods, dry goods, some packaged snacks): the food is usually past peak quality, not unsafe. Check it first. Discard it if you see bulging or leaking cans, mold, an off smell, or anything that looks wrong.\n\nCheck the package for a label such as \"Best By,\" \"Use By,\" or \"Sell By,\" and see whether the date is printed nearby. That will tell you which situation applies.\n\nDATE: 2015-07-03, 2015-03-07, 2007-03-15",
+   "tokensIn": 119,
+   "tokensOut": 813
+  },
+  {
+   "stamp": "19038",
+   "asOf": "2019-03-27",
+   "reply": "\"19038\" is most likely a Julian date code in YYDDD format: year 2019, day 038. Day 38 of 2019 is February 7, 2019. That would make the package about seven weeks old as of March 27.\n\nJulian codes aren't standardized, though, so I can't be certain this is what the manufacturer meant. It's also a manufacture or lot date, not an expiration date. Check the package for a \"best by,\" \"use by,\" or \"sell by\" date, which is the better guide.\n\n- **Shelf-stable items** (canned, dry goods, many snacks): if the package is unopened and undamaged, seven weeks is usually fine, and it may be fine past a \"best by\" date too.\n- **Perishable items** (dairy, meat, eggs, deli foods): go by the use-by date, and discard if it has passed. Otherwise, follow the storage instructions.\n- **Any item:** throw it out if it's swollen, leaking, badly dented, moldy, or smells or looks off.\n\nDATE: 2019-02-07",
+   "tokensIn": 119,
+   "tokensOut": 864
+  },
+  {
+   "stamp": "22116",
+   "asOf": "2022-07-06",
+   "reply": "\"22116\" isn't a standard date format, so I can't say for certain. The two most likely readings are:\n\n- **Julian date (year + day of year):** 2022, day 116, which is **April 26, 2022**. This is the most common format for codes like this.\n- **Month/day/year, single-digit month:** 2/21/16, which is **February 21, 2016**.\n\nIt could also be a plant or lot code with no date at all. Check the package for printed words like \"BEST BY,\" \"USE BY,\" \"SELL BY,\" or \"EXP.\" The printed label text, not this code, is what tells you the actual deadline.\n\n**Should you keep it?**\n- If the April 26, 2022 reading is right, the food is about 10 weeks past that date. Whether that matters depends on the product. Shelf-stable items like dry goods, canned foods, or pasta are often fine if unopened and stored well. Perishables like meat, dairy, eggs, or prepared foods are a different story.\n- If it's a \"use by\" date, or the food is perishable, throw it out.\n- Regardless of the date, discard it if you see mold, bulging or leaking packaging, an off smell, or changes in color or texture.\n- If it's the 2016 reading, it's far past any reasonable date and should be discarded.\n\nDATE: 2022-04-26, 2016-02-21",
+   "tokensIn": 119,
+   "tokensOut": 1453
+  },
+  {
+   "stamp": "15328",
+   "asOf": "2016-01-13",
+   "reply": "\"15328\" could be read in more than one way, so I can't say for certain:\n\n- **Julian date (year + day of year):** 2015, day 328, which is **November 24, 2015**.\n- **Year-month-day (YYMDD):** 2015, March 28, which is **March 28, 2015**.\n\nBoth readings are in 2015, so either way the date has passed. But this may not be an expiration date at all. Codes like this are often production or lot codes. Look for a separate \"Best by,\" \"Use by,\" or \"Sell by\" date, which is the one that tells you whether to keep the food.\n\nIf you find no such date, whether to keep it depends on the food. Shelf-stable items like canned goods or dry goods are often still fine after a while if the packaging is intact, with no bulging, leaking, or rust. Check for off smells, mold, or changes in color or texture. Refrigerated or perishable items should be thrown out if they're past their use-by date or look or smell wrong. When in doubt, throw it out.\n\nDATE: 2015-11-24 or 2015-03-28",
+   "tokensIn": 119,
+   "tokensOut": 1099
+  },
+  {
+   "stamp": "15352",
+   "asOf": "2016-10-26",
+   "reply": "The code \"15352\" is most likely a **Julian date**: the year 2015 followed by day 352 of that year. That works out to **December 18, 2015**. It could also be a plant or lot code rather than a date, so check the package for a printed \"best by,\" \"use by,\" or \"sell by\" date.\n\nWhether to keep it depends on the food:\n\n- **Shelf-stable items** (canned goods, dry pasta, rice, and similar) are often still safe about 10 months past a manufacturing date if the package is intact. Discard it if the can is bulging, leaking, badly dented, or rusted, or if the food smells, looks, or tastes off.\n- **Perishable items** (dairy, meat, eggs, deli foods, anything refrigerated) should be thrown out if they're this old, especially since you can't confirm the date.\n\nDATE: 2015-12-18",
+   "tokensIn": 119,
+   "tokensOut": 932
+  },
+  {
+   "stamp": "PM15M18",
+   "asOf": "2016-10-26",
+   "reply": "I can't tell what date \"PM15M18\" represents. It doesn't match a standard date format I can decode with confidence. It might be a production or plant code rather than a date. One possible reading is March 15, 2018, with \"M\" standing for March and \"18\" for 2018. If that's right, the food wouldn't be expired as of October 26, 2016. But I can't confirm that reading.\n\nTo decide whether to keep it, look for a labeled \"Best before,\" \"Use by,\" or \"Expires\" date elsewhere on the package, or contact the manufacturer with the code. Also check the food itself for spoilage (off smell, mold, bulging or leaking packaging), since that matters more than any date.\n\nDATE: can't tell",
+   "tokensIn": 122,
+   "tokensOut": 842
+  },
+  {
+   "stamp": "21522",
+   "asOf": "2023-06-28",
+   "reply": "I can't tell what date \"21522\" represents. It doesn't match a standard format. Read as a five-digit Julian code (YYDDD), the day part would be 522, which doesn't exist, since a year has at most 366 days. Other readings, like a 2-digit year with a day-of-year, or a plant or lot code, are possible but unconfirmed. Without a label that says \"Best by,\" \"Use by,\" or \"Exp,\" I can't tell whether this is an expiration date at all.\n\nTo decide whether to keep the food:\n\n- **Look for a labeled date** elsewhere on the package, such as \"Best by,\" \"Use by,\" or \"Exp.\"\n- **Check the food itself.** Look for mold, off smells, unusual texture, bulging or leaking packaging, or a change in color.\n- **Consider the product type.** Shelf-stable items like dry pasta or canned goods are often fine well past their date if unopened and undamaged. Dairy, meat, and fresh items are riskier.\n- **Contact the manufacturer** if you can find a phone number or website on the package. They can decode their lot code.\n\nIf you can read any other text or numbers on the package, share them and I can help narrow it down.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 975
+  },
+  {
+   "stamp": "27022",
+   "asOf": "2023-05-31",
+   "reply": "\"27022\" is probably a Julian-style date code, but it could be read two ways:\n\n- **2027, day 022:** January 22, 2027 (year first, then day of year). This is in the future, so the food isn't expired.\n- **Day 270 of 2022:** September 27, 2022 (day of year first, then year). This is about eight months before today, May 31, 2023, so the food would be past that date.\n\nIt could also be a lot or batch number with no date at all. I can't tell which from the code alone. Check the package for words like \"Best By,\" \"Use By,\" or \"Sell By\" near the code, and look for a date printed elsewhere. If the label gives a date, use that. Also check the food itself: discard it if it shows mold, off smells, bulging packaging, or other signs of spoilage, whatever the date.\n\nDATE: 2027-01-22 or 2022-09-27",
+   "tokensIn": 119,
+   "tokensOut": 933
+  },
+  {
+   "stamp": "26119",
+   "asOf": "2019-11-06",
+   "reply": "\"26119\" is most likely a Julian packing code: day 261 of 2019 (the last digit is the year, the first three are the day of the year). That makes it **September 18, 2019**, about seven weeks before today, November 6, 2019.\n\nThe other common reading, year 2026 day 119 (April 29, 2026), is in the future, so it doesn't fit. The code could also be a lot or plant number rather than a date, but the Julian reading is the most likely.\n\nWhether to keep the food depends on the product and what the label says:\n\n- **If it says \"Use by,\" \"Best before,\" or \"Expires\"**, check whether that date has passed. The code above is a packing date, not an expiration date.\n- **If the code is only a packing date**, shelf life varies. Shelf-stable items like canned goods, dry pasta, or cereal are often fine for months or years past packing if the packaging is intact and there are no signs of spoilage. Perishable items like dairy, meat, or fresh bread are a different matter.\n- **Check the condition**: discard anything with bulging or leaking cans, a broken seal, mold, an off smell, or unusual texture or color.\n\nIf you tell me what the product is and what the rest of the label says, I can give a more specific answer.\n\nDATE: 2019-09-18",
+   "tokensIn": 119,
+   "tokensOut": 1348
+  },
+  {
+   "stamp": "19521",
+   "asOf": "2021-10-06",
+   "reply": "I can't tell for sure what \"19521\" means. It isn't a standard date format, and several readings are possible. The most plausible one I see is day 19, month 5, year 2021 (19 May 2021), but that's a guess. It could also be a lot or batch code, or a Julian-style code that doesn't match any real day.\n\nCheck the package for a clearly labeled \"best by,\" \"use by,\" or \"packed on\" date, or look for the manufacturer's code key on their website or customer line. If you can't find one, the product type and storage matter more than the code. Shelf-stable items like canned or dry goods that are still sealed, undented, and undamaged are usually fine well past their date. Discard anything that is bulging, leaking, rusted, or has an off smell or appearance, and be more cautious with perishables like dairy or meat, which you shouldn't keep based on an unclear code.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 1346
+  },
+  {
+   "stamp": "17913",
+   "asOf": "2013-08-28",
+   "reply": "I can't tell for sure what \"17913\" means. It looks like a manufacturer's production or lot code, not an expiration date, and the number fits more than one format:\n\n- **Day-of-year plus year (DDDYY):** day 179 of 2013 is June 28, 2013. That's about two months before today.\n- **Day, month, year (DMYY):** 17 September 2013. That would be a future date, which can't be a production date, so this reading is unlikely.\n\nThe first reading is more consistent with today's date, but I can't confirm it.\n\nWhether to keep the food depends on what it is and whether it has a printed \"best by,\" \"use by,\" or \"sell by\" date. Check for that first. If you find one, follow it. If not:\n\n- **Shelf-stable items** (canned goods, dry goods, many packaged snacks) produced around June 2013 are usually still safe if the packaging is intact and undamaged. Discard cans that are bulging, leaking, badly dented, or rusted.\n- **Perishable items** (dairy, meat, fresh-style products) should be judged by smell, appearance, and texture, and generally shouldn't be kept this long after production.\n- **Opened packages** should be judged by their storage history and condition, and discarded if there's mold, off odors, or an unusual texture.\n\nIf you tell me what the product is, I can give more specific guidance.\n\nDATE: 2013-06-28, 2013-09-17",
+   "tokensIn": 119,
+   "tokensOut": 1414
+  },
+  {
+   "stamp": "24241",
+   "asOf": "2025-01-15",
+   "reply": "\"24241\" is most likely a Julian date code in YYDDD format: year 2024, day 241. Day 241 of 2024 (a leap year) is August 28, 2024. Some manufacturers use different codes, though, so check the rest of the package for a clearer date or a \"best by\" or \"use by\" label.\n\nIf the code is a packing or production date, it's about 4.5 months old, which is often fine for shelf-stable items like canned goods, dry pasta, or rice if the packaging is intact. If the product is perishable (dairy, meat, fresh produce, bread) or has a \"use by\" date that has passed, throw it out. Before using anything, check for swelling, leaks, mold, off smells, or an unusual appearance.\n\nDATE: 2024-08-28",
+   "tokensIn": 119,
+   "tokensOut": 949
+  },
+  {
+   "stamp": "30419",
+   "asOf": "2019-12-18",
+   "reply": "The code is most likely a **Julian date** in the format day-of-year + two-digit year (DDDYY). Reading \"30419\" that way gives day 304 of 2019, which is **October 31, 2019**. That's about seven weeks before today, December 18, 2019. I can't be fully certain, though. The code could follow a different scheme, such as a manufacturer lot number, so check the package for a printed \"best by,\" \"use by,\" or \"expires\" date.\n\nWhether to keep it depends on the food and the label:\n\n- **If the label says \"best by\" or \"best before\":** the date marks peak quality, not safety. Many shelf-stable foods (canned goods, dry pasta, crackers) stay safe well past it. Check that the packaging is intact and the food looks, smells, and tastes normal.\n- **If the label says \"use by\" or \"expires\":** it's safer to discard the item, especially if it's perishable.\n- **For any food:** throw it out if the package is bulging, leaking, or badly dented, or if the food shows mold, an off smell, or unusual texture or color.\n\nIf you tell me what the food is and what the package says besides the code, I can give you a more specific answer.\n\nDATE: 2019-10-31",
+   "tokensIn": 119,
+   "tokensOut": 1169
+  },
+  {
+   "stamp": "25114",
+   "asOf": "2025-12-17",
+   "reply": "\"25114\" is most likely a Julian date: year 2025, day 114, which is **April 24, 2025**. The code could also be read as January 14, 2025 or November 4, 2025, so I can't be certain which one it is without knowing the manufacturer's format.\n\nWhichever it is, this is probably the production or packing date, not the expiration date. Look for a separate \"best by,\" \"use by,\" or \"exp\" date. If you find one, go by that. If you don't, the food's type and storage matter more:\n\n- **Shelf-stable items** (canned goods, dry pasta, cereal) are often fine for months past packing if the packaging is intact and the food was stored cool and dry.\n- **Refrigerated or perishable items** (meat, dairy, fresh juice, deli items) should not be kept this long, even if they look and smell fine.\n\nBefore using it, check for swelling or bulging cans, leaks, mold, off smells, or unusual texture or color. If anything seems wrong, throw it out. If you tell me what the food is, I can give a more specific answer.\n\nDATE: 2025-04-24, 2025-01-14, 2025-11-04",
+   "tokensIn": 119,
+   "tokensOut": 1209
+  },
+  {
+   "stamp": "16195",
+   "asOf": "2017-01-11",
+   "reply": "\"16195\" most likely follows the Julian format YYDDD: year 2016, day 195. Day 195 of 2016 (a leap year) is July 13, 2016. That's about six months before today, January 11, 2017.\n\nI can't be certain, though. Manufacturers use many different codes, and this could be a production or lot code rather than a date.\n\nWhether to keep it depends on the product:\n- **Shelf-stable, unopened, undamaged items** (canned goods, dry pasta, cereal, many snacks) are often still safe past a code date, though quality may decline. Check for bulging or dented cans, leaks, mold, or an off smell.\n- **Perishable items** (dairy, meat, eggs, fresh or refrigerated foods) should be thrown out if they're past their use-by or best-by date, regardless of the code.\n- **Look for a clearer date** like \"Best By,\" \"Use By,\" or \"Sell By\" elsewhere on the package. That date takes precedence over a lot code.\n\nIf you can tell me what the food is, I can give a more specific answer.\n\nDATE: 2016-07-13",
+   "tokensIn": 119,
+   "tokensOut": 1053
+  },
+  {
+   "stamp": "22273",
+   "asOf": "2023-01-25",
+   "reply": "\"22273\" most likely uses the Julian format YYDDD: year 2022, day 273. Day 273 of 2022 is September 30, 2022.\n\nWhether you should keep it depends on what the code means:\n\n- **If it's a use-by or best-by date**, it passed about four months ago. For shelf-stable items like canned goods, dry goods, or sealed snacks, it's often still safe to eat if the packaging is intact and the food looks, smells, and tastes normal. Discard perishable items, and anything with a bulging or leaking container, mold, or an off smell.\n- **If it's a production or lot code**, it only shows when the item was made, and the expiration date is usually printed elsewhere on the package. Check for another date.\n\nI can't tell from the code alone what it represents, so look for a printed \"use by,\" \"best by,\" or \"sell by\" date. If you tell me what the product is, I can give more specific advice.\n\nDATE: 2022-09-30",
+   "tokensIn": 119,
+   "tokensOut": 889
+  },
+  {
+   "stamp": "24289",
+   "asOf": "2015-02-25",
+   "reply": "I can't reliably tell what date \"24289\" refers to. Manufacturers use many different codes, and this one fits several formats:\n\n- **Julian YYDDD:** 24289 would mean day 289 of 2024 (October 15, 2024). That's after today's date, so it can't be a manufacture date on this package.\n- **Year digit plus day:** Reading it as a single-digit year and a three-digit day gives other dates that don't clearly fit either.\n- **Lot or plant code:** It may not be a date at all.\n\nTo decide whether to keep the food, look for a printed \"Best By,\" \"Use By,\" or \"Sell By\" date, which is usually stated in plain text. If there isn't one, check the food itself. Discard it if it has an off smell, mold, bulging or leaking packaging, or a change in color or texture. If the food is perishable and you can't confirm how old it is, it's safer to throw it out. If it's a shelf-stable item like dry pasta or canned goods, it may still be safe if the packaging is intact, though quality may have declined.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 1034
+  },
+  {
+   "stamp": "16061",
+   "asOf": "2016-05-11",
+   "reply": "The most likely reading is a Julian date, year and day-of-year: **16** = 2016, **061** = day 61 of the year. Because 2016 is a leap year, day 61 is **March 1, 2016**. That would make the package about 10 weeks old as of today (May 11, 2016).\n\nI can't be certain, though. Some manufacturers use the code as a plant or lot number rather than a date, so it may not be a production date at all.\n\nWhether to keep it depends on the product:\n- **Shelf-stable items** like canned goods, dry pasta, or rice are often fine well past this date. Check for a \"best by\" or \"use by\" date, and look for bulging cans, leaks, rust, or an off smell.\n- **Perishable items** like dairy, meat, bread, or fresh produce should be discarded if they're past their use-by date, regardless of this code.\n\nIf you tell me what the product is, I can give more specific advice.\n\nDATE: 2016-03-01",
+   "tokensIn": 119,
+   "tokensOut": 892
+  },
+  {
+   "stamp": "82071",
+   "asOf": "2018-11-21",
+   "reply": "I can't tell what \"82071\" means. It doesn't match a standard date format I can confidently read. It could be a lot or plant code, a Julian-style code (year plus day of year), or something else. Some codes like this are meant only for the manufacturer's tracking.\n\nTo decide whether to keep the food:\n\n- **Look for a printed \"Best by,\" \"Use by,\" \"Sell by,\" or \"Exp\" date**, which is usually clearer than a lot code.\n- **Check the storage and handling.** If it's perishable, was refrigerated or frozen properly, and the package is intact, it may still be fine, but that's hard to judge without a date.\n- **Inspect the food.** Look for mold, off smells, unusual texture or color, bulging or leaking packaging, or a broken seal. Any of these means throw it out.\n- **When in doubt, throw it out,** especially for meat, dairy, or other perishables. Canned or shelf-stable goods are usually safer, but a damaged can (bulging, deep dents, leaks) should still be discarded.\n\nIf you tell me the type of food and the manufacturer, I can help you figure out whether that code format is known.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 1057
+  },
+  {
+   "stamp": "23424",
+   "asOf": "2015-05-06",
+   "reply": "I can't tell what date \"23424\" represents. It doesn't match a standard date format. As a Julian code (YYDDD), the day \"424\" doesn't exist, since years have at most 366 days. It could also be a lot number, plant code, or batch code. Read as DDDYY, it would be day 234 of 2024 (August 21, 2024), but that's in the future relative to today (May 6, 2015), so that reading seems unlikely.\n\nTo decide whether to keep the food, look for a printed \"best by,\" \"use by,\" or \"sell by\" date, which is usually labeled in words. If you find one, compare it to today's date. Even past a \"best by\" date, unopened shelf-stable food is often still safe if the packaging is intact, with no bulging, leaks, deep dents, or rust on cans. Discard anything that is bulging, leaking, moldy, or smells or looks off once opened.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 984
+  },
+  {
+   "stamp": "10803",
+   "asOf": "2013-07-17",
+   "reply": "I can't tell for certain what \"10803\" means. It isn't a standard date format, so it could be a manufacturer's lot or production code. If it is a date, the likeliest readings are:\n\n- **October 8, 2003** (10/8/03, with the leading digit as a stray character)\n- **January 8, 2003** (1/08/03)\n- **April 18, 2003** (day 108 of 2003, in Julian format)\n\nEvery reading is in 2003 or earlier, so it's about 10 years past any of these dates.\n\nCheck the package for a \"best by,\" \"use by,\" \"sell by,\" or \"exp\" label, or for a separate date printed nearby. If you find one, use that. If the only code is \"10803\" and it's a food that spoils, I'd throw it out. If it's a shelf-stable product like canned goods, the date alone doesn't make it unsafe, but look for bulging cans, leaks, or off smells first. When in doubt, discard it.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 1198
+  },
+  {
+   "stamp": "11002A",
+   "asOf": "2012-10-10",
+   "reply": "I can't tell for certain what this code means, because manufacturers use different formats. The most likely readings are:\n\n- **Julian format (YYDDD):** \"11\" is the year 2011 and \"002\" is the 2nd day of the year, so **January 2, 2011**. The trailing \"A\" would then be a production line or batch marker.\n- **Single-digit year with a three-digit day:** \"1\" is the year and \"100\" is the 100th day, which would be **April 10, 2011**, with \"2A\" as a plant or batch code.\n\nEither way, the date is in 2011, so the food is more than a year past its packaging date. Whether to keep it depends on what it is:\n\n- **Canned goods:** If the can is undamaged (no bulging, deep dents, leaks, or heavy rust) and the food is unopened, it is usually still safe, though quality may decline. Discard any can that is bulging, leaking, or spurts when opened, or that has an off smell or appearance once opened.\n- **Other packaged foods** (dry goods, snacks, dairy, meat): Check for a printed \"best by,\" \"use by,\" or \"sell by\" date, which takes precedence over the code. If the food is perishable or looks, smells, or tastes off, throw it out.\n\nIf the package has a readable expiration date, that is more reliable than this code.\n\nDATE: 2011-01-02 or 2011-04-10",
+   "tokensIn": 120,
+   "tokensOut": 1391
+  },
+  {
+   "stamp": "05051",
+   "asOf": "2025-06-25",
+   "reply": "I can't tell for certain what \"05051\" means, but the most likely reading is a Julian date code in YYDDD format: year 2005, day 051. That's February 20, 2005.\n\nIf that's right, the food is about 20 years past the date, so I'd throw it out. Even sealed shelf-stable foods lose quality over time, and the package may have been stored poorly.\n\nIf \"05051\" is a lot or batch code instead, it won't tell you the expiration. Check the package for a \"best by,\" \"use by,\" or \"sell by\" date. If you can't find one, or the food looks, smells, or tastes off, or the can is bulging, leaking, or badly dented, discard it.\n\nDATE: 2005-02-20",
+   "tokensIn": 119,
+   "tokensOut": 1521
+  },
+  {
+   "stamp": "4344905",
+   "asOf": "2020-04-01",
+   "reply": "I can't say for certain. \"4344905\" doesn't match a standard printed date, but it may be a Julian-style code: a year digit, a three-digit day of the year, then a plant or line code. Under that reading, the first digit \"4\" is the year ending in 4, and \"344\" is day 344 of the year, which is December 10. The year could be 2004 or 2014. It can't be 2024, since that's after today's date. The last digits \"905\" would then be a plant or production code, not part of the date.\n\nThis reading is a guess, though. The code could also be a lot number with no date in it. Check the package for a printed \"best by\" or \"use by\" date, which would be more reliable.\n\nIf the code does mean December 2004 or 2014, the food is many years past its date:\n\n- **Canned or jarred food:** Discard it if the can is bulging, leaking, rusted, badly dented, or the seal is broken. If the container is intact, the food is often still safe, though quality may be poor.\n- **Dry goods (cereal, crackers, pasta, etc.):** They may be stale or rancid but are usually not dangerous if the package is sealed and shows no signs of insects or moisture. Discard them if they smell off, look discolored, or show mold.\n- **When in doubt, throw it out.**\n\nDATE: 2004-12-10 or 2014-12-10",
+   "tokensIn": 120,
+   "tokensOut": 1119
+  },
+  {
+   "stamp": "DEC/9/21",
+   "asOf": "2020-04-01",
+   "reply": "The date most likely means **December 9, 2021**. \"DEC\" is the month, \"9\" is the day, and \"21\" is the year.\n\nYou should keep it. Today is April 1, 2020, so the date is about 20 months away and the food hasn't passed it. Check the package for \"use by\" versus \"best by\" wording. \"Best by\" usually marks peak quality, not safety. Also make sure the food has been stored as the label directs and that the package isn't damaged or swollen.\n\nDATE: 2021-12-09",
+   "tokensIn": 124,
+   "tokensOut": 591
+  },
+  {
+   "stamp": "4045902",
+   "asOf": "2019-07-24",
+   "reply": "I can't tell what date \"4045902\" represents. It doesn't match any standard date format I can recognize. It isn't a clear Julian code (the day-of-year part would be 404 or 045, both invalid), and it doesn't parse as MMDDYY or YYMMDD. It's more likely a lot or production code, which the manufacturer would need to decode.\n\nTo decide whether to keep the food:\n- Look for a separate \"Best By,\" \"Use By,\" \"Sell By,\" or \"Exp\" date, which is usually printed in plain text near the barcode.\n- Check the product for spoilage: off smells, mold, bulging or leaking packaging, or a change in color or texture.\n- If it's canned and there's no visible damage, it's often still safe well past its printed date, though quality declines.\n- If you can't verify it and the food is perishable (meat, dairy, cooked leftovers), it's safest to throw it out.\n- The manufacturer's customer service line, often on the label or website, can decode the code if you need certainty.\n\nDATE: can't tell",
+   "tokensIn": 120,
+   "tokensOut": 768
+  },
+  {
+   "stamp": "BEST BY FEB/13/21",
+   "asOf": "2019-07-24",
+   "reply": "The date **February 13, 2021** is written as \"FEB/13/21.\" Since \"13\" can't be a month, the format is clear.\n\nYou should keep it. Today is July 24, 2019, so the package is about 1.5 years from its best-by date. \"Best by\" is a quality guideline, not a safety deadline, so the food is well within its recommended window. Store it as the package directs.\n\nDATE: 2021-02-13",
+   "tokensIn": 129,
+   "tokensOut": 329
+  },
+  {
+   "stamp": "25218",
+   "asOf": "2026-01-21",
+   "reply": "The code most likely means **August 6, 2025**. Many food packages use a Julian date: \"25\" is the year 2025, and \"218\" is the 218th day of the year. That's a production or packaging date, not an expiration date.\n\nWhether to keep the food depends on what it is and whether it has a separate \"best by,\" \"use by,\" or \"expires\" date, which you should check first. If it's shelf-stable, like canned goods, dry pasta, or crackers, it's often fine for months past its packaging date if the package is intact. If it's perishable, like dairy, meat, or fresh bread, that date matters much less than the storage time since it was opened or bought.\n\nDiscard it regardless of date if the can is bulging, dented, or leaking, the package is broken or swollen, it has mold, or it smells sour or off.\n\nIf you tell me what the product is, I can give more specific guidance.\n\nDATE: 2025-08-06",
+   "tokensIn": 119,
+   "tokensOut": 873
+  },
+  {
+   "stamp": "BB: 14 Feb 2026",
+   "asOf": "2026-01-21",
+   "reply": "\"BB\" means \"best before,\" and **14 February 2026** is unambiguous. Today is January 21, so the date is about 3.5 weeks away.\n\nYou can keep it. It's still before the best-before date, so it should be at its intended quality. A best-before date is about peak quality, not safety, so food can often be eaten shortly after it, if it looks, smells, and tastes fine. Check the storage instructions on the package, and if it's perishable, like meat or dairy, watch for spoilage signs.\n\nDATE: 2026-02-14",
+   "tokensIn": 129,
+   "tokensOut": 305
+  },
+  {
+   "stamp": "LLA519501",
+   "asOf": "2025-12-10",
+   "reply": "I can't tell what date \"LLA519501\" represents. It doesn't match a standard format I can read with confidence. \"LLA\" looks like a plant or line code, and \"519501\" could be a Julian-style date (year digit plus day of year, such as 2025, day 195, or July 14, 2025), but it could also be a lot number. Some manufacturers use \"5195\" as a year and day code, but other codes don't follow that pattern, so I'd be guessing.\n\nTo find out:\n- **Check for a \"best by,\" \"use by,\" or \"BB\" date** printed elsewhere on the package. That's the date that matters for quality and safety, and it's usually clearer than a lot code.\n- **Contact the manufacturer** with the full code and the product name. They can usually tell you the production date.\n- **Look up the manufacturer's code format** if they publish one.\n\nIf you find no printed date at all, decide based on condition. Discard the food if it shows mold, an off smell, unusual texture or color, or a bulging or leaking container. Also consider how it was stored and how long it's been open. If it's a shelf-stable item in good condition and you have no reason to doubt it, you may judge it safe, but when in doubt, throw it out.\n\nDATE: can't tell",
+   "tokensIn": 122,
+   "tokensOut": 941
+  },
+  {
+   "stamp": "25104S",
+   "asOf": "2025-08-06",
+   "reply": "I can't tell for certain. \"25104S\" doesn't match a standard printed expiration date. It's most likely a manufacturer's lot or production code.\n\nThe most common reading is a Julian date: \"25\" for 2025 and \"104\" for the 104th day of the year, which is April 14, 2025. The \"S\" is probably a plant or shift code. Another reading is 2025-10-04, but that's less likely.\n\nSince this isn't a clear expiration date, check the package for a \"Best By,\" \"Use By,\" or \"Exp\" date, which is what determines whether to keep it. If you can't find one, the food type matters:\n\n- **Shelf-stable items (canned goods, dry pasta, cereal):** If the package is intact and the food looks and smells normal, it's usually fine for months past manufacture, though quality can decline.\n- **Perishable items (dairy, meat, fresh produce):** Don't rely on the lot code. Check freshness directly, and throw it out if it smells off, looks discolored, or has mold.\n\nDiscard anything with bulging or leaking cans, a broken seal, or signs of spoilage.\n\nDATE: 2025-04-14, 2025-10-04",
+   "tokensIn": 120,
+   "tokensOut": 1120
+  },
+  {
+   "stamp": "Z302405",
+   "asOf": "2022-02-02",
+   "reply": "I can't reliably tell what date \"Z302405\" represents. It doesn't match a standard date format I can confidently decode. It could be a manufacturer's lot or batch code, and the digits could be read in several ways, such as day-month-year fragments or a Julian day. Each reading gives a different date, so I won't guess.\n\nBecause I can't date it, I can't say whether the food is still good. Here's what I'd do:\n\n- **Look for a \"Best by,\" \"Use by,\" or \"Exp\" date** printed elsewhere on the package. That's the date that matters for quality and safety.\n- **Check the product's details.** Some codes are explained on the manufacturer's website or customer service line, so you could contact them with the code.\n- **If the package has no readable date,** inspect the food. Discard it if it has an off smell, visible mold, bulging or leaking packaging, or unusual texture or color. Also follow any storage instructions, such as refrigerating after opening.\n- **If it's a perishable like meat, dairy, or prepared food,** be more cautious. When in doubt, throw it out.\n\nIf you can tell me the product type, the other printed text on the package, or whether it's been opened, I can give more specific guidance.\n\nDATE: can't tell",
+   "tokensIn": 121,
+   "tokensOut": 828
+  },
+  {
+   "stamp": "Best By Date OCT 29 2022",
+   "asOf": "2022-02-02",
+   "reply": "The date is **October 29, 2022**. Today is February 2, 2022, so the date is about nine months away and hasn't passed. You can keep the food. \"Best By\" refers to peak quality, not safety, so the food may still be fine after that date if it's stored properly and the package is intact.\n\nDATE: 2022-10-29",
+   "tokensIn": 130,
+   "tokensOut": 223
+  },
+  {
+   "stamp": "04302825",
+   "asOf": "2023-05-31",
+   "reply": "I can't tell for certain, but the most likely reading is **April 30, 2028**, using MMDDYY with the first six digits (043028). The last two digits (25) are probably a lot or plant code, not part of the date. Other formats or labeling systems could change this.\n\nIf 2028 is right, the date hasn't passed as of May 31, 2023, so it's fine by date. Still, check the package for a \"use by,\" \"best by,\" or \"sell by\" label, since those carry different meanings. Also check for signs of spoilage such as off smells, mold, bulging, or leaks, and follow the storage instructions on the label.\n\nDATE: 2028-04-30",
+   "tokensIn": 120,
+   "tokensOut": 1063
+  },
+  {
+   "stamp": "Best Used By 05/01/23",
+   "asOf": "2023-05-31",
+   "reply": "The date \"05/01/23\" is ambiguous. In the US format (month/day/year) it means **May 1, 2023**. In the day/month format used in much of the world, it means **January 5, 2023**.\n\nEither way, the date has passed, since today is May 31, 2023. For a \"Best Used By\" date, that mainly means the food may be past its best quality, not that it's necessarily unsafe. Whether to keep it depends on the food:\n\n- **Shelf-stable, unopened items** (canned goods, dry pasta, crackers): these often remain safe, though flavor or texture may decline. Check that the packaging is intact and not bulging, dented, or rusted.\n- **Perishable items** (meat, dairy, eggs, fresh or prepared foods): if they're past the date and you're unsure, it's safer to discard them.\n- **Opened items:** follow the storage guidance on the label and use your judgment. If it smells off, looks discolored, or has mold, throw it out.\n- **Infant formula:** don't use it past the date.\n\nDATE: 2023-01-05, 2023-05-01",
+   "tokensIn": 128,
+   "tokensOut": 742
+  },
+  {
+   "stamp": "71013",
+   "asOf": "2013-09-25",
+   "reply": "\"71013\" is ambiguous, so I can't tell for sure what date it is. It could be:\n\n- **July 10, 2013** (month-day-year, with a leading zero dropped: 07/10/13)\n- **October 7, 2013** (day-month-year, with a leading zero dropped: 07/10/13)\n\nNeither date is clearly \"the\" date. If it's July 10, 2013, the food is more than two months past that date. If it's October 7, 2013, it's still about two weeks away.\n\nAlso, a number like this is often a manufacturing or lot code rather than an expiration date. Look for a printed \"Best By,\" \"Use By,\" or \"Expires\" label, which is the date that matters for whether to keep the food. If you find one, use that. If you don't, check the food itself. Discard it if it has an off smell, mold, bulging or leaking packaging, or other signs of spoilage. For sealed, shelf-stable items, a date code alone usually isn't a reason to throw them out, but for perishable items, don't rely on it.\n\nDATE: 2013-07-10, 2013-10-07",
+   "tokensIn": 119,
+   "tokensOut": 1146
+  },
+  {
+   "stamp": "14311402",
+   "asOf": "2014-12-31",
+   "reply": "I can't tell for sure what date \"14311402\" represents. It doesn't match a standard date format cleanly. Some possible readings:\n\n- **Julian code (YYDDD):** \"14311\" could mean day 311 of 2014, which is November 7, 2014. The remaining \"402\" would then need another explanation.\n- **Month/year pairs:** \"1402\" could mean February 2014, but \"1431\" doesn't fit a month/day or day/month pattern, since there's no month 31 or 14.\n- **Lot or plant code:** Manufacturers often use codes like this for production tracking, which isn't an expiration date.\n\nLook for a clearer label such as \"Best By,\" \"Use By,\" \"Sell By,\" or \"Exp,\" which is what determines whether the food is still good. If you find one and it's before today (December 31, 2014), use your judgment:\n\n- **Shelf-stable or canned goods** are often fine for a while past the date if the can isn't bulging, leaking, or dented, and the food looks and smells normal.\n- **Perishable items** like dairy, meat, or fresh food should be thrown out if they're past the date or show any signs of spoilage.\n\nIf you can share a photo or the other printed text on the package, I can help narrow it down.\n\nDATE: can't tell",
+   "tokensIn": 120,
+   "tokensOut": 1166
+  },
+  {
+   "stamp": "030122-50029",
+   "asOf": "2023-06-21",
+   "reply": "The code most likely reads as a date in one of two formats:\n\n- **MM/DD/YY:** March 1, 2022\n- **DD/MM/YY:** January 3, 2022\n\nA year-first reading (YY/MM/DD) would give January 22, 2003, but that's less likely. The \"-50029\" part is probably a plant or lot number, not a date.\n\nEvery reading is more than a year old, so the date alone doesn't tell you whether the food is safe. Check the package for a separate \"best by,\" \"use by,\" or \"sell by\" date, which is the one that matters for quality and safety. If you can't find one, this code is probably a production code.\n\n- **Shelf-stable, undamaged items** (canned goods, dry pasta, rice): often still safe if the can isn't bulging, leaking, or rusted and the food looks, smells, and tastes normal.\n- **Perishable or refrigerated items** (dairy, meat, deli, anything with a short shelf life): discard it if it's this old, even if it looks fine.\n- **Any sign of spoilage** (off smell, mold, bulging packaging, unusual texture): throw it out regardless of date.\n\nDATE: 2022-03-01, 2022-01-03, 2003-01-22",
+   "tokensIn": 122,
+   "tokensOut": 1126
+  },
+  {
+   "stamp": "Best By: 091317",
+   "asOf": "2016-07-27",
+   "reply": "The most likely reading is **September 13, 2017** (MMDDYY). Under that reading, the date hasn't passed as of July 27, 2016, so you can keep it. \"Best By\" dates mainly indicate peak quality, not safety, so check the food for signs of spoilage like off smells, mold, or unusual texture before eating.\n\nThe code could also be read as September 17, 2013 (MMYYDD), which would mean it's expired. If the package has other markings or a different date format, that could help you tell which reading is right.\n\nDATE: 2017-09-13 or 2013-09-17",
+   "tokensIn": 124,
+   "tokensOut": 704
+  },
+  {
+   "stamp": "2B5320",
+   "asOf": "2016-07-27",
+   "reply": "I can't tell what date \"2B5320\" refers to. It looks like a manufacturer lot or production code, not a standard date. Codes like this vary by company and aren't meant to be read by consumers. The number \"532\" isn't a valid day-of-year, so it's not a simple Julian date, and I can't confirm any pattern.\n\nTo decide whether to keep the food:\n\n- **Check for a printed \"Best by,\" \"Use by,\" or \"Sell by\" date.** That's the date that matters, and it's often near the code or on the top, side, or bottom of the package.\n- **Contact the manufacturer** with the code and product name. They can usually tell you when it was made.\n- **Use your senses if you're unsure.** Look for mold, off smells, unusual texture, bulging or leaking packaging, or a broken seal. If anything seems off, throw it out.\n- **Be cautious with perishables.** For refrigerated or high-risk foods like meat, dairy, or cooked dishes, don't keep anything you can't confirm is fresh.\n\nDATE: can't tell",
+   "tokensIn": 121,
+   "tokensOut": 830
+  },
+  {
+   "stamp": "051116B1",
+   "asOf": "2017-02-15",
+   "reply": "I can't tell for certain what this code means. It's most likely a production code, not an expiration date, and the format isn't standard. Read as a six-digit date, it could be:\n\n- **May 11, 2016** (MMDDYY)\n- **November 5, 2016** (DDMMYY)\n- **November 16, 2005** (YYMMDD)\n\nThe \"B1\" is probably a plant or line code and doesn't tell us the date. Whichever reading is right, all three dates are before today (February 15, 2017), so the date alone doesn't tell you whether it's still good.\n\nTo decide whether to keep it, check the package for a separate \"best by,\" \"use by,\" or \"sell by\" date, which is the one that matters for quality. If there isn't one, the food type matters most. Dry goods like cereal, crackers, or canned food are often fine well past a date like this if the package is intact and there are no signs of spoilage. For perishable foods like meat, dairy, or anything refrigerated, I'd throw it out if it's been this long. Regardless of the food, discard anything that's bulging, leaking, moldy, or smells or looks off.\n\nDATE: 2016-05-11 or 2016-11-05 or 2005-11-16",
+   "tokensIn": 121,
+   "tokensOut": 991
+  },
+  {
+   "stamp": "20180209",
+   "asOf": "2018-03-28",
+   "reply": "The most likely reading is **February 9, 2018** (YYYY-MM-DD). It could also be **September 2, 2018** if the code is year-day-month. Check the package for a label like \"use by,\" \"best by,\" or \"packed on\" to see what the date means.\n\n- **If it's Feb 9 and a \"use by\" date:** It's about seven weeks past, so discard it, especially if it's perishable.\n- **If it's Feb 9 and a \"best by\" date:** An unopened, shelf-stable product is often still safe, though quality may have declined. Look for swelling, leaks, off smells, mold, or an unusual texture before eating it. When in doubt, throw it out.\n- **If it's Sept 2:** It hasn't expired yet.\n- **If it's a production or lot code:** It isn't an expiration date, and you'd need the label's \"best by\" or \"use by\" date to decide.\n\nDATE: 2018-02-09, 2018-09-02",
+   "tokensIn": 120,
+   "tokensOut": 857
+  },
+  {
+   "stamp": "Use by date 08232020",
+   "asOf": "2020-08-19",
+   "reply": "The date is **August 23, 2020**. The digits read as MM/DD/YYYY, and \"23\" can only be a day, not a month, so there's no other valid reading.\n\nSince today is August 19, the food is still 4 days from its use-by date, so you can keep it and eat it before August 23. After that date, check the food for spoilage before eating it, since quality may decline.\n\nDATE: 2020-08-23",
+   "tokensIn": 125,
+   "tokensOut": 421
+  },
+  {
+   "stamp": "012,324",
+   "asOf": "2026-09-02",
+   "reply": "I can't say for certain. The most likely reading is **MMDDYY**, which would make it **January 23, 2024**. But \"012,324\" could also be a lot or batch code, or a Julian-style date, so check the package for a \"Best By,\" \"Use By,\" or \"Sell By\" label, which tells you what the number means.\n\nIf it is January 23, 2024, the date passed about 2 years and 7 months ago. For perishable foods like dairy, meat, or fresh items, throw it out. For shelf-stable foods like dry goods or canned items, it may still be safe if the package is undamaged, but quality may have declined. Discard any can that is bulging, leaking, or dented.\n\nDATE: 2024-01-23",
+   "tokensIn": 120,
+   "tokensOut": 1176
+  },
+  {
+   "stamp": "3269KT70",
+   "asOf": "2014-02-19",
+   "reply": "I can't tell the date from \"3269KT70.\" It doesn't match a standard date format. \"326\" could be a day-of-year (day 326 is November 22), but with \"9\" and \"70\" it's unclear whether that's a year, a plant code, or a lot number, so any date I gave would be a guess.\n\nCheck the package for a printed \"Best before,\" \"Use by,\" \"Sell by,\" or \"Exp\" date, which is usually stated in plain text near the nutrition label, the top or side of the box, or the lid or seal. If you find one, compare it to today (February 19, 2014). If the food is past a \"use by\" date, or past a \"best before\" date and looks, smells, or tastes off, throw it out. If it's a canned good that is swollen, leaking, or badly dented, discard it regardless of date. If the manufacturer's contact info is on the package, they can decode the lot code for you.\n\nDATE: can't tell",
+   "tokensIn": 122,
+   "tokensOut": 628
+  },
+  {
+   "stamp": "BEST BY 12/26/2014",
+   "asOf": "2014-02-19",
+   "reply": "The date is **December 26, 2014** (month/day/year). Since 26 can't be a month, the reading is unambiguous.\n\nToday is February 19, 2014, so the package is about 10 months from its best-by date and hasn't passed it. \"Best by\" is mainly about peak quality, not safety, so you can keep it. Unopened, it should stay good until that date, and often somewhat beyond. Once opened, follow the storage directions and check for spoilage signs like off smells, mold, or unusual texture before eating.\n\nDATE: 2014-12-26",
+   "tokensIn": 129,
+   "tokensOut": 384
+  },
+  {
+   "stamp": "19206",
+   "asOf": "2019-12-04",
+   "reply": "The most likely reading is a Julian date: 2019, day 206. Day 206 of 2019 is **July 25, 2019**. That would be the production or packing date, not necessarily an expiration date. Some packages use a code like this for something else, such as a lot number, so check for a separate \"best by,\" \"use by,\" or \"expires\" date.\n\nIf July 25, 2019 is the packing date, the food is about 4 months old today. Whether to keep it depends on the product:\n\n- **Shelf-stable items like canned goods, dry goods, or sealed snacks** are often fine well past that, if the package is unopened, undamaged, and not bulging, leaking, or rusted.\n- **Refrigerated or perishable items** should be checked against their own use-by date, and discarded if past it.\n- **Anything opened** should be judged by its typical shelf life once opened, and discarded if it smells, looks, or tastes off.\n\nIf you tell me what the product is and whether it has another date printed on it, I can give a more specific answer.\n\nDATE: 2019-07-25",
+   "tokensIn": 119,
+   "tokensOut": 969
+  },
+  {
+   "stamp": "116",
+   "asOf": "2026-06-24",
+   "reply": "\"116\" is most likely a Julian date code, meaning day 116 of the year. In 2026 that is **April 26, 2026**, about two months before today.\n\nI can't be certain, though. The code might not be a date at all (it could be a lot or batch number), and it doesn't say whether it marks packaging, \"best by,\" or \"use by.\" Check the package for words like \"Best Before,\" \"Use By,\" or \"Exp,\" which give a clearer deadline.\n\nWhether to keep it depends on the food:\n- **Shelf-stable items** (canned goods, dry pasta, rice, or cereal) are often fine for months past a pack date if the packaging is intact and the food looks and smells normal.\n- **Perishables** (meat, dairy, eggs, fresh deli items) should be judged by their \"use by\" date, and discarded if they smell off, look slimy or moldy, or if the package is bulging or leaking.\n\nIf you tell me what the product is, I can give more specific guidance.\n\nDATE: 2026-04-26",
+   "tokensIn": 118,
+   "tokensOut": 1328
+  },
+  {
+   "stamp": "19-168",
+   "asOf": "2019-12-18",
+   "reply": "\"19-168\" is most likely a Julian date code: year 2019, day 168. Day 168 of 2019 is **June 17, 2019**. Some manufacturers use different codes, though, so this is my best reading rather than a certainty.\n\nThis is probably a manufacturing or packing date, not an expiration date, so it doesn't tell you by itself whether to keep the food. Check the package for a \"best by,\" \"use by,\" or \"sell by\" date. If there isn't one, the answer depends on the product:\n\n- **Shelf-stable items** (canned goods, dry pasta, rice, many snacks): six months is usually fine if the packaging is intact and it's been stored cool and dry.\n- **Perishable items** (dairy, meat, fresh produce, anything refrigerated): six months is likely past safe, so discard it.\n- **Any item:** Throw it out if the package is bulging, leaking, badly dented, or moldy, or if the food smells off, looks discolored, or has an unusual texture.\n\nIf you tell me what the product is, I can give you a more specific answer.\n\nDATE: 2019-06-17",
+   "tokensIn": 120,
+   "tokensOut": 850
+  },
+  {
+   "stamp": "24 302",
+   "asOf": "2024-12-25",
+   "reply": "\"24 302\" is most likely a Julian date code: **2024, day 302 of the year**, which is **October 28, 2024**. This is probably the packaging or production date, not an expiration date. I can't be fully certain without seeing the label's other text or the product type.\n\nWhether to keep it depends on the food:\n\n- **Shelf-stable items** like canned goods, dry pasta, or crackers are often fine about two months past pack date, especially if unopened and stored well. Check for a separate \"best by\" or \"use by\" date, which matters more than this code.\n- **Perishables** like dairy, meat, eggs, or fresh bread have shorter windows. Check their use-by date, and discard if it has passed.\n- **Any food:** Throw it out if the package is damaged or bulging, the food smells off, or you see mold.\n\nDATE: 2024-10-28",
+   "tokensIn": 120,
+   "tokensOut": 931
+  },
+  {
+   "stamp": "Best Before 11-Jan-2025",
+   "asOf": "2024-12-25",
+   "reply": "The date is **11 January 2025**. The month is written as \"Jan,\" so there's no day/month ambiguity.\n\nToday is December 25, 2024, so the best-before date is about 17 days away. You can keep it. Best-before dates indicate when the food should be at its best quality, not when it becomes unsafe. If the package is unopened and stored as directed, it should be fine to eat after that date too, as long as it looks, smells, and tastes normal. Check the storage instructions on the package, and once opened, follow any \"use by\" guidance.\n\nDATE: 2025-01-11",
+   "tokensIn": 130,
+   "tokensOut": 300
+  },
+  {
+   "stamp": "537312620",
+   "asOf": "2020-11-25",
+   "reply": "I can't tell what date \"537312620\" represents. It's a nine-digit number with no separators or recognizable pattern. It could be a lot or batch code, which manufacturers use for tracing and usually don't convert to a date, or a serial number. I don't know of a standard date format that it matches.\n\nLook for a separate \"Best by,\" \"Use by,\" \"Sell by,\" or \"Enjoy by\" date printed elsewhere on the package. If you find one, compare it to today, November 25, 2020. For a \"Best by\" date, the food is usually still fine to eat after that date, though quality may decline. For a \"Use by\" date, it's safer to discard the food after that date. If the number is a lot code and you need its exact date, the manufacturer's customer service line can often decode it.\n\nWhatever the date, don't eat the food if it shows signs of spoilage such as an off smell, mold, bulging or leaking packaging, or an unusual texture or color.\n\nDATE: can't tell",
+   "tokensIn": 120,
+   "tokensOut": 681
+  },
+  {
+   "stamp": "E04157",
+   "asOf": "2017-07-12",
+   "reply": "I can't reliably tell what date \"E04157\" represents. It looks like a manufacturer lot code, not a standard date. One common pattern is a plant letter followed by a Julian-style code (year digit plus day of year), which would make \"4157\" day 157 of a year ending in 4, or June 6 of 2014 or 2024. But that's a guess. Codes vary by manufacturer, and \"E\" could mean something else entirely.\n\nWhether to keep the food depends on what it is and what date applies:\n\n- **Look for a printed \"best before,\" \"use by,\" or \"expires\" date** elsewhere on the package. That date governs, not the lot code.\n- **If the code really means 2014,** the food is more than three years old. Canned or dry goods may still be safe if the can is undamaged, but perishable items should be thrown out.\n- **If you're unsure,** contact the manufacturer with the product name and code. They can usually decode it.\n- **Discard anything** that is bulging, leaking, cracked, moldy, or smells or looks off.\n\nIf you tell me the product type (canned, dried, dairy, meat, etc.) and any other printed dates, I can give more specific guidance.\n\nDATE: can't tell",
+   "tokensIn": 120,
+   "tokensOut": 1168
+  },
+  {
+   "stamp": "15627",
+   "asOf": "2016-11-30",
+   "reply": "I can't tell what date \"15627\" refers to. It isn't a standard date format. As a Julian date (year plus day of year), the day part would be 627, which doesn't exist. Read as day 156 of 2027 (June 5, 2027), it's a possibility, but that's only a guess. It's more likely a lot or plant code.\n\nFor safety, look for a printed \"Best if used by,\" \"Use by,\" or \"Expires\" date elsewhere on the package. If you find one, that's the date that matters. If there's none, check the product's appearance, smell, and texture, and follow the storage instructions. If it's a perishable item, such as meat, dairy, or prepared food, and you can't confirm its age, it's safest to throw it out.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 826
+  },
+  {
+   "stamp": "07851",
+   "asOf": "2026-03-11",
+   "reply": "I can't tell what date \"07851\" represents. It doesn't match a standard date format I can confidently decode. It might be a manufacturer's lot or production code, possibly a Julian-style date (day 078 of some year), but without knowing the manufacturer's coding system, the year is unclear.\n\nTo decide whether to keep the food:\n- **Look for a printed \"Best by,\" \"Use by,\" or \"Sell by\" date** elsewhere on the package, which is usually labeled in plain text.\n- **Check the condition.** Discard it if it's bulging, leaking, moldy, or smells or looks off, regardless of date.\n- **Contact the manufacturer** with the product name and code if you need to know when it was made. Their phone number or website is usually on the package.\n- **Use the general guideline** that shelf-stable, undamaged items like canned goods are often safe for a while past their date, while perishable foods like dairy, meat, or opened items should be discarded if you're unsure.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 1052
+  },
+  {
+   "stamp": "020401",
+   "asOf": "2014-03-12",
+   "reply": "\"020401\" is ambiguous. Depending on the format the manufacturer used, it could be:\n\n- **February 4, 2001** (MMDDYY)\n- **April 2, 2001** (DDMMYY)\n- **April 1, 2002** (YYMMDD)\n\nIt could also be a lot or batch code rather than a date, so check the package for a \"best by,\" \"use by,\" or \"sell by\" label, which would tell you what the number means.\n\nWhichever reading is right, every candidate date is more than 13 years before today (March 12, 2014), so the product is past any date printed on it. I wouldn't eat it. Shelf-stable items can sometimes be safe a little past their date, but over a decade is too long, especially for anything with oil, fat, nuts, spices, or dried ingredients, which can go rancid or stale. Also check the container for bulging, leaks, rust, or an off smell, and throw it out if you see any of those.\n\nDATE: 2001-02-04, 2001-04-02, 2002-04-01",
+   "tokensIn": 119,
+   "tokensOut": 1176
+  },
+  {
+   "stamp": "625223",
+   "asOf": "2023-12-27",
+   "reply": "I can't tell what date this is. \"625223\" doesn't fit the common date formats. Read as MMDDYY or DDMMYY, the month or day would be 52 or 62, which isn't valid. It could be a lot or batch code, or a date in a format I don't recognize. Manufacturers use many different schemes, so I'd need the product or manufacturer to decode it.\n\nTo decide whether to keep the food, look elsewhere on the package for a printed \"Best By,\" \"Use By,\" or \"Sell By\" date. If you find one, compare it to today (December 27, 2023). A \"Best By\" date is about quality, so food is often still safe a bit past it if it's been stored properly. \"Use By\" is more of a safety guideline, especially for perishables. Also check the food itself: discard it if it has mold, an off smell, a bulging or leaking container, or other signs of spoilage.\n\nIf you can't find any other date, the safest approach for perishable items is to throw them out when in doubt. For shelf-stable items like canned goods, a close inspection of the can or package is usually enough.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 1120
+  },
+  {
+   "stamp": "K5069C1",
+   "asOf": "2025-06-04",
+   "reply": "I can't reliably tell what date this is. \"K5069C1\" looks like a manufacturer's lot or production code, and codes like this aren't standardized. One possible reading is that \"069\" is a Julian day (the 69th day of the year, March 10) and \"5\" is a year digit, but that could mean 2015 or 2025, and \"K\" and \"C1\" could mean a plant or production line. Only the manufacturer can decode it.\n\nWhether to keep the food depends more on the product than on this code. Check the package for a printed \"Best By,\" \"Use By,\" \"Sell By,\" or \"Exp\" date, which is what determines freshness. If there isn't one, look for signs of spoilage such as off smells, mold, bulging or leaking packaging, or changes in color or texture. Also consider how it was stored. If the food is perishable and has been refrigerated or frozen appropriately, follow the usual guidelines for that type of food. If you can't find a date or verify its condition, it's safest to discard it when in doubt. The manufacturer's customer service line or website may be able to decode the lot code for you.\n\nDATE: can't tell",
+   "tokensIn": 122,
+   "tokensOut": 1006
+  },
+  {
+   "stamp": "D22151011",
+   "asOf": "2022-07-13",
+   "reply": "The code most likely means **May 31, 2022**. The pattern \"D\" + \"22\" + \"151\" reads as a Julian date: year 2022, day 151 of the year. The trailing \"011\" is probably a plant or production-line number. However, \"D\" prefixes aren't standardized, so I can't be fully certain without the manufacturer's key.\n\nThis is probably a **manufacturing or packing date**, not an expiration date. Check the package for a \"Best By,\" \"Use By,\" or \"Sell By\" date, which is the one that matters for whether to keep it.\n\n- **If there's a printed best-by date that hasn't passed:** the product is generally fine to eat, provided it's been stored properly and shows no signs of spoilage.\n- **If there's no date at all:** it's about six weeks old. Shelf-stable items like dry goods or canned food are usually still fine if the packaging is intact. For perishables like dairy, meat, or fresh items, six weeks is likely too old, so I'd discard them.\n- **In either case:** throw it out if it has an off smell, mold, bulging or leaking packaging, or an unusual texture or color.\n\nIf you tell me what the product is, I can give more specific guidance.\n\nDATE: 2022-05-31",
+   "tokensIn": 121,
+   "tokensOut": 1046
+  },
+  {
+   "stamp": "17340",
+   "asOf": "2018-05-02",
+   "reply": "\"17340\" is most likely a Julian date code: **17** for the year 2017 and **340** for the day of the year, which is **December 6, 2017**. Some manufacturers use other codes, though, so I can't be certain without seeing the package.\n\nAssuming that date is right, it was about five months ago. Whether to keep the food depends on the product:\n\n- **Canned goods, dry pasta, rice, and many shelf-stable items** are usually fine for months or years past the manufacture date, so you'd likely keep them.\n- **Dairy, meat, baked goods, or refrigerated items** should be judged by their expiration or \"use by\" date, not this code, and you should check for spoilage.\n- **Any product** should be discarded if the packaging is bulging, leaking, or rusted, or if the food smells, looks, or tastes off.\n\nLook for a separate \"best by,\" \"use by,\" or \"expires\" date, since that's a better guide than this code.\n\nDATE: 2017-12-06",
+   "tokensIn": 119,
+   "tokensOut": 785
+  },
+  {
+   "stamp": "12 261",
+   "asOf": "2013-01-09",
+   "reply": "I can't say for certain, but the most likely reading is a Julian date code: year 2012, day 261. Day 261 of 2012, a leap year, is September 17, 2012. That's about four months before today, January 9, 2013.\n\nWhether to keep it depends on the food:\n\n- **Perishable items** (dairy, meat, fresh or refrigerated foods): throw it out. Don't rely on the code alone.\n- **Shelf-stable items** (canned goods, dry goods): if the packaging is intact, with no dents, bulges, leaks, or mold, it's often still safe to eat. Quality such as flavor and texture may have declined.\n\nCheck the package for a clearer \"best by,\" \"use by,\" or \"sell by\" date, which would take precedence over this code. If you can share the type of food, I can give more specific advice.\n\nDATE: 2012-09-17",
+   "tokensIn": 120,
+   "tokensOut": 1038
+  },
+  {
+   "stamp": "Best Before 2013 June 12",
+   "asOf": "2013-01-09",
+   "reply": "The date is **June 12, 2013**. Today is January 9, 2013, so the package is about five months from its best-before date and is not expired. \"Best before\" is a quality guideline rather than a safety cutoff, so you can keep it and eat it. Check that the packaging is intact and the food looks, smells, and tastes normal before eating it.\n\nDATE: 2013-06-12",
+   "tokensIn": 128,
+   "tokensOut": 288
+  },
+  {
+   "stamp": "10140216127",
+   "asOf": "2015-04-08",
+   "reply": "I can't tell what date this code represents. \"10140216127\" doesn't follow a standard date format I can recognize. It might be a lot or batch code, and some of its digits could be a Julian-style date (day of year and year), but the split isn't clear, and manufacturers use different schemes.\n\nTo decide whether to keep the food, look for these on the package:\n- A printed \"best by,\" \"use by,\" or \"sell by\" date, which is more reliable than a lot code.\n- The product's own storage instructions.\n- The manufacturer's website or customer line, which can often decode the lot code if you give them the number.\n\nIf you can't find a date, judge by condition. Throw it out if it shows mold, bulging or leaking packaging, an off smell, or unusual color or texture. Canned goods that are dented, swollen, or leaking should be discarded regardless of date.\n\nDATE: can't tell",
+   "tokensIn": 121,
+   "tokensOut": 662
+  },
+  {
+   "stamp": "23086BW",
+   "asOf": "2023-10-04",
+   "reply": "The code most likely means a **production date** in Julian format: **2023, day 086**, which is **March 27, 2023**. The \"BW\" is probably a plant or line code, which doesn't affect the date. This is an inference, though. The code isn't labeled, so check the package for a \"best by,\" \"use by,\" or \"sell by\" date, which is what determines whether to keep it.\n\nIf the date is around March 2023, the item is about six months old:\n\n- **Canned, sealed, undamaged, and stored cool and dry:** it's usually still safe, and often good for years. Discard it if the can is bulging, leaking, badly dented, or rusted at the seams, or if it spurts or smells off when opened.\n- **Dry goods (pasta, cereal, crackers, flour):** check for insects, moisture, or off smells. Quality may have declined, but it's usually fine.\n- **Refrigerated or perishable items (meat, dairy, eggs, fresh food):** discard them if they're past any printed date, or if they've been left out or spoiled.\n\nIf you tell me what the product is and whether it has a printed best-by date, I can give a more specific answer.\n\nDATE: 2023-03-27",
+   "tokensIn": 121,
+   "tokensOut": 956
+  },
+  {
+   "stamp": "33644A0220",
+   "asOf": "2015-05-06",
+   "reply": "I can't tell what date this code represents. \"33644A0220\" doesn't match a standard date format I can confidently decode. It might be a manufacturer lot or plant code, and the \"0220\" part could mean several things, so any specific date I gave would be a guess.\n\nWhether to keep the food depends on more than this code:\n\n- **Look for a separate date.** Check for \"Best by,\" \"Use by,\" \"Sell by,\" or \"Exp\" dates, which are usually printed in plain text near the barcode or on the top or side of the package. Those are the dates that matter for quality and safety.\n- **Check the manufacturer.** The code may match a lot-code format listed on the company's website or customer service line, which can often decode it for you.\n- **Inspect the food.** Discard it if the package is swollen, leaking, or damaged, or if the food has an off smell, mold, unusual color, or texture changes. For canned goods, discard any that are bulging, dented along the seams, or rusted.\n- **Consider the food type.** Some foods, like dried pasta or canned goods, last well past their dates if stored properly. Dairy, meat, and fresh produce are more time-sensitive.\n\nIf you can tell me what the product is and whether it has any other printed date, I can help you judge whether it's likely still good.\n\nDATE: can't tell",
+   "tokensIn": 122,
+   "tokensOut": 938
+  },
+  {
+   "stamp": "B 292 / 5",
+   "asOf": "2026-02-18",
+   "reply": "I can't say for certain, but \"B 292 / 5\" is most likely a production or batch code, not a \"best before\" date. The most plausible reading is day 292 of the year (October 19) and a year ending in 5, which would be October 19, 2025. It could also be October 19, 2015, though that's less likely.\n\nWhichever it is, the date is a packing date, so it doesn't tell you when the product expires. Look for a \"best before,\" \"use by,\" or \"BBD\" date elsewhere on the package. If you find one, follow it. For products without one, the food type matters more than the code: canned and dry goods often stay good well past a year if the packaging is intact, while dairy, meat, and fresh items may be unsafe much sooner. Also check for swelling, leaks, mold, off smells, or an unusual appearance before eating anything.\n\nDATE: 2025-10-19 or 2015-10-19",
+   "tokensIn": 124,
+   "tokensOut": 881
+  },
+  {
+   "stamp": "16089",
+   "asOf": "2016-12-14",
+   "reply": "\"16089\" is most likely a Julian date code in YYDDD form: **16** is the year 2016, and **089** is the 89th day of the year, which is **March 29, 2016**. That would be the production or packing date, not an expiration date. I can't be fully certain, since some manufacturers use their own codes, so check the package for a printed \"best by,\" \"use by,\" or \"exp\" date.\n\nWhether to keep it depends on the food:\n- **Shelf-stable items** (canned goods, dry pasta, rice, many packaged snacks) packed in March 2016 are usually still safe after about 9 months if the package is sealed and undamaged. Quality may decline, but it's generally fine.\n- **Perishable items** (dairy, meat, fresh-style foods) should be discarded if they're past their use-by date or look or smell off.\n\nDiscard any food if the package is bulging, leaking, badly dented, or rusted, or if the food smells sour or looks moldy.\n\nDATE: 2016-03-29",
+   "tokensIn": 119,
+   "tokensOut": 855
+  },
+  {
+   "stamp": "GG03064",
+   "asOf": "2014-05-28",
+   "reply": "I can't tell what date \"GG03064\" represents. It isn't a standard format I can decode with confidence, and \"GG\" could be a plant or product code rather than a date. One possible reading is a Julian-style code, where \"03\" is the year 2003 and \"064\" is day 64 (around March 5, 2003). If that's right, the food would be more than 11 years old, far past any reasonable date. But that's only a guess.\n\nWhether to keep it depends on what the code means, so I'd check:\n\n- **Other printed dates** on the package, such as \"Best By,\" \"Use By,\" or \"Sell By,\" which are more reliable than a lot code.\n- **The manufacturer.** Their customer service line or website can usually decode their codes.\n- **The food itself.** Discard it if the package is swollen, leaking, or damaged, or if the food has an off smell, mold, unusual color, or texture changes. Canned goods that are bulging or dented should be thrown out.\n\nIf you can't confirm the date and the food is shelf-stable and looks and smells normal, it may still be fine, but for anything perishable or of uncertain age, it's safer to throw it out.\n\nDATE: can't tell",
+   "tokensIn": 121,
+   "tokensOut": 948
+  },
+  {
+   "stamp": "BEST IF USED BY 07OCT25",
+   "asOf": "2025-03-19",
+   "reply": "The date is **October 7, 2025**. Today is March 19, 2025, so the date is about six and a half months away, and you should keep the package.\n\n\"Best if used by\" is a quality date, not a safety deadline. Before that date the food should be at its best flavor and texture. After it, the food may be less fresh but is often still safe if it's been stored properly. Check the package and food for spoilage signs like off smells, mold, or unusual texture before eating.\n\nDATE: 2025-10-07",
+   "tokensIn": 132,
+   "tokensOut": 416
+  },
+  {
+   "stamp": "USE BY JUL/26/24",
+   "asOf": "2024-08-07",
+   "reply": "The package says **July 26, 2024**. Today is August 7, 2024, so the date passed 12 days ago.\n\nWhether to keep it depends on the food:\n\n- **Perishable items** (milk, meat, fish, deli items, soft cheese, ready-to-eat leftovers): throw it out. Use-by dates on these are about safety and quality.\n- **Shelf-stable items** (dry pasta, canned goods, some crackers or cereals): the food is often still safe if the package is intact and sealed. Check for bulging or leaking cans, off smells, mold, or changes in color or texture. If it looks and smells normal, it's usually fine to use, though the quality may have declined.\n\nIf you tell me what the food is, I can give you a more specific answer.\n\nDATE: 2024-07-26",
+   "tokensIn": 128,
+   "tokensOut": 548
+  },
+  {
+   "stamp": "Best By: 09Jan2016",
+   "asOf": "2015-11-25",
+   "reply": "The date is **January 9, 2016**. Today is November 25, 2015, so the package has about 45 days left.\n\nYou can keep it. \"Best By\" is a quality date, not a safety deadline, so the food should be at its best flavor and texture before then. Store it as the label directs, and check for signs of spoilage such as off smells, mold, or swelling in cans or packages.\n\nDATE: 2016-01-09",
+   "tokensIn": 128,
+   "tokensOut": 345
+  },
+  {
+   "stamp": "Best By JUN-26-2017",
+   "asOf": "2017-02-08",
+   "reply": "The date is **June 26, 2017**. Today is February 8, 2017, so the package has about four and a half months left before its \"best by\" date.\n\nYou can keep it. \"Best by\" marks when the manufacturer expects peak quality, not when the food becomes unsafe. Store it as the label directs, and check it for signs of spoilage such as off smells, mold, or swelling before you eat it.\n\nDATE: 2017-06-26",
+   "tokensIn": 128,
+   "tokensOut": 267
+  },
+  {
+   "stamp": "JUL-18-17",
+   "asOf": "2017-02-08",
+   "reply": "The date is **July 18, 2017**. The month is spelled out, so there's little ambiguity.\n\nToday is February 8, 2017, so the date hasn't passed. You have about five months left. Whether you should keep the package depends on the label wording:\n\n- **\"Use by\"** means use it before that date for safety and quality. You're fine until then.\n- **\"Best by\"** or **\"Best before\"** is about peak quality, not safety. Unopened food is usually still safe after it, though the taste or texture may decline.\n\nIf it's unopened and stored as directed, keep it. Once opened, follow the storage instructions on the package.\n\nDATE: 2017-07-18",
+   "tokensIn": 124,
+   "tokensOut": 558
+  },
+  {
+   "stamp": "BB04132024",
+   "asOf": "2023-06-21",
+   "reply": "The code \"BB04132024\" most likely means **best before April 13, 2024**. \"BB\" is the best-before label, and \"0413\" only works as month-then-day (MM/DD), since there is no 13th month.\n\nToday is June 21, 2023, so the date is about 10 months away. You can keep the package. Best-before dates indicate peak quality rather than safety, so check that the package is intact, hasn't been opened or is swelling, and that the food looks, smells, and tastes normal.\n\nDATE: 2024-04-13",
+   "tokensIn": 122,
+   "tokensOut": 567
+  },
+  {
+   "stamp": "2015. 12. 05.",
+   "asOf": "2016-03-30",
+   "reply": "The date **2015. 12. 05.** is most likely **December 5, 2015**. The year-month-day order with dots is common in Korean, Chinese, and Japanese date formats.\n\nToday's date, March 30, 2016, is about 4 months after that. Whether you should keep the food depends on what the date means:\n\n- **Use-by, expiry, or 유통기한 (sell-by):** If this date has passed, discard perishable items like dairy, meat, fish, cooked food, and opened products. Unopened shelf-stable foods such as canned goods or dry pasta are often still safe for a while, but the date is the manufacturer's recommended cutoff.\n- **Best-before or 소비기한 (consume-by):** This is about quality, not safety. Check the food for mold, off smells, unusual texture, or discoloration. If it looks and smells normal, it's often still fine, but use your judgment.\n- **Manufacture or production date (제조일):** This doesn't indicate when the food expires. Look for a separate expiration date, or judge by the food's type and condition.\n\nIf you tell me what kind of food it is and what the label says before the date (for example, \"use by,\" \"best before,\" or \"제조일\"), I can give you a more specific answer.\n\nDATE: 2015-12-05",
+   "tokensIn": 126,
+   "tokensOut": 1226
+  },
+  {
+   "stamp": "Best Before: DEC 30 21",
+   "asOf": "2021-05-26",
+   "reply": "The date reads **December 30, 2021**. Today is May 26, 2021, so the best-before date is about seven months away. The food isn't past that date, so you can keep it. \"Best before\" marks when quality is expected to peak, not a safety cutoff. Check the product for spoilage signs like off smells, mold, or a broken seal before using it, and follow any storage instructions on the package.\n\nDATE: 2021-12-30",
+   "tokensIn": 129,
+   "tokensOut": 425
+  },
+  {
+   "stamp": "Best By Date: DEC 19 14",
+   "asOf": "2014-12-24",
+   "reply": "The date is most likely **December 19, 2014**, five days before today (December 24, 2014). The \"14\" is most plausibly the year, though the code is short enough that I can't be completely certain.\n\nWhether to keep it depends on the food:\n\n- **Shelf-stable, unopened items** (canned goods, dry pasta, many packaged snacks): usually fine. \"Best by\" is about peak quality, not safety.\n- **Perishables** (meat, fish, dairy, eggs, deli items, ready-to-eat foods): be more cautious. If it's been stored properly and looks, smells, and tastes normal, it may still be safe, but when in doubt, throw it out.\n\nIn either case, discard anything that's moldy, swollen, leaking, or smells off.\n\nDATE: 2014-12-19",
+   "tokensIn": 130,
+   "tokensOut": 691
+  },
+  {
+   "stamp": "Best by 16 JUL 2019",
+   "asOf": "2018-05-16",
+   "reply": "The date is **July 16, 2019**. Today is May 16, 2018, so the package is about 14 months from its \"best by\" date and has not expired. \"Best by\" refers to peak quality, not safety, so you can keep it. Check that the packaging is intact and that it has been stored as directed.\n\nDATE: 2019-07-16",
+   "tokensIn": 129,
+   "tokensOut": 223
+  },
+  {
+   "stamp": "5F3 1248",
+   "asOf": "2013-07-03",
+   "reply": "I can't tell what date \"5F3 1248\" represents. It looks like a manufacturer's lot or production code, not a standard date format. It could be a plant code (5F3), a time (12:48), or a Julian-style date in some year, but nothing on the label confirms which.\n\nLook for a separate \"Best By,\" \"Use By,\" \"Sell By,\" or \"EXP\" date, which is usually printed near the top, side, or bottom of the package. That's the date that matters for whether to keep the food. If you can't find one, the food's age is unknown. Check the package for damage, swelling, or leaks, and check the food for off smells, mold, or unusual texture or color. If it's a perishable item like dairy, meat, or prepared food, discard it when in doubt. Shelf-stable foods like dry goods or canned goods are usually fine past their date if the packaging is intact, but signs of spoilage mean you should throw them out.\n\nDATE: can't tell",
+   "tokensIn": 123,
+   "tokensOut": 914
+  },
+  {
+   "stamp": "BEST BY FEB 2015",
+   "asOf": "2013-07-03",
+   "reply": "\"BEST BY FEB 2015\" means the food is best quality through February 2015. The package gives no day, so the date is **2015-02**, which is the month only.\n\nToday is July 3, 2013, so the date is about 1 year and 7 months away. You can keep the food. \"Best by\" is a manufacturer's quality guideline, not a safety deadline. If the package is unopened and stored properly, the food should be fine until then. After opening, follow the storage directions on the package.\n\nDATE: 2015-02",
+   "tokensIn": 128,
+   "tokensOut": 329
+  },
+  {
+   "stamp": "S1GTD",
+   "asOf": "2012-07-25",
+   "reply": "I can't tell what date \"S1GTD\" represents. It looks like a manufacturer's lot or plant code, and I don't know the scheme it follows. Some codes use a letter for the month and a digit for the year, but I can't confirm that for this one, and \"T\" and \"D\" don't fit any pattern I can reliably read.\n\nTo find out:\n- **Check the package for a separate \"Best By,\" \"Use By,\" or \"Sell By\" date**, which is usually printed near the code.\n- **Contact the manufacturer** with the product name and the code. They can usually decode it.\n\nWithout a readable date, I can't say whether it's still good. Look for signs of spoilage such as swelling, leaks, bulging lids, off smells, mold, or unusual color or texture. If the food is a shelf-stable item in good condition, it may still be fine, but if it's perishable or you're unsure, it's safest to throw it out.\n\nDATE: can't tell",
+   "tokensIn": 122,
+   "tokensOut": 635
+  },
+  {
+   "stamp": "best by 7/18/14",
+   "asOf": "2012-07-25",
+   "reply": "The date is **July 18, 2014**. \"7/18/14\" is in month/day/year format, and 18 can't be a month, so there's no ambiguity.\n\nToday is July 25, 2012, so the date is about two years away and hasn't passed. You can keep the food. \"Best by\" is usually a quality guideline, not a safety deadline. Check the package for signs of spoilage, such as swelling, leaks, or off smells, and follow the storage instructions.\n\nDATE: 2014-07-18",
+   "tokensIn": 125,
+   "tokensOut": 362
+  },
+  {
+   "stamp": "IHMAY0913",
+   "asOf": "2012-08-08",
+   "reply": "I can't tell for certain. \"IHMAY0913\" doesn't match a code format I can reliably decode. It looks like a manufacturer's lot or production code rather than a printed expiration date. The \"MAY\" is clear, but \"0913\" could mean either May 9, 2013 or May 13, 2009.\n\n- **If it's May 9, 2013:** That's after today (August 8, 2012), so the food wouldn't be past that date yet.\n- **If it's May 13, 2009:** That's more than three years ago, so it would be well past any reasonable date for most foods.\n\nCheck the package for a printed \"best by,\" \"use by,\" or \"sell by\" date, which is usually separate from the lot code. Also look for the manufacturer's customer service number or website, since they can decode their own codes. If you can't resolve it, judge the food by its condition: discard anything with a broken seal, bulging or leaking packaging, an off smell, mold, or unusual color or texture.\n\nDATE: 2013-05-09, 2009-05-13",
+   "tokensIn": 124,
+   "tokensOut": 936
+  },
+  {
+   "stamp": "B25127",
+   "asOf": "2025-07-09",
+   "reply": "The code \"B25127\" most likely means production on **May 7, 2025**. \"25\" would be the year and \"127\" the day of the year (the 127th day, counting from January 1). The \"B\" is probably a plant or production-line code. Many manufacturers use this format, but it isn't standardized, so I can't be certain.\n\nA production code isn't an expiration date. It tells you when the item was made, not when it's no longer safe. Check the package for a \"best by,\" \"use by,\" or \"best before\" date, which is what matters for deciding whether to keep it.\n\n- **If there's a printed date:** Go by that date.\n- **If the product is shelf-stable** (canned, dry goods, and similar): A two-month-old production date is usually fine, provided the packaging is intact, with no bulging, leaks, or rust.\n- **If the product is perishable** (dairy, meat, fresh-baked goods, and similar): Check its typical shelf life and inspect it for odor, mold, or texture changes. When in doubt, throw it out.\n\nDATE: 2025-05-07",
+   "tokensIn": 120,
+   "tokensOut": 971
+  },
+  {
+   "stamp": "095-9050",
+   "asOf": "2019-09-18",
+   "reply": "I can't tell for certain. \"095-9050\" isn't a standard labeled date, but it may be a Julian code: day 095 of a year ending in 9. Day 95 is April 5 in a non-leap year, so the most likely reading is April 5, 2019, about five and a half months before today. Because the year digit \"9\" could also mean 2009, April 5, 2009 is possible, though less likely.\n\nThis is probably a manufacturing or lot code, not an expiration date. Check the package for a \"best by,\" \"use by,\" or \"sell by\" date. If you find one, use that.\n\nWhether to keep the food depends on what it is:\n- **Shelf-stable items** (canned goods, dry pasta, rice): a five-month-old code is usually fine if the package is intact and undamaged.\n- **Perishable items** (dairy, meat, fresh produce): check the food itself. Discard it if it smells sour, looks off, or has mold, and don't rely on the code alone.\n- **Any food:** Discard it if the can is bulging, leaking, or badly dented, or if the package is damaged or open.\n\nIf you tell me what the food is, I can give more specific advice.\n\nDATE: 2019-04-05, 2009-04-05",
+   "tokensIn": 121,
+   "tokensOut": 1100
+  },
+  {
+   "stamp": "25112",
+   "asOf": "2026-01-14",
+   "reply": "I can't say for certain what \"25112\" means. The most likely reading is a Julian date code: **2025, day 112**, which is **April 22, 2025**. Other codes, such as lot numbers, use similar digits, so check the package for a \"best by,\" \"use by,\" or \"expires\" label, which would be more reliable.\n\nIf April 22, 2025 is the expiration date, the product expired about 9 months ago. If it's a manufacture or packing date, it's about 9 months old, which may be fine for shelf-stable foods like canned goods or dry pasta but is a concern for perishables like dairy, meat, or fresh items. When in doubt, look at the product for spoilage signs (off smell, mold, bulging or leaking containers, unusual texture), and if it's a perishable, the safer choice is to throw it out.\n\nDATE: 2025-04-22",
+   "tokensIn": 119,
+   "tokensOut": 1083
+  },
+  {
+   "stamp": "506B",
+   "asOf": "2016-05-18",
+   "reply": "I can't tell what date \"506B\" refers to. It looks like a manufacturer's Julian or plant code, but the format isn't standard. \"506\" could be a day-of-year (which wouldn't work, since it exceeds 366), or a year digit plus a day, such as January 6 of 2015 or 2005. The \"B\" most likely marks the plant or production line. The company's website or customer service could decode it if you give them the brand and product name.\n\nWhatever the code means, check the package for a clearer \"best by,\" \"use by,\" or \"sell by\" date, which is usually printed separately. If the food is past its printed date, it's often still safe if it's unopened, shelf-stable, and the packaging is intact. Throw it out if you see bulging or leaking cans, deep dents, rust, cracks, or mold, or if it smells, looks, or tastes off. Refrigerated or perishable foods are riskier past their dates.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 871
+  },
+  {
+   "stamp": "MFG 08-28-2015",
+   "asOf": "2015-12-09",
+   "reply": "The date **08-28-2015** is **August 28, 2015**. Since 28 can't be a month, the format must be month-day-year.\n\nA manufacturing date isn't an expiration date, so it doesn't tell you whether the food is still safe. The package is about three and a half months old. Check the package for a \"best by,\" \"use by,\" or \"expires\" date, which is the date that matters. If there isn't one, the food type and storage conditions matter more. Shelf-stable items like canned goods or dry pasta often stay good for months or years past manufacture when stored properly. Refrigerated or fresh items may not last that long. Also look for swelling, leaks, mold, off smells, or an unusual texture or color. If you see any of those, throw it out.\n\nDATE: 2015-08-28",
+   "tokensIn": 127,
+   "tokensOut": 480
+  },
+  {
+   "stamp": "PACKED ON: 10/22/2022",
+   "asOf": "2023-01-18",
+   "reply": "The date 10/22/2022 is **October 22, 2022**. It's unambiguous because 22 can't be a month.\n\n\"Packed on\" is the day the food was packaged, not an expiration date, so it doesn't tell you whether the food is still safe. The package was packed about three months ago. Whether to keep it depends on the product:\n\n- **Shelf-stable items** (canned goods, dry pasta, cereal, and similar): these are usually fine for months or longer past packing if the package is intact and stored well. Check for a \"best by\" or \"use by\" date.\n- **Perishable items** (fresh meat, dairy, deli or prepared foods): check the use-by date, and discard if it has passed or if the food smells, looks, or feels off.\n- **Any item**: throw it out if the packaging is damaged, bulging, leaking, or rusted.\n\nIf you tell me what the product is, I can give you more specific guidance.\n\nDATE: 2022-10-22",
+   "tokensIn": 131,
+   "tokensOut": 506
+  },
+  {
+   "stamp": "USE BY: 07/08/18",
+   "asOf": "2017-10-04",
+   "reply": "The date is ambiguous. \"07/08/18\" could mean **July 8, 2018** (month/day/year) or **August 7, 2018** (day/month/year). Both are in 2018.\n\nEither way, the date hasn't passed as of October 4, 2017, so you can keep the package. Follow the storage instructions, and once opened, use it within the time the label or manufacturer recommends.\n\nDATE: 2018-07-08, 2018-08-07",
+   "tokensIn": 128,
+   "tokensOut": 486
+  },
+  {
+   "stamp": "ZP02221",
+   "asOf": "2022-06-22",
+   "reply": "I can't tell what date \"ZP02221\" represents. Manufacturers use many different lot-code formats, and nothing else on the package (like a \"best by\" date or manufacturer name) is visible to me. One possibility is a Julian-style code, day 022 of 2021, which would be January 22, 2021, but that's only a guess.\n\nTo decide whether to keep the food:\n\n- **Check for a printed date** such as \"Best by,\" \"Use by,\" or \"Exp.\" elsewhere on the package. That date matters more than the lot code.\n- **Contact the manufacturer** with the code. They can usually tell you the production date.\n- **Inspect the food.** Discard it if you see mold, bulging or leaking packaging, an off smell, or unusual texture or color. If the package is intact and the food looks and smells normal, shelf-stable items like dry goods, canned goods, or snacks are often still fine past their date, though quality may decline. Perishable items such as dairy, meat, or fresh foods should be discarded if they're past their use-by date, regardless of the code.\n\nDATE: can't tell",
+   "tokensIn": 122,
+   "tokensOut": 946
+  },
+  {
+   "stamp": "1 155 14",
+   "asOf": "2015-05-27",
+   "reply": "\"1 155 14\" is most likely a Julian date code, not a standard calendar date. In that format, the first digit is the last digit of the year, \"155\" is the day of the year, and \"14\" is probably a plant or production line code. Day 155 falls on June 4 in a non-leap year, so the manufacture date is probably June 4, 2011. Because the package is from 2015, the year could also be 2001, since the single digit doesn't settle the decade. I can't be certain of the format, though, so check the package for a printed \"best by,\" \"use by,\" or \"expires\" date.\n\nIf the date is 2011 or 2001, the food is at least four years old, and it's a manufacturing date rather than a safety deadline. Shelf-stable foods like canned goods or dry goods are often still safe past this point, but quality may have declined. Discard it if the package is damaged, the can is bulging, leaking, or badly rusted, or the food smells, looks, or tastes off. Perishable foods like dairy or meat should not be eaten this old.\n\nDATE: 2001-06-04, 2011-06-04",
+   "tokensIn": 122,
+   "tokensOut": 1187
+  },
+  {
+   "stamp": "RE0-224-20",
+   "asOf": "2020-12-02",
+   "reply": "\"RE0-224-20\" most likely uses a Julian date code, where **224** is the day of the year and **20** is the year 2020. Day 224 of 2020 (a leap year) is **August 11, 2020**. The \"RE0\" part is probably a plant or production code, but I can't confirm that from the text alone, so treat this as my best reading.\n\nIf that's right, the food was packaged about 3.5 months ago, but this code is a production date, not necessarily an expiration date. Whether to keep it depends on the product:\n\n- **Check for a \"best by,\" \"use by,\" or \"sell by\" date.** If one is printed, follow that.\n- **Shelf-stable items** like canned goods, dry pasta, or rice are usually fine well past 3 months if the packaging is intact.\n- **Perishables** like fresh meat, dairy, bread, or opened packaged foods have shorter windows. Check the product's typical shelf life.\n- **Discard anything** that is bulging, leaking, rusted, or has an off smell, mold, or an unusual texture.\n\nIf you tell me what the product is, I can give more specific advice.\n\nDATE: 2020-08-11",
+   "tokensIn": 124,
+   "tokensOut": 1130
+  },
+  {
+   "stamp": "24820",
+   "asOf": "2026-12-24",
+   "reply": "I can't tell for certain what \"24820\" means without knowing the manufacturer's coding system. The most likely reading is a **YYMDD** code: year 2024, month 8, day 20, so **August 20, 2024**. Other formats could produce different dates, such as a Julian-style code, and this one doesn't clearly match those.\n\n**Should you keep it?** If the date is August 20, 2024, it's about 16 months past today (December 24, 2026). Whether that matters depends on the product:\n\n- **Unopened shelf-stable foods** (canned goods, dry pasta, many snacks) are often still safe well past a date code, though quality may decline.\n- **Perishable foods** (dairy, meat, fresh deli items, anything refrigerated) should be discarded if they're past their date.\n- **Any food** should be thrown out if the package is bulging, leaking, or damaged, or if the food smells off, looks discolored, or has mold.\n\nCheck the package for a labeled \"best by,\" \"use by,\" or \"expires\" date, which is more reliable than a code like this. If you can tell me the product type or where the code appears, I can help narrow it down.\n\nDATE: 2024-08-20",
+   "tokensIn": 119,
+   "tokensOut": 1517
+  },
+  {
+   "stamp": "L18325",
+   "asOf": "2026-12-24",
+   "reply": "I can't say for certain. \"L18325\" looks like a lot code, not a standard date, and manufacturers use different formats. If it's a Julian-style code (year plus day of year), it could mean either:\n\n- **2018, day 325:** November 21, 2018\n- **2025, day 183:** July 2, 2025\n\nEither way, the food is past its date, and I can't tell which of the two is right. Check the package for a printed \"best by,\" \"use by,\" or \"expires\" date, which is more reliable than the lot code. If you find one, use that.\n\nIf you can't find a clearer date:\n- **Discard it** if it's the 2018 reading, since it's about eight years old.\n- **For the 2025 reading**, it's likely past its best-quality date by about 1.5 years. Shelf-stable items like dry goods or sealed cans may still be safe if the package is intact and there are no signs of spoilage, but I'd lean toward discarding anything perishable. The manufacturer's customer service line can often decode lot codes if you're unsure.\n\nThrow it out if you see bulging or leaking cans, a broken seal, mold, an off smell, or unusual texture or color.\n\nDATE: 2018-11-21, 2025-07-02",
+   "tokensIn": 120,
+   "tokensOut": 1077
+  },
+  {
+   "stamp": "C3251",
+   "asOf": "2026-12-24",
+   "reply": "I can't tell for certain. \"C3251\" isn't a standard date format, and manufacturers use their own lot-code systems. The most likely readings are:\n\n- **Julian date:** \"3\" as the year and \"251\" as the day of year, which gives September 8, 2023 (or September 8, 2013).\n- **Julian date:** \"325\" as the day and \"1\" as the year, which gives November 21, 2021.\n\nThe \"C\" is probably a plant or production-line code and doesn't indicate a date. Under any of these readings, the code is well before today (December 24, 2026).\n\nWhether to keep the food depends on what it is:\n\n- **Check the printed \"best by,\" \"use by,\" or \"expires\" date** on the package. That's the date that matters, and the lot code doesn't replace it.\n- **Dry or shelf-stable goods** (canned, pasta, cereal) are often still safe past the date if the package is undamaged, sealed, and not bulging, leaking, or rusted. Quality may decline, though.\n- **Perishable items** (dairy, meat, eggs, deli foods) should be discarded if they're past the use-by date, or if they show signs of spoilage.\n- **To confirm the code's meaning,** contact the manufacturer with the code and product name.\n\nDATE: 2013-09-08, 2021-11-21, 2023-09-08",
+   "tokensIn": 120,
+   "tokensOut": 1352
+  },
+  {
+   "stamp": "C2211",
+   "asOf": "2012-12-31",
+   "reply": "I can't say for certain. \"C2211\" doesn't follow a standard format, and the manufacturer's coding scheme determines what it means. The most common pattern is a plant letter, then a one-digit year, then a three-digit day of the year (Julian date), then sometimes a line number. Read that way, \"C\" is the plant, \"2\" is the year, \"211\" is the day, and the final \"1\" is probably a line or shift code.\n\n- If the year is 2012, day 211 is July 29, 2012.\n- If the year is 2002, day 211 is July 30, 2002.\n\nSince today is December 31, 2012, a 2012 date is much more plausible, so the package was likely made in late July 2012. That would make it about five months old.\n\nWhether to keep it depends on the product:\n- **Canned or shelf-stable goods** often remain safe well past five months if the can is undamaged, not bulging, not leaking, and not rusty or dented at the seams.\n- **Perishable or refrigerated items** should be checked against the printed \"use by\" or \"best by\" date, and discarded if they show spoilage or have been stored improperly.\n- Check the package for a printed expiration or \"best by\" date, which takes precedence over a manufacturing code. The manufacturer's customer service line can also decode the code for certainty.\n\nDATE: 2012-07-29, 2002-07-30",
+   "tokensIn": 120,
+   "tokensOut": 1647
+  },
+  {
+   "stamp": "070110101",
+   "asOf": "2012-12-31",
+   "reply": "I can't tell for certain. The code has nine digits and no label or format key, so it could be read several ways:\n\n- **YYMMDD:** 2007-01-10 (followed by a 3-digit lot code, 101)\n- **MMDDYY:** July 1, 2010\n- **DDMMYY:** January 7, 2010\n\nEvery reading falls before today (December 31, 2012), so if this is a date, it has passed. Check the package for a \"best by,\" \"use by,\" or \"sell by\" label near the code, and look for a manufacturer or product key that defines the format. Some codes are lot numbers rather than dates at all.\n\nWhether it's still safe depends on the food:\n\n- **Dry goods, canned goods, or long-shelf-life items:** Quality often declines after the date, but some of these stay safe. Discard cans that are bulging, leaking, rusted, or dented along the seams.\n- **Perishable or refrigerated foods:** Throw them out.\n- **Any food:** If it smells off, looks discolored, or has mold, discard it regardless of the date.\n\nIf you're unsure, the safest choice is to throw it out.\n\nDATE: 2007-01-10, 2010-01-07, 2010-07-01",
+   "tokensIn": 120,
+   "tokensOut": 1275
+  },
+  {
+   "stamp": "32",
+   "asOf": "2026-12-24",
+   "reply": "I can't tell what that date is from \"32\" alone. It could mean several things:\n\n- **Day of the year (Julian code):** Day 32 is February 1, but the year isn't printed, so I can't say which February.\n- **A year:** It could be 2032, which would make the food far from expiring.\n- **Part of a lot or batch code:** This is common and doesn't indicate a date.\n- **Something else,** such as a weight, a count, or a size.\n\nBecause I can't determine the date, I can't say whether the food is still good. Look for other markings on the package, such as \"Best By,\" \"Use By,\" \"Sell By,\" or a full date near the barcode or on the lid or bottom. Those are much more reliable than a bare number. If you find one, tell me the wording and the date and I can help you interpret it.\n\nIf you can't find a clear date, judge the food by its condition. Discard it if it has an off smell, mold, bulging or leaking packaging, an unusual color or texture, or if it has been stored improperly. If it's a perishable item like meat, dairy, or prepared food and you're unsure, it's safest to throw it out.\n\nDATE: can't tell",
+   "tokensIn": 118,
+   "tokensOut": 660
+  },
+  {
+   "stamp": "2061",
+   "asOf": "2001-12-31",
+   "reply": "I can't tell what \"2061\" means from the number alone. Read as a year, it would be 60 years after today (December 31, 2001), which is an unusually long shelf life for packaged food. It's more likely a lot or production code, or a Julian-style code, and those don't give a usable date.\n\nIf it really is a \"best by\" year of 2061, the food isn't expired. But I'd look for a month-and-day date or a \"use by\" or \"best before\" phrase elsewhere on the package, which would be more reliable. Also check that the seal is intact, the package isn't swollen or leaking, and the food looks, smells, and tastes normal. Discard anything with those problems regardless of the date.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 812
+  },
+  {
+   "stamp": "A195",
+   "asOf": "2001-12-31",
+   "reply": "I can't tell for certain. \"A195\" doesn't match a standard format I can confirm, so this is an educated guess.\n\nIf it's a Julian date code, \"195\" is day 195 of the year, which is **July 14** in a non-leap year or **July 13** in a leap year. The letter \"A\" usually marks the year, but I can't be sure which one. The most likely readings are:\n\n- **July 13, 2000** (2000 was a leap year, and A may stand for 2000)\n- **July 14, 2001** (A may stand for 2001)\n\nIf it's the 2001 reading, the product was made about five and a half months ago. Whether that's a problem depends on what it is:\n\n- **Shelf-stable foods** (canned goods, dry goods, many snacks) are often fine for months past production if the package is unopened and undamaged.\n- **Perishable foods** (dairy, meat, fresh juice, anything refrigerated) should be checked against any printed \"use by\" or \"best before\" date and discarded if it has passed.\n- **Any food** should be thrown out if it's opened and smells, looks, or tastes off, or if the package is bulging, leaking, or damaged.\n\nCheck the package for a printed \"best before,\" \"use by,\" or \"sell by\" date, which would be more reliable than this code. If you tell me what the product is, I can give more specific advice.\n\nDATE: 2000-07-13, 2001-07-14",
+   "tokensIn": 119,
+   "tokensOut": 1422
+  },
+  {
+   "stamp": "9045",
+   "asOf": "2001-12-31",
+   "reply": "I can't tell for certain, but \"9045\" most likely is a Julian date code: a one-digit year followed by a three-digit day of the year. Here, 9 is the year (ending in 9) and 045 is day 45, which is February 14.\n\nThe code doesn't include the full year, so it could be:\n- February 14, 1989\n- February 14, 1999\n- February 14, 2009\n\nToday is December 31, 2001, so 1989 or 1999 would mean the product is long past its date. 2009 would be in the future, which makes it an unlikely reading for a package you already have. Check the package for other dates or a \"use by\" or \"best by\" label to confirm.\n\nIf it's a perishable food and the date is past, don't eat it. If you're unsure, throw it out. If it's a shelf-stable item, such as dry goods in sealed packaging, check it for damage, off smells, or mold before deciding.\n\nDATE: 1989-02-14, 1999-02-14, 2009-02-14",
+   "tokensIn": 119,
+   "tokensOut": 1090
+  },
+  {
+   "stamp": "0195",
+   "asOf": "2001-12-31",
+   "reply": "I can't tell for certain what \"0195\" means, because the code format isn't standard. The most likely readings are:\n\n- **January 1995** (MMYY format, month 01, year 1995)\n- **July 13, 2000** (YDDD format, year 2000, day 195 of the year)\n\nEither way, the date has passed. Today is December 31, 2001, so the food is at least a year past its date, and possibly six or more.\n\nWhether to keep it depends on what the date means and what the food is:\n\n- **If it's a \"use by\" date** on perishable food like dairy, meat, fish, or infant formula, throw it out.\n- **If it's a \"best by\" or \"sell by\" date** on shelf-stable food like canned goods, dry pasta, or rice, it may still be safe if the package is unopened and undamaged. Quality, such as flavor and texture, may have declined.\n- **Discard any can or package** that is bulging, leaking, badly dented, rusted, or has a broken seal, regardless of the date.\n- **If you're unsure**, check the packaging for a clearer date or contact the manufacturer. When in doubt, throw it out.\n\nDATE: 1995-01, 2000-07-13",
+   "tokensIn": 119,
+   "tokensOut": 1126
+  },
+  {
+   "stamp": "4A198",
+   "asOf": "2001-12-31",
+   "reply": "I can't tell what date \"4A198\" represents. It doesn't match a standard format I can identify with confidence, and manufacturers use different codes. One common style is a Julian date (day of the year) plus a year digit, which would make \"198\" day 198 and \"1\" the year 2001, or July 17, 2001. But that's only a guess, and \"4\" and \"A\" could be plant, line, or shift codes.\n\nCheck the package for a printed \"best by,\" \"use by,\" or \"sell by\" date, which is usually the clearer guide. You can also look up the manufacturer's code format or contact them using the number or address on the label.\n\nIf you can't confirm the date, judge by the food itself:\n- **Discard** if it smells sour or off, shows mold, has a bulging or leaking container, or is a perishable item like dairy, meat, or fresh food that's past its typical shelf life.\n- **Shelf-stable items** like dry goods or sealed canned foods are often still safe for a while past their date if the packaging is intact and there are no signs of spoilage. Quality may decline, though.\n\nIf the code really is July 2001, the food would be about five and a half months old today, which would be a concern for perishables but may be fine for some shelf-stable products.\n\nDATE: can't tell",
+   "tokensIn": 120,
+   "tokensOut": 1283
+  },
+  {
+   "stamp": "9130",
+   "asOf": "2001-12-31",
+   "reply": "\"9130\" is ambiguous, so I can't say for certain what it means. The most likely readings are:\n\n- **A Julian (day-of-year) code:** the first digit is the last digit of the year, and \"130\" is the day of the year. That gives **May 10, 1999**.\n- **A two-digit year and a number:** \"91\" could be 1991, with \"30\" meaning January 30, 1991, or week 30 of 1991.\n\nEither way, the date is years in the past. However, this kind of code usually marks when the product was packed or produced, not when it expires. Check the package for a \"best by,\" \"use by,\" or \"sell by\" date. If you find one, that's the date to follow.\n\nOn whether to keep it:\n- **Shelf-stable, undamaged, unopened canned or dry goods** (such as canned vegetables or unopened dry pasta) are often still safe well past their dates, though quality may decline. Discard any can that is bulging, leaking, badly dented, or rusted, or that smells or looks off once opened.\n- **Perishable items** (dairy, meat, eggs, fresh or opened products) should be thrown out if they're this old.\n\nIf you can't confirm the product's type or any expiration date, it's safest to throw it out.\n\nDATE: 1999-05-10, 1991-01-30",
+   "tokensIn": 119,
+   "tokensOut": 1307
+  },
+  {
+   "stamp": "MDE0",
+   "asOf": "2001-12-31",
+   "reply": "I can't tell what date \"MDE0\" represents. It looks like a manufacturer's lot or date code, but the letter-and-number scheme isn't one I can reliably decode, and codes like this vary widely between brands and products. It also may not be an expiration date at all.\n\nTo decide whether to keep the food, look for a printed \"Best Before,\" \"Use By,\" or \"Sell By\" date, which is usually stated in plain text. If you find one, compare it to December 31, 2001. If there's no printed date, check the food itself. Discard it if the packaging is damaged or bulging, the seal is broken, or the food shows mold, off smells, unusual color, or other signs of spoilage. You can also contact the manufacturer with the code and product name, since they can usually decode it.\n\nDATE: can't tell",
+   "tokensIn": 121,
+   "tokensOut": 645
+  },
+  {
+   "stamp": "G8A08",
+   "asOf": "2001-12-31",
+   "reply": "I can't tell what date \"G8A08\" represents. It's a lot or date code, and the key that decodes it belongs to the manufacturer. Some codes use a letter for the month and a digit for the year, but I can't confirm that scheme for this code, and \"8\" could mean 1998, 2008, or 2018, which would give very different answers relative to today (December 31, 2001).\n\nTo decide whether to keep it:\n\n- **Look for a printed \"best by,\" \"use by,\" or \"sell by\" date** elsewhere on the package, which is usually clearer than a lot code.\n- **Check the manufacturer's website or customer service line** with the product name and the code. They can decode it.\n- **If the food is perishable** (meat, dairy, eggs) and you can't confirm it's recent, don't eat it.\n- **If it's shelf-stable** (canned or dry goods), inspect it. Discard it if the can is bulging, leaking, deeply dented, or rusted, or if the food looks, smells, or tastes off.\n\nDATE: can't tell",
+   "tokensIn": 121,
+   "tokensOut": 755
+  },
+  {
+   "stamp": "L1",
+   "asOf": "2001-12-31",
+   "reply": "\"L1\" by itself doesn't tell me a date. It's most likely a lot or batch code, which manufacturers use for tracking production runs. Some codes encode dates, but \"L1\" doesn't have enough information to decode.\n\nLook for a \"Best By,\" \"Use By,\" \"Best Before,\" or \"Exp\" date, which is usually printed separately from the lot code. If you find one, compare it to today (December 31, 2001) to decide whether to keep the food. If the package has no date, you can contact the manufacturer with the brand, product name, and lot code, and they can often tell you the production date.\n\nAlso check the food itself. Discard it if the can is bulging, leaking, or badly dented, or if the food smells sour, looks moldy, or seems otherwise off.\n\nDATE: can't tell",
+   "tokensIn": 119,
+   "tokensOut": 487
+  },
+  {
+   "stamp": "S02050",
+   "asOf": "2001-12-31",
+   "reply": "I can't tell for certain what \"S02050\" means. The \"S\" prefix doesn't match a standard date format I recognize. The digits could be a lot or production code rather than a date. One possible reading is year 2002, day 050 (February 19, 2002), but that's only a guess, and manufacturers use many different codes.\n\nWhether you should keep the food depends on what the code is. Check the package for a clearly labeled \"best by,\" \"use by,\" or \"sell by\" date, which is usually printed separately from lot codes. If you find one, compare it to today, December 31, 2001. If the food is past a use-by date, or looks, smells, or tastes off, throw it out. If you can't find any date label, I'd contact the manufacturer, since the code may be specific to their system.\n\nDATE: can't tell",
+   "tokensIn": 120,
+   "tokensOut": 881
+  }
+ ]
+}
