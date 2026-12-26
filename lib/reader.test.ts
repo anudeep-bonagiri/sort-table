@@ -30,8 +30,11 @@ test("one different character is a disagreement and gives no stamp", () => {
   assert.equal(d.reads.length, 2);
 });
 
-test("the same digits with and without BEST BY do not agree", () => {
-  assert.equal(compare(r("BEST BY 12/22/2026"), r("12/22/2026"), TODAY).agreed, false);
+test("a look that missed the words BEST BY still agrees on the date, and the words are kept", () => {
+  // a date with no words is handled like a best by date, so both looks lead to the same answer
+  for (const d of [compare(r("BEST BY 12/22/2026"), r("12/22/2026"), TODAY), compare(r("12/22/2026"), r("BEST BY 12/22/2026"), TODAY)]) assert.deepEqual([d.agreed, d.stamp], [true, "BEST BY 12/22/2026"]);
+  // any other words change the rules, so those are a disagreement
+  for (const s of ["USE BY 12/22/2026", "SELL BY 12/22/2026", "PACKED 12/22/2026"]) assert.equal(compare(r(s), r("12/22/2026"), TODAY).agreed, false, s);
 });
 
 test("a hidden character, an unreadable stamp or an empty one never agrees", () => {

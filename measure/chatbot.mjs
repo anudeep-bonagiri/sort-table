@@ -3,6 +3,7 @@
 //   node --env-file=.env.local measure/chatbot.mjs gemini-3.6-flash     one try per code, saves every reply
 //   node --env-file=.env.local measure/chatbot.mjs claude-haiku-5-5
 //   node measure/chatbot.mjs --score                                   scores the saved replies again. No key, no calls
+//   ... --fresh                                                        the same, on the 120 codes of December 26 in codes-fresh.json
 //   ... --try "4193" 2026-12-24                                        one question that is not in the test, to check the wiring
 import { existsSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
@@ -80,22 +81,28 @@ export function score(dates, unsure, row) {
 const KEYS = ["right", "right, with more than one date", "right by the digits, source is a day off", "asks a person", "wrong"];
 const count = (rows) => Object.fromEntries([["codes", rows.length], ...KEYS.map((k) => [k, rows.filter((r) => r.result === k).length])]);
 
-const codes = JSON.parse(await readFile(path.join(here, "codes.json"), "utf8"));
-const file = (m) => path.join(here, `chatbot-${m}.json`);
 const args = process.argv.slice(2);
+const fresh = args.includes("--fresh") ? "-fresh" : "";
+const codes = args.includes("--try") ? [] : JSON.parse(await readFile(path.join(here, `codes${fresh}.json`), "utf8"));
+const file = (m) => path.join(here, `chatbot${fresh}-${m}.json`);
 
 if (args.includes("--score")) {
-  const { decodeStamp } = await import("../lib/decode.ts");
-  const table = { ours: codes.map((c) => ({ ...c, result: score(decodeStamp(c.stamp, c.asOf).candidates.map((x) => x.iso), false, c) })) };
+  // The 136 were scored with the rules of December 24, and those stay the ones behind that result. The fresh codes are scored with both.
+  const before = (await import("./decode-dec24.ts")).decodeStamp, now = (await import("../lib/decode.ts")).decodeStamp;
+  const ours = (decode) => codes.map((c) => { const dates = decode(c.stamp, c.asOf).candidates.map((x) => x.iso); return { ...c, dates, result: score(dates, false, c) }; });
+  const table = fresh ? { now: ours(now), before: ours(before) } : { ours: ours(before) };
   for (const m of MODELS) {
     if (!existsSync(file(m))) continue;
     const saved = JSON.parse(await readFile(file(m), "utf8"));
     table[m] = codes.map((c, i) => { const a = datesIn(saved.rows[i].reply); return { ...c, dates: a.dates, result: score(a.dates, a.unsure, c) }; });
   }
-  const out = Object.fromEntries(Object.entries(table).map(([k, rows]) => [k, { all: count(rows), keptBack: count(rows.filter((r) => r.half === "held out")) }]));
+  const groups = (rows) => fresh
+    ? { all: count(rows), says: count(rows.filter((r) => r.group === "says")), noYear: count(rows.filter((r) => r.group === "no year")), lot: count(rows.filter((r) => r.group === "lot number")) }
+    : { all: count(rows), keptBack: count(rows.filter((r) => r.half === "held out")) };
+  const out = Object.fromEntries(Object.entries(table).map(([k, rows]) => [k, groups(rows)]));
   console.log(JSON.stringify(out, null, 1));
-  if (args.includes("--write")) await writeFile(path.join(here, "versus.json"), JSON.stringify(out, null, 1) + "\n");
-  if (args.includes("--wrong")) for (const m of MODELS) for (const r of (table[m] ?? []).filter((r) => r.result === "wrong")) console.log(`${m.padEnd(18)} ${r.stamp.padEnd(28)} means ${r.truth.padEnd(11)} said ${r.dates.join(" or ")}`);
+  if (args.includes("--write")) await writeFile(path.join(here, `versus${fresh}.json`), JSON.stringify(fresh ? { ...out, rows: codes.map((c, i) => ({ maker: c.maker, stamp: c.stamp, truth: c.truth, asOf: c.asOf, group: c.group, says: c.says, url: c.url, ...Object.fromEntries(Object.entries(table).map(([k, rows]) => [k, { dates: rows[i].dates, result: rows[i].result }])) })) } : out, null, 1) + "\n");
+  if (args.includes("--wrong")) for (const m of Object.keys(table)) for (const r of (table[m] ?? []).filter((r) => r.result === "wrong")) console.log(`${m.padEnd(18)} ${r.stamp.padEnd(28)} means ${r.truth.padEnd(11)} said ${r.dates.join(" or ")}`);
 } else {
   const model = args.find((a) => MODELS.includes(a));
   if (!model) throw new Error(`Name a model: ${MODELS.join(" or ")}`);

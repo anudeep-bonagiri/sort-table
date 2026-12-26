@@ -6,7 +6,7 @@ import path from "node:path";
 import { ROOT, base, fail, pass, browser } from "./_lib.mjs";
 
 const read = async (f) => JSON.parse(await readFile(path.join(ROOT, "measure", f), "utf8"));
-const { decodeStamp } = await import("../lib/decode.ts");
+const { decodeStamp } = await import("../measure/decode-dec24.ts"); // the rules this result was made with
 const [codes, rec, photos] = [await read("codes.json"), await read("results.json"), await read("real-photos.json")];
 
 if (rec.rows.length !== codes.length) fail(`${codes.length} rows in results.json`, `${rec.rows.length}`);

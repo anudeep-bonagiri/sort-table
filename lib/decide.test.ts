@@ -126,6 +126,15 @@ test("bare 6 or 8 digits with no words may be a lot number", () => {
   assert.match(run("123127", "can-low-acid").why, /lot number/);
   assert.deepEqual(decodeStamp("123127", TODAY).candidates, []); // so no date is shown for it either
 });
+test("digits that may be a lot number are KEEP only after someone looks, and the reason says so", () => {
+  for (const s of ["061525", "061525-50029", "20250615", "L25127", "LOT 25127", "LOT 061525", "B25127C1", "070125101"]) {
+    const v = run(s, "can-low-acid");
+    assert.deepEqual([v.call, v.first], [null, "look"], s);
+    assert.equal(run(s, "can-low-acid", { look: "yes" }).call, "ASK", s);
+  }
+  assert.match(run("061525", "can-low-acid", { look: "no" }).caveat, /lot number/);
+  assert.match(run("5193KT70", "can-low-acid", { look: "no" }).caveat, /2015 can has the same code/);
+});
 test("a date further ahead than the food is ever dated is ASK", () => {
   assert.equal(run("BEST BY 12/22/2035", "can-low-acid").call, "ASK");
   assert.equal(run("BEST BY 01/13/2029", "milk").call, "ASK");
@@ -138,13 +147,15 @@ test("a lot code is not used when a date on the same pack could not be read", ()
   for (const lines of [["BEST BY MAR 24", "5193"], ["MAR 24", "5193"], ["03/24", "5193"], ["BEST BY 03/24", "5193"]]) {
     assert.equal(decodeStamp(pickStamp(lines, TODAY), TODAY).candidates.length, 0, lines.join(" / "));
   }
-  // a bare code is weak evidence, so any other line with digits in it stops it
+  // a bare code is weak evidence, so any other line with digits in it stops it. If a date comes out, it is the printed one, not the code
   for (const lines of [["B.B. 15MAR19", "5193"], ["BB031519", "5193"], ["2019 03 15", "5193"], ["031519", "5193"], ["FRESH UNTIL MAR", "15", "5193"], ["L7338B2", "5193"]]) {
-    assert.equal(decodeStamp(pickStamp(lines, TODAY), TODAY).candidates.length, 0, lines.join(" / "));
+    const dates = decodeStamp(pickStamp(lines, TODAY), TODAY).candidates.map((c) => c.iso);
+    assert.ok(dates.every((d) => d === "2019-03-15"), `${lines.join(" / ")} gave ${dates}`);
   }
   // a full date is stopped by anything that could be another date
   for (const lines of [["BB031519", "12/22/2027"], ["2019 03 15", "12/22/2027"], ["031519", "12/22/2027"], ["B.B. 15MAR19", "12/22/2027"]]) {
-    assert.equal(decodeStamp(pickStamp(lines, TODAY), TODAY).candidates.length, 0, lines.join(" / "));
+    const dates = decodeStamp(pickStamp(lines, TODAY), TODAY).candidates.map((c) => c.iso);
+    assert.ok(dates.every((d) => d === "2019-03-15"), `${lines.join(" / ")} gave ${dates}`);
   }
   // but not by a clock time or a lot code that cannot be one
   assert.equal(pickStamp(["5193", "10:22"], TODAY), "5193");

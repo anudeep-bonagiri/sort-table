@@ -1,5 +1,5 @@
 // Two looks at one photo, compared by plain code. The page uses this too, to replay a recorded run.
-import { decodeStamp } from "./decode.ts";
+import { decodeStamp, type Decoded } from "./decode.ts";
 import { UNREADABLE } from "./stamp.ts";
 
 export interface Read {
@@ -19,17 +19,20 @@ export interface DoubleRead {
 // Case, spacing, colons and commas do not count. Every other character does.
 export const norm = (s: string) => s.toUpperCase().replace(/[:,]/g, " ").replace(/\s+/g, " ").trim();
 
+// A date with no words is handled like a best by date, so one look that missed the words "best by" still says the same thing.
+const kind = (d: Decoded) => (d.kind === "unlabelled" ? "best_by" : d.kind);
+
 /** Two looks agree when they give the same text, or two texts that decode to the same kind of date and the same dates. */
 export function compare(a: Read, b: Read, today: string): DoubleRead {
   const [sa, sb] = [norm(a.stamp), norm(b.stamp)];
   const real = sa !== "" && sb !== "" && sa !== UNREADABLE && sb !== UNREADABLE;
   const [da, db] = [decodeStamp(a.stamp, today), decodeStamp(b.stamp, today)];
-  const sameDates = da.candidates.length > 0 && da.kind === db.kind && da.candidates.map((c) => c.iso).join() === db.candidates.map((c) => c.iso).join();
+  const sameDates = da.candidates.length > 0 && kind(da) === kind(db) && da.candidates.map((c) => c.iso).join() === db.candidates.map((c) => c.iso).join();
   const agreed = real && (sa === sb || sameDates);
   return {
     reads: [a, b],
     agreed,
-    stamp: agreed ? a.stamp.trim() : null,
+    stamp: agreed ? (da.kind === "unlabelled" ? b : a).stamp.trim() : null, // the look that has the words, if one does
     food: agreed ? a.food.trim() || b.food.trim() || null : null,
     row: agreed && a.row === b.row ? a.row : null,
   };

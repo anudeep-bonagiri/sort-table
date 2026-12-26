@@ -12,10 +12,10 @@ The words next to the date set the type. Matching ignores case.
 
 | Words on the label | Type |
 | --- | --- |
-| BEST BY, BEST BEFORE, BEST IF USED BY, BEST IF USED BEFORE, BB, BBE | best by |
-| USE BY, EXP, EXPIRES, EXPIRY, DO NOT USE AFTER | use by |
-| SELL BY | sell by |
-| PACKED ON, PACKED, PACK DATE, PKD, MFG, MFD | pack date |
+| BEST BY, BEST BEFORE, BEST IF USED BY, BEST IF USED BEFORE, BEST BUY, BB, B.B., BBE | best by |
+| USE BY, USE OR FREEZE BY, USE THRU, EXP, EXPIRES, EXPIRY, EXPIRATION, DO NOT USE AFTER | use by |
+| SELL BY, SELL OR FREEZE BY, SELL THRU | sell by |
+| PACKED ON, PACKED, PACKAGED, PACK DATE, PKG, PKD, MFG, MFD, MANUFACTURED, MADE ON, CANNED ON, PRODUCED, PRODUCTION DATE, LOT, BATCH | pack date |
 | any of the above followed by DATE | the same type |
 | no words, full date | unlabelled, handled like best by |
 | no words, 4 or 5 digits | pack code (day of year) |
@@ -30,7 +30,11 @@ The words next to the date set the type. Matching ignores case.
 - `A MON B` with two 2 digit numbers: day A in year 20B, and year 20A day B, when each is a real date.
 - 6 digits after words such as BEST BY: MMDDYY, DDMMYY and YYMMDD, each kept when it is a real date.
 - 8 digits after words: YYYYMMDD, MMDDYYYY and DDMMYYYY, each kept when it is a real date.
-- 6 or 8 digits with no words may be a lot number, so they give no date.
+- 6 or 8 digits with no words may be a lot number. Section 4 says when they are read as a date.
+- `YYYY MON DD`: one meaning. After words, `MM DD YYYY` and `MM DD YY` with spaces are read like the same date with slashes, and `MM YYYY` like `MM/YYYY`.
+- Canada's two letter months (JA, FE, MR, AL, MA, JN, JL, AU, SE, OC, NO, DE) are read like the month names. The Canadian Food Inspection Agency publishes them.
+- `MONDDYY` with no spaces, such as `OCT1927`: one meaning. `OCT2027` is read as the month and the year.
+- A date is also found inside a longer line, such as `BEST BY 05/12/2027 L2 14:33 LOT 25127`. It has to come right after its words, and nothing else on the line may look like a date. With a pack date and a best by date on one line, the best by date counts. Two best by or use by dates give no date.
 - A 2 digit year YY means 20YY.
 - A full date is kept when its year is within 10 years of today, before or after. A reading that is 11 to 16 years old is kept apart as an old reading (section 5). If it is the only reading, it is the date.
 - `MON DD YY` is read only as month, day, year. No maker in the test prints another order.
@@ -52,9 +56,31 @@ A bare number of 4 or 5 digits is read as a pack code.
 - Some makers order the digits another way. The ones in the test are in `lib/orders.ts`: Bush Brothers (month, day, year, from a list from about 2001, so it may be out of date), Napoleon, Yerba Prima, Twin City Foods and Deli Star. The digits cannot show which order was used. Only the brand can.
 - Example: `4193` read on 2026-12-23 is day 193 of 2024, which is July 11, 2024. The other reading, day 419, is not valid.
 
-## 4. Unknown formats
+## 4. Codes with more on them than a date
 
-A clock time next to a code (`4193 23:16`) is left out first. Anything else returns no dates. That includes maker codes with letters such as `A70319R 23:16`, an empty stamp and the word UNREADABLE.
+`lib/formats.ts` holds these. Each one was printed by a maker in a public notice or list, linked in the file. A rule gives every date the digits could be, not the likeliest one.
+
+| Shape | Example | Who printed it |
+| --- | --- | --- |
+| 5 digits, year and day of the year, with a plant, a line or the word LOT around them | `B25127` | Peak Cocktails, FDA H-0203-2025 |
+| the same with the shift first, day and one year digit | `11002A` | Cucina Fresca, FDA F-2359-2012 |
+| a letter, then month, day and one year digit | `S02050` | Stagg Chili, in the canners' list |
+| 4 digits, year digit and day of the year, or the day first, with a plant after them | `3269KT70` | Pringles, FDA F-1476-2014. Harry & David, FDA F-0561-2013 |
+| a letter and 4 digits: a plant with year digit and day, or a month letter with day and year | `K5069C1`, `C2211` | Hawaiian Host, FDA F-0811-2025. Vietti, in Second Harvest's guide |
+| month letter, year digit, plant letter, day | `G8A08` | Progresso and Green Giant, in the canners' list |
+| 6 digits as month, day, year or year, month, day, alone or with a batch | `030122-50029` | Cascade International, FDA F-0984-2023. CV East, FDA F-0481-2017 |
+| 8 digits as a date | `20231114` | Naturz Organics, FDA F-1124-2024 |
+| 6 digits as month, day, year and a 3 digit batch | `070110101` | Second Harvest's guide |
+| month name run together with day, year and a plant or line | `420AUG071703` | J R Simplot, FDA F-3577-2017 |
+| a line, the day of the year and the year, with spaces | `1 155 14` | Waymouth Farms, FDA F-2314-2015 |
+
+- Nothing in the future and nothing over ten years old. A month name with a date still ahead can only be a date to use it by, so that one is kept.
+- With one digit for the year and letters around it, one of the dates has to be from the last 3 years, the longest limit on the chart. Otherwise any lot number would fit.
+- 6 digits with a letter behind them are read only when they fit month, day, year. Lot number `181121U` fits year first and was made in 2023.
+- 4 digits after the word LOT give no date. They are too often a count.
+- They are all codes, so a KEEP asks for a look at the pack first (section 5).
+
+Everything else returns no dates: `A70319R 23:16`, 7 or 10 digits in a row, a day of the year with no year, 4 digits with a dash and a number, an empty stamp and the word UNREADABLE. A clock time next to a code (`4193 23:16`) is left out first.
 
 ## 5. Verdict
 
@@ -101,11 +127,11 @@ An item counts toward "kept past its printed date" only when it has a printed da
 
 ## Not handled yet
 
-- Maker specific codes with letters for months or plants.
-- `BEST USED BY` with no IF, `B.B.` with dots, and dates such as `2013 June 12`. These turned up in the held out codes, so they were left alone to keep that test honest.
+- Most codes only one maker uses, such as letters for the day or the year.
+- `BEST USED BY`, `ENJOY BY` and other words not in section 1. A date after them counts as a date with no words, which is handled like best by. Next to a second date they stop the read.
 - Bare 4 digits meant as MMYY or MMDD, and maker orders nobody has published. They are read as day-of-year codes. A plain lot number can look like one too.
 - Orders with the day before the month after a year, such as YYYY/DD/MM. No maker in the test uses one.
 
 ## How it is measured
 
-`measure/codes.json` holds published codes with what the source says each one means. `node measure/run.mjs` scores the decoder on them twice: as of the day each source was published, and as if every one were found today. The results are in docs/PROOF.md and on the page /how-often-wrong.
+`measure/codes.json` holds published codes with what the source says each one means. `node measure/run.mjs` scores the decoder on them twice: as of the day each source was published, and as if every one were found today. That result was made with the rules of December 24, kept in `measure/decode-dec24.ts`. `measure/codes-fresh.json` holds 120 more, collected on December 26 and used once, to test the rules in section 4. The results are in docs/PROOF.md and on the page /how-often-wrong.

@@ -4,7 +4,7 @@
 import { decodeStamp } from "./decode.ts";
 
 export const UNREADABLE = "UNREADABLE";
-const ONLY_WORDS = /^[A-Z .:]*\b(BEST|BY|BEFORE|USED?|SELL|EXP|EXPIRES|EXPIRY|DATE|PACKED|ON|BB|BBE|MFG|MFD|PKD)\b[ .:]*$/;
+const ONLY_WORDS = /^[A-Z .:]*\b(BEST|BY|BUY|IF|OR|FREEZE|THRU|THROUGH|BEFORE|USED?|SELL|EXP|EXPIRES|EXPIRY|DATE|PACKED|ON|BB|BBE|PKG|MFG|MFD|PKD)\b[ .:]*$/;
 const WORDS = /\b(BEST|USE|SELL|EXP|EXPIRES|EXPIRY|BB|BBE)\b/;
 const MONTH = /(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)[A-Z]*(?![A-Z])/;
 const PATTERN = /\d{1,4}[-/.]\d{1,2}[-/.]\d{2,4}|\b\d{1,2}\/\d{2,4}\b|\b20\d\d\b/;
@@ -22,7 +22,7 @@ function couldBeDate(line: string, today: string): boolean {
  * A best by, use by or sell by date wins over codes with no words. When lines cannot be told apart they come back joined, which the decoder refuses.
  */
 export function pickStamp(lines: string[], today: string): string {
-  const clean = lines.map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean);
+  const clean = lines.map((l) => l.replace(/\bB\. ?B\./gi, "BB ").replace(/\s+/g, " ").trim()).filter(Boolean);
   if (!clean.length || clean.some((l) => l.includes("?") || l.toUpperCase() === UNREADABLE)) return UNREADABLE;
   const joined: string[] = [];
   for (const l of clean) {
@@ -36,7 +36,9 @@ export function pickStamp(lines: string[], today: string): string {
   const stop = joined.join(" ");
   if (unread.some((l) => couldBeDate(l, today))) return stop;
   const named = read.filter((x) => x.d.kind === "best_by" || x.d.kind === "use_by" || x.d.kind === "sell_by");
-  const pool = named.length ? named : read;
+  // "B.B. 15MAR19" or "ENJOY BY 03/15/19": words this code does not know, in front of a date. That could be the date that counts.
+  const unknownWords = read.some((x) => x.d.kind === "unlabelled" && /^[^\d]*[A-Z]/.test(x.text.toUpperCase().replace(MONTH, "")));
+  const pool = named.length && !unknownWords ? named : read;
   const meanings = new Set(pool.map((x) => `${x.d.kind} ${x.d.candidates.map((c) => c.iso)}`));
   if (meanings.size !== 1) return stop;
   // A bare code is weak evidence: three more digits anywhere else, clock times aside, are enough to stop it.

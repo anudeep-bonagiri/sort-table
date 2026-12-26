@@ -1,17 +1,16 @@
-// How often is the date decoder wrong? Runs lib/decode.ts on published maker codes and compares with what the source says each code means.
+// How often is the date decoder wrong? Runs it on published maker codes and compares with what the source says each code means.
 // The codes are in measure/codes.json: FDA recall filings where the company explains its own code, and maker or extension pages.
 // Test 1 reads each code as if it were the day its source was published, because a code from 2014 read today looks like one from 2024.
 // Test 2 reads every code as if it were found today on canned corn, the longest limit on the chart, and counts what the page would answer.
 // The split into "practice" and "held out" is a hash of the maker's name.
 //   node measure/run.mjs practice          one line per practice code, for fixing the decoder
 //   node measure/run.mjs --write           both halves, writes measure/results.json
-//   DECODER=/path/to/old/decode.ts node measure/run.mjs    test 1 for another version of the decoder
+//   NOW=1 node measure/run.mjs             the same codes with today's rules. The recorded result is the rules of December 24, in decode-dec24.ts
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { pathToFileURL } from "node:url";
 
 const here = import.meta.dirname;
-const { decodeStamp } = await import(pathToFileURL(path.resolve(process.env.DECODER ?? path.join(here, "../lib/decode.ts"))).href);
+const { decodeStamp } = await import(process.env.NOW ? "../lib/decode.ts" : "./decode-dec24.ts");
 const { decide } = await import("../lib/decide.ts");
 const { addLimit } = await import("../lib/verdict.ts");
 const { CHARTS } = await import("../lib/charts.ts");

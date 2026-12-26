@@ -258,3 +258,36 @@ So the bar set before the run is met, and the picture is made. What it does not 
 ## 2026-12-25: a second reading of the 20 package photos
 
 Another AI reader copied all 20 stamps without seeing the first list, then the two were compared. No date changed. One stamp was corrected: 14.jpg shows "11.04.G1.", not "11.04.21." (the 2 is damaged). Scored again with `node measure/photos.mjs measure/real-photos --recount`: still 9 right, 11 to the lead, 0 wrong. No person has checked the list yet.
+
+## 2026-12-26 Fewer trips to the lead, and photos of US packs: written before the run
+
+This part, the new rules and the 120 fresh codes were committed together, before any fresh code was read by the new rules and before any photo was read.
+
+**Why.** On the 136 codes 67 went to a person, and none of the 20 photos had a day-of-year code. Both are fair complaints.
+
+**The new rules** are in `lib/formats.ts`. They came from the 49 codes in the practice half, plus 74 more codes from a second set of recall notices, in `measure/codes-practice-more.json` (makers picked by a hash of the name, none of them in the test below). Each rule links the maker or public list that prints the format. On the practice half they send 13 to the lead where the old rules sent 25, with the same 2 wrong. On the 74, where many are plain lot numbers, it is 57 against 67, with 1 wrong both times. That is what they were tuned on, so it proves nothing yet. The rules can only add dates to codes that used to go to the lead. 200,000 made-up stamps gave no case where an old answer changed.
+
+**Test 1: 120 fresh codes** in `measure/codes-fresh.json`, from 97 names in FDA recall filings (openFDA, file of 2026-12-25). No maker is one of the 113 in the first test. A second AI reader that had not seen the rules went through 241 filings and took every code whose date the filing states. The one who wrote the rules did not open the list. The codes fall in three groups:
+
+- 76 where the filing says what the code means, or that it is a date
+- 16 that give the day of the year and no year. The year in the answer key comes from the recall date
+- 28 lot numbers with a packing date beside them that is not in the number. The right answer is to ask, and any other date is wrong
+
+The rules of December 24 and the new ones read the same 120, each as of the day the filing was published, and Gemini Flash and Claude Haiku get the same question as before, one try each. The scoring is the function used for the 136.
+
+**The new rules go live only if both of these hold:**
+
+1. At least 12 fewer of the 120 go to the lead than with the old rules.
+2. The new rules add at most 1 wrong date to what the old rules give on the same 120.
+
+If not, the old rules stay live and this page says so.
+
+**Test 2: photos in FDA recall notices.** Companies send FDA photos of the recalled packs, and the notice says in words which dates or codes are recalled. So the photo gives the stamp and the text gives the true date.
+
+- fda.gov asks scripts to wait 30 seconds between pages, so not every notice can be read in a day. The order was set first: notices whose filing has a day-of-year style code, then shelf food, newest first. A photo is fetched when its caption or file name mentions a date, a code, a lot, or the back or bottom of the pack, up to 4 a notice.
+- The second reader keeps a photo when a person can read the stamp in it and the words of the notice give that date or say what the code means. At most 2 a notice, with different stamps. The date in the notice is the answer, not the date in the photo.
+- FDA says its site is free to reuse unless noted, but these are company photos, so they are linked and not copied here.
+- The photo goes through the page's own path once, two Gemini models and then the code, as of the day of the notice. A failed connection is tried again, an answer never is. The saved replies are also scored with the code of December 24.
+- Each of the two models is also asked alone, with the same photo and the chatbot question.
+
+**It passes if** at most 1 in 20 photos gets a wrong date and at least half get the right one. Every number is published here either way.
