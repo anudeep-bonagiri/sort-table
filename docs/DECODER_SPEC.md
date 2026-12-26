@@ -58,29 +58,25 @@ A bare number of 4 or 5 digits is read as a pack code.
 
 ## 4. Codes with more on them than a date
 
-`lib/formats.ts` holds these. Each one was printed by a maker in a public notice or list, linked in the file. A rule gives every date the digits could be, not the likeliest one.
+`lib/formats.ts` holds these. A rule is only in there when at least two makers printed codes that way in public notices and none of the 243 practice codes goes against it. One notice is linked in the file for each. A rule gives every date the digits could be, not the likeliest one.
 
-| Shape | Example | Who printed it |
+| Shape | Example | Who prints it |
 | --- | --- | --- |
-| 5 digits, year and day of the year, with a plant, a line or the word LOT around them | `B25127` | Peak Cocktails, FDA H-0203-2025 |
-| the same with the shift first, day and one year digit | `11002A` | Cucina Fresca, FDA F-2359-2012 |
-| a letter, then month, day and one year digit | `S02050` | Stagg Chili, in the canners' list |
-| 4 digits, year digit and day of the year, or the day first, with a plant after them | `3269KT70` | Pringles, FDA F-1476-2014. Harry & David, FDA F-0561-2013 |
-| a letter and 4 digits: a plant with year digit and day, or a month letter with day and year | `K5069C1`, `C2211` | Hawaiian Host, FDA F-0811-2025. Vietti, in Second Harvest's guide |
-| month letter, year digit, plant letter, day | `G8A08` | Progresso and Green Giant, in the canners' list |
-| 6 digits as month, day, year or year, month, day, alone or with a batch | `030122-50029` | Cascade International, FDA F-0984-2023. CV East, FDA F-0481-2017 |
-| 8 digits as a date | `20231114` | Naturz Organics, FDA F-1124-2024 |
-| 6 digits as month, day, year and a 3 digit batch | `070110101` | Second Harvest's guide |
-| month name run together with day, year and a plant or line | `420AUG071703` | J R Simplot, FDA F-3577-2017 |
-| a line, the day of the year and the year, with spaces | `1 155 14` | Waymouth Farms, FDA F-2314-2015 |
+| 5 digits, year and day of the year, with a plant, a line or the word LOT around them | `B25127` | Peak Cocktails (FDA H-0203-2025), Peanut Processors, Ventura Foods and others |
+| the same shape with the shift first and one year digit is listed as a second date | `11002A` | Cucina Fresca (FDA F-2359-2012) |
+| 4 digits, year digit and day of the year, or the day first, with a plant after them | `3269KT70` | Pringles (FDA F-1476-2014), Harry & David (FDA F-0561-2013) |
+| 6 digits as month, day, year or year, month, day, alone or with a plant or a batch | `030122-50029`, `T041613C` | Cascade International (FDA F-0984-2023), Townsend Farms and 21 others |
+| 8 digits as a date, alone or with a letter in front | `20250710` | Super World Trading (FDA H-0643-2026), Mediterranean Food, Freedom Snacks |
+| month name run together with day, year and a plant or line | `420AUG071703` | J R Simplot (FDA F-3577-2017), Ito En |
 
-- Nothing in the future and nothing over ten years old. A month name with a date still ahead can only be a date to use it by, so that one is kept.
+- Nothing over ten years old. A day of the year is the day it was packed, so it is never in the future. 6 or 8 digits and month names can also be a best by date, so those may lie up to 3 years ahead, unless the word packed stands in front.
 - With one digit for the year and letters around it, one of the dates has to be from the last 3 years, the longest limit on the chart. Otherwise any lot number would fit.
-- 6 digits with a letter behind them are read only when they fit month, day, year. Lot number `181121U` fits year first and was made in 2023.
+- 6 digits with a letter beside them are read only when they fit month, day, year. Lot number `181121U` fits year first and was made in 2023.
 - 4 digits after the word LOT give no date. They are too often a count.
-- They are all codes, so a KEEP asks for a look at the pack first (section 5).
+- Any of these digits can also be a plain lot number, so a KEEP asks for a look at the pack first (section 5) and says why.
+- Tried and taken out, because a test on fresh codes caught them: a letter and 4 digits (`C2215F` is June 22, 2015 from a maker whose A is April), and 6 digits with a 3 digit batch (`020323126` was made in April).
 
-Everything else returns no dates: `A70319R 23:16`, 7 or 10 digits in a row, a day of the year with no year, 4 digits with a dash and a number, an empty stamp and the word UNREADABLE. A clock time next to a code (`4193 23:16`) is left out first.
+Everything else returns no dates: `A70319R 23:16`, 7, 9 or 10 digits in a row, a letter and 4 digits, a day of the year with no year, 4 digits with a dash and a number, an empty stamp and the word UNREADABLE. A clock time next to a code (`4193 23:16`) is left out first.
 
 ## 5. Verdict
 
@@ -134,4 +130,4 @@ An item counts toward "kept past its printed date" only when it has a printed da
 
 ## How it is measured
 
-`measure/codes.json` holds published codes with what the source says each one means. `node measure/run.mjs` scores the decoder on them twice: as of the day each source was published, and as if every one were found today. That result was made with the rules of December 24, kept in `measure/decode-dec24.ts`. `measure/codes-fresh.json` holds 120 more, collected on December 26 and used once, to test the rules in section 4. The results are in docs/PROOF.md and on the page /how-often-wrong.
+`measure/codes.json` holds published codes with what the source says each one means. `node measure/run.mjs` scores the decoder on them twice: as of the day each source was published, and as if every one were found today. That result was made with the rules of December 24, kept in `measure/decode-dec24.ts`. `measure/codes-fresh.json` and `measure/codes-second.json` hold the codes collected on December 26 to test the rules in section 4. The results are in docs/PROOF.md and on the page /how-often-wrong.

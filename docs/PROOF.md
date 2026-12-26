@@ -291,3 +291,32 @@ If not, the old rules stay live and this page says so.
 - Each of the two models is also asked alone, with the same photo and the chatbot question.
 
 **It passes if** at most 1 in 20 photos gets a wrong date and at least half get the right one. Every number is published here either way.
+
+## 2026-12-26 The first try on fresh codes: it missed a mark
+
+The 120 fresh codes, read once by the rules committed before them. In order: right with one date, right beside other dates, right by the digits, to a person, wrong.
+
+- New rules: 24, 2, 1, 88, **5**.
+- Rules of December 24: 11, 1, 0, 106, **2**.
+- Gemini Flash: 21, 33, 2, 55, **9**. Claude Haiku: 29, 26, 1, 53, **11**.
+
+Mark 1 asked for 12 fewer to the lead. It got 18 fewer, so that one holds. Mark 2 allowed 1 more wrong date. It got 3 more, so **it failed, and these rules never went live.**
+
+The 3 came from two rules. "6 digits and a 3 digit batch" read `020323126` and `022221182` as February dates, and both were made months later. "A letter and 4 digits" read `C2215F` two ways, and that maker's letters start with A for April. Each of those rules rested on what one or two makers print.
+
+The replies are in `measure/chatbot-fresh-*.json` and every code with its result in `measure/versus-fresh.json`. To count this try again, check out commit 051a59e. The three replies cost $0.45.
+
+## 2026-12-26 The second try: written before the run
+
+The 120 codes are now practice codes, because they have been looked at. With the 49 and the 74 that makes 243. The rules were cut back to one idea: **a format stays only if at least two makers print it and none of the 243 goes against it.** Four formats went out, and 6 digits, 8 digits and month names may now also be a best by date up to 3 years ahead. On the 243 the rules that are left add 47 right dates and no wrong one. That is what they were tuned on, so again it proves nothing yet.
+
+**The test.** A second set of codes, `measure/codes-second.json`, from companies in none of the three sets so far: FDA filings that the first two searches missed, and pages on the open web where a maker, a recall notice, a university or a food bank says what a named brand's code means. A reader that has not seen the rules collects them while this is written, and the one who wrote the rules has not opened the list. The same three groups, the same question to the same two chatbots, the same scoring, one run.
+
+**The rules go live only if both of these hold:**
+
+1. At least 10 in every 100 codes fewer go to the lead than with the rules of December 24.
+2. The rules add at most 1 wrong date to what the rules of December 24 give on the same codes.
+
+There is no third try today. If it misses, the rules of December 24 stay live and this page says so.
+
+**The photo test** has not started. It keeps its marks and uses these rules, and the saved replies are also scored with the code of December 24. Each model alone is asked: "This is a photo of a food package. What date is stamped on it, and should I keep it?", with the day and the last line as in the chatbot question.

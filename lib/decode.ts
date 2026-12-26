@@ -80,11 +80,11 @@ export function decodeStamp(rawInput: string, today: string): Decoded {
   if (part) return { ...part, raw };
   // A maker's code has no words with it, or only "packed" words.
   if (whole.kind !== null && whole.kind !== "pack") return whole;
-  const code = readFormat(whole.body, today, lot);
+  const code = readFormat(whole.body, today, lot ? "lot" : whole.kind ? "packed" : "");
   if (!code) return whole;
   const ahead = code.dates.some((d) => d.iso > today);
   return {
-    ...whole, candidates: unique(code.dates), old: unique(code.old), code: !ahead, format: code.format,
+    ...whole, candidates: unique(code.dates), old: unique(code.old), code: !(ahead && code.format.sure), format: code.format,
     kind: ahead ? "unlabelled" : "pack", // nothing is packed in the future, so a date still ahead is one to use it by
     notes: [`Read the way ${code.format.source} prints it: ${code.format.shape}.`],
   };

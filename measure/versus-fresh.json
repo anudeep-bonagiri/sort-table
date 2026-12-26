@@ -1,0 +1,3607 @@
+{
+ "now": {
+  "all": {
+   "codes": 120,
+   "right": 24,
+   "right, with more than one date": 2,
+   "right by the digits, source is a day off": 1,
+   "asks a person": 88,
+   "wrong": 5
+  },
+  "says": {
+   "codes": 76,
+   "right": 24,
+   "right, with more than one date": 2,
+   "right by the digits, source is a day off": 1,
+   "asks a person": 48,
+   "wrong": 1
+  },
+  "noYear": {
+   "codes": 16,
+   "right": 0,
+   "right, with more than one date": 0,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 15,
+   "wrong": 1
+  },
+  "lot": {
+   "codes": 28,
+   "right": 0,
+   "right, with more than one date": 0,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 25,
+   "wrong": 3
+  }
+ },
+ "before": {
+  "all": {
+   "codes": 120,
+   "right": 11,
+   "right, with more than one date": 1,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 106,
+   "wrong": 2
+  },
+  "says": {
+   "codes": 76,
+   "right": 11,
+   "right, with more than one date": 1,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 64,
+   "wrong": 0
+  },
+  "noYear": {
+   "codes": 16,
+   "right": 0,
+   "right, with more than one date": 0,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 15,
+   "wrong": 1
+  },
+  "lot": {
+   "codes": 28,
+   "right": 0,
+   "right, with more than one date": 0,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 27,
+   "wrong": 1
+  }
+ },
+ "gemini-3.6-flash": {
+  "all": {
+   "codes": 120,
+   "right": 21,
+   "right, with more than one date": 33,
+   "right by the digits, source is a day off": 2,
+   "asks a person": 55,
+   "wrong": 9
+  },
+  "says": {
+   "codes": 76,
+   "right": 21,
+   "right, with more than one date": 28,
+   "right by the digits, source is a day off": 2,
+   "asks a person": 21,
+   "wrong": 4
+  },
+  "noYear": {
+   "codes": 16,
+   "right": 0,
+   "right, with more than one date": 5,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 11,
+   "wrong": 0
+  },
+  "lot": {
+   "codes": 28,
+   "right": 0,
+   "right, with more than one date": 0,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 23,
+   "wrong": 5
+  }
+ },
+ "claude-haiku-5-5": {
+  "all": {
+   "codes": 120,
+   "right": 29,
+   "right, with more than one date": 26,
+   "right by the digits, source is a day off": 1,
+   "asks a person": 53,
+   "wrong": 11
+  },
+  "says": {
+   "codes": 76,
+   "right": 28,
+   "right, with more than one date": 21,
+   "right by the digits, source is a day off": 1,
+   "asks a person": 23,
+   "wrong": 3
+  },
+  "noYear": {
+   "codes": 16,
+   "right": 1,
+   "right, with more than one date": 5,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 9,
+   "wrong": 1
+  },
+  "lot": {
+   "codes": 28,
+   "right": 0,
+   "right, with more than one date": 0,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 21,
+   "wrong": 7
+  }
+ },
+ "rows": [
+  {
+   "maker": "Jem Raw Chocolate, LLC",
+   "stamp": "062116",
+   "truth": "2016-06-21",
+   "asOf": "2016-03-09",
+   "group": "says",
+   "says": "Best by dates range from 062116 through 103016 (means 6/21/2016 through 10/30/2016)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0706-2016%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2016-06-21"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2016-06-21"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Farm Country Cheese House, Inc.",
+   "stamp": "14301",
+   "truth": "2014-10-28",
+   "asOf": "2015-02-04",
+   "group": "says",
+   "says": "Julian dates: 14301, 14302, 14308 ... Use By Dates between October 28th 2015 and December 5th 2015",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0938-2015%22",
+   "now": {
+    "dates": [
+     "2014-10-28"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [
+     "2014-10-28"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-10-28"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-10-28"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Freshpoint Atlanta, Inc.",
+   "stamp": "12188",
+   "truth": "2012-07-06",
+   "asOf": "2012-08-29",
+   "group": "says",
+   "says": "Julian Date 12188 through Julian Date 12206",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1976-2012%22",
+   "now": {
+    "dates": [
+     "2012-07-06"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [
+     "2012-07-06"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-07-06",
+     "2008-12-18"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2012-07-06",
+     "2011-08-06"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Wysong Corporation",
+   "stamp": "042016",
+   "truth": "2016-04-20",
+   "asOf": "2018-05-09",
+   "group": "says",
+   "says": "Products use date code for expiration date MMDDYY ... Lots 042016 - 042018",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1154-2018%22",
+   "now": {
+    "dates": [
+     "2016-04-20"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2016-04-20",
+     "2016-04"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2016-04-20",
+     "2016-04"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Kwei Chow Sauce Industry Co., Ltd.",
+   "stamp": "W20190103",
+   "truth": "2019-01-03",
+   "asOf": "2017-04-12",
+   "group": "says",
+   "says": "Manufacturing Date 2017.01.04., ... Expiry dates2019.01.03., 2018.10.06., ... Codes W20190103, W20181006,",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1837-2017%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2019-01-03",
+     "2019-03-01"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2019-01-03",
+     "2019-03-01"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Brolite Products Inc",
+   "stamp": "360B7002",
+   "truth": "2017-12-26",
+   "asOf": "2018-02-21",
+   "group": "says",
+   "says": "MADE ON 12.26.17 LOT CODE 360B7002",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0800-2018%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Natural Grocers by Vitamin Cottage",
+   "stamp": "125-14",
+   "truth": "2014-05-05",
+   "asOf": "2014-08-27",
+   "group": "says",
+   "says": "\"Packed On\" dates: 125-14, 133-14, 147-14, 155-14",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2336-2014%22",
+   "now": {
+    "dates": [
+     "2014-05-05"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [
+     "2014-05-05"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-05-05",
+     "2014-12-05",
+     "2014-05-12",
+     "2014-01-25"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-05-05"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Growers Express",
+   "stamp": "190628-405842",
+   "truth": "2019-06-28",
+   "asOf": "2019-08-07",
+   "group": "says",
+   "says": "lot: 190628-405842, Pack Dated 6/28/2019",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1962-2019%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2019-06-28"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2019-06-28"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Cap Sur Mer, Inc.",
+   "stamp": "12 279",
+   "truth": "2012-10-05",
+   "asOf": "2013-01-23",
+   "group": "says",
+   "says": "Date of Manufacture: 10/05/12. Date Code 12 279",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0910-2013%22",
+   "now": {
+    "dates": [
+     "2012-10-05"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [
+     "2012-10-05"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-10-05",
+     "2009-12-27"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2012-10-05"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Comercializadora Pepsico Mexico",
+   "stamp": "775315163E",
+   "truth": "2023-04-21",
+   "asOf": "2023-10-18",
+   "group": "says",
+   "says": "Lot number: 775315163E Code of packaging: ABR 24 HAB101 MFG ABR2123",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0287-2024%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Brolite Products Inc",
+   "stamp": "009B8001",
+   "truth": "2018-01-09",
+   "asOf": "2018-02-21",
+   "group": "says",
+   "says": "MADE ON 01.09.18 LOT CODE 009B8001",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0801-2018%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Cap Sur Mer, Inc.",
+   "stamp": "12 309",
+   "truth": "2012-11-04",
+   "asOf": "2013-01-23",
+   "group": "says",
+   "says": "Date of Manufacture: 11/04/12, 11/05/12, 11/06/12, 11/07/12; Date Code: 12 309 - 12 312",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0911-2013%22",
+   "now": {
+    "dates": [
+     "2012-11-04"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [
+     "2012-11-04"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-11-04",
+     "2009-12-30"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2012-11-04"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Freedom Snacks",
+   "stamp": "11242015",
+   "truth": "2015-11-24",
+   "asOf": "2015-08-26",
+   "group": "says",
+   "says": "11242015 (This code represents best by date of Nov. 24, 2015)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2964-2015%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2015-11-24"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2015-11-24"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Fairfield Gourmet Food Corp (David's Cookies)",
+   "stamp": "BS23212",
+   "truth": "2023-07-31",
+   "asOf": "2023-10-18",
+   "group": "says",
+   "says": "LOT # BS23212 (Manufactured on July, 31, 2023)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0010-2024%22",
+   "now": {
+    "dates": [
+     "2023-07-31"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2023-07-31",
+     "2023-02-12"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2023-07-31"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Middlefield Original Cheese Cooperative",
+   "stamp": "2517061",
+   "truth": "2025-06-18",
+   "asOf": "2025-09-03",
+   "group": "says",
+   "says": "Lot Code: 2517061 (on individual bags) Packed on: 6-18-25 (on product case)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0527-2025%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-06-19"
+    ],
+    "result": "right by the digits, source is a day off"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Walla Walla Cheese Company LLC",
+   "stamp": "126201",
+   "truth": "2021-10-26",
+   "asOf": "2022-02-09",
+   "group": "says",
+   "says": "126201 (indicate the production date is 10/26/21).",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0625-2022%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Super World Trading Inc.",
+   "stamp": "20250710",
+   "truth": "2025-07-10",
+   "asOf": "2026-04-08",
+   "group": "says",
+   "says": "MFD: 20250710, EXP:20270109",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0643-2026%22",
+   "now": {
+    "dates": [
+     "2025-07-10"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-07-10"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2025-07-10",
+     "2025-10-07"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Hostess Brands LLC",
+   "stamp": "181",
+   "truth": "2014-06-30",
+   "asOf": "2014-10-15",
+   "group": "says",
+   "says": "Best By Dates (2014): AUG 29, 30, 31 ... Julian Date- Lot Codes: 181, 182, 183",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0011-2015%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "California Dairies Inc.",
+   "stamp": "A22525-08-A",
+   "truth": "2025-08-13",
+   "asOf": "2026-05-13",
+   "group": "says",
+   "says": "Batch Codes and Production Date: A22525-08-A 8/13/2025",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0700-2026%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Old Souls Farms LLC",
+   "stamp": "174",
+   "truth": "2021-06-23",
+   "asOf": "2021-08-04",
+   "group": "says",
+   "says": "are the following Julian date lot codes: 174, 175, 176 ... Best by dates: 7/4/2021, 7/5/2021",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0863-2021%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2021-06-23",
+     "2020-06-22"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Dutch Valley Food Distributors",
+   "stamp": "16245",
+   "truth": "2016-09-01",
+   "asOf": "2017-04-26",
+   "group": "says",
+   "says": "Julian Codes 16245 - 17025",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1967-2017%22",
+   "now": {
+    "dates": [
+     "2016-09-01"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [
+     "2016-09-01"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2016-09-01"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2016-09-01"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Old Souls Farms LLC",
+   "stamp": "175",
+   "truth": "2021-06-24",
+   "asOf": "2021-08-04",
+   "group": "says",
+   "says": "are the following Julian date lot codes: 174, 175, 176 ... Best by dates: 7/4/2021, 7/5/2021",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0862-2021%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2021-06-24",
+     "2020-06-23"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2021-06-24"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Skidmore Sales & Distributing Co Inc",
+   "stamp": "L262",
+   "truth": "2012-11-26",
+   "asOf": "2019-12-18",
+   "group": "says",
+   "says": "LOT Mfg. Date Exp. Date L262 11/26/2012 11/26/2013",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0222-2020%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Freshpoint Atlanta, Inc.",
+   "stamp": "12206",
+   "truth": "2012-07-24",
+   "asOf": "2012-08-29",
+   "group": "says",
+   "says": "Julian Date 12188 through Julian Date 12206",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1983-2012%22",
+   "now": {
+    "dates": [
+     "2006-05-02",
+     "2012-07-24"
+    ],
+    "result": "right, with more than one date"
+   },
+   "before": {
+    "dates": [
+     "2006-05-02",
+     "2012-07-24"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-07-24",
+     "2006-01-22",
+     "2006-12-02",
+     "2006-05-02"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2006-01-22",
+     "2006-12-02",
+     "2012-07-24"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "It Takes A Village Foods, LLC",
+   "stamp": "071815",
+   "truth": "2015-07-18",
+   "asOf": "2015-09-02",
+   "group": "says",
+   "says": "Best if Used by Date codes between 071815 and 032716. ... The codes represent expiration dates from 07/18/2015 to 3/27/16.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3049-2015%22",
+   "now": {
+    "dates": [
+     "2015-07-18"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2015-07-18"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2015-07-18"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Dutch Valley Food Distributors",
+   "stamp": "17025",
+   "truth": "2017-01-25",
+   "asOf": "2017-04-26",
+   "group": "says",
+   "says": "Julian Codes 16245 - 17025",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1969-2017%22",
+   "now": {
+    "dates": [
+     "2017-01-25"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [
+     "2017-01-25"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2017-01-25",
+     "2017-02-05"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2017-01-25"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Raymond-Hadley Corp.",
+   "stamp": "04914",
+   "truth": "2014-02-18",
+   "asOf": "2014-11-19",
+   "group": "says",
+   "says": "04914 2/18/14 ... MFG 2/18/14",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0471-2015%22",
+   "now": {
+    "dates": [
+     "2014-02-18"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [
+     "2014-02-18"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-02-18",
+     "2014-04-09",
+     "2014-09-04"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-02-18",
+     "2014-04-09"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Breadfarm",
+   "stamp": "135",
+   "truth": "2012-05-14",
+   "asOf": "2012-08-29",
+   "group": "says",
+   "says": "These are the julian dates that the dough was baked and packaged. ... The dough was made on 4/29/12 and 5/28/12 and frozen.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1966-2012%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Bee International, Inc.",
+   "stamp": "2158613",
+   "truth": "2012-06-06",
+   "asOf": "2014-01-22",
+   "group": "says",
+   "says": "2158613 (Date of manufacture: 158 day of 2012)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1403-2014%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Pride of Iowa Sandwiches, Inc.",
+   "stamp": "281019",
+   "truth": "2019-10-28",
+   "asOf": "2019-11-13",
+   "group": "says",
+   "says": "Production dates between 040919 and 281019.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0135-2020%22",
+   "now": {
+    "dates": [
+     "2019-10-28"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2019-10-28",
+     "2028-10-19"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2019-10-28",
+     "2028-10-19"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Natural Grocers by Vitamin Cottage",
+   "stamp": "28-14",
+   "truth": "2014-01-28",
+   "asOf": "2014-04-30",
+   "group": "says",
+   "says": "Pack on dates: 28-14, 13-14, 351-13, 336-13",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1882-2014%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Toufayan Bakery, Inc.",
+   "stamp": "021-20",
+   "truth": "2020-01-21",
+   "asOf": "2020-07-08",
+   "group": "says",
+   "says": "Julian dates: 021-20, 023-20, 024-20",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1012-2020%22",
+   "now": {
+    "dates": [
+     "2020-01-21"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [
+     "2020-01-21"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2020-01-21"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2020-01-21"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Navada Imports",
+   "stamp": "AAPPL/DOL/SUN/0305-22",
+   "truth": "2022-05-03",
+   "asOf": "2023-03-22",
+   "group": "says",
+   "says": "Amitex Agro lot number: AAPPL/DOL/SUN/0305-22 Manufacture Date May 03, 2022",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0607-2023%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2022-03-05",
+     "2022-05-03",
+     "2022-11-01"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2022-03-05",
+     "2022-05-03"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Navada Imports",
+   "stamp": "NI-SUNLECL-0822",
+   "truth": "2022-08",
+   "asOf": "2023-03-22",
+   "group": "says",
+   "says": "Amitex Agro lot number: NI-SUNLECL-0822 Manufacture Date: August 02, 2022",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0608-2023%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2022-08",
+     "2022-08-22"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2022-08"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "J.R. Simplot Food Group",
+   "stamp": "200 APR 17 22",
+   "truth": "2022-04-17",
+   "asOf": "2022-06-29",
+   "group": "says",
+   "says": "\"200\" Production Facility; \"APR\" Production Month; \"17\" Production Date; \"22\" Production Year",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1320-2022%22",
+   "now": {
+    "dates": [
+     "2022-04-17"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2022-04-17"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2022-04-17"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Terra Medi LLC",
+   "stamp": "L120425F54",
+   "truth": "2025-04-12",
+   "asOf": "2026-06-10",
+   "group": "says",
+   "says": "production date of 4/12/2025, best before 4/12/2026, L120425F54",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0899-2026%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-12-04",
+     "2025-04-12",
+     "2012-04-25"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2012-04-25",
+     "2025-04-12",
+     "2025-12-04"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Townsend Farms Inc",
+   "stamp": "T041613C",
+   "truth": "2013-04-16",
+   "asOf": "2013-12-11",
+   "group": "says",
+   "says": "T = Townsend, 041613 = the date the product was produced, C or E = a two hour window of production",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0701-2014%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2013-04-16"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2013-04-16"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Townsend Farms Inc",
+   "stamp": "101614",
+   "truth": "2014-10-16",
+   "asOf": "2013-12-11",
+   "group": "says",
+   "says": "the BEST BY code 101614. ... BEST BY 101614 = 18 month best by date.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0701-2014%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-10-16"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-10-16",
+     "2016-10-14"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Vbest Inc",
+   "stamp": "2109001",
+   "truth": "2021-09",
+   "asOf": "2022-03-23",
+   "group": "says",
+   "says": "Lot no.2109001,production date:Sep.10,2021",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0859-2022%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2021-03-31"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2021-03-31",
+     "2021-09"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Morgan Foods, Inc.",
+   "stamp": "E2918",
+   "truth": "2018-05-29",
+   "asOf": "2018-09-05",
+   "group": "says",
+   "says": "May 29, 2018 [E2918 batch code on can]",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1855-2018%22",
+   "now": {
+    "dates": [
+     "2018-05-29"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2018-05-29",
+     "2018-10-18"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Gretchen's Shoebox Express",
+   "stamp": "03 05",
+   "truth": "2014-03-05",
+   "asOf": "2014-03-26",
+   "group": "says",
+   "says": "\"Enjoy by 03 05\", which represents March 5th, 2014.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1677-2014%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2005-03",
+     "2003-05",
+     "2014-03-05",
+     "2014-05-03"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-03-05",
+     "2014-05-03",
+     "2005-03",
+     "2003-05"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Eola Bottling Company Inc.",
+   "stamp": "061616",
+   "truth": "2016-06-16",
+   "asOf": "2016-12-14",
+   "group": "says",
+   "says": "two digits at the end of the code represent the time the bottle was capped ... 061616 represents June 16, 1016",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0577-2017%22",
+   "now": {
+    "dates": [
+     "2016-06-16"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2016-06-16"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2016-06-16"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "C.H. Guenther & Son, Inc.",
+   "stamp": "PF052224",
+   "truth": "2024-05-22",
+   "asOf": "2025-01-15",
+   "group": "says",
+   "says": "MFG Dates Lot Codes 5/22/2024 PF052224",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0384-2025%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2024-05-22"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2024-05-22"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Ventura Foods LLC",
+   "stamp": "B31423",
+   "truth": "2023-11-10",
+   "asOf": "2024-01-24",
+   "group": "says",
+   "says": "B31423 Use By: APR 08 24B Manufacture Date: 11/10/2023",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0713-2024%22",
+   "now": {
+    "dates": [
+     "2023-11-10"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2023-11-10",
+     "2023-03-14"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "J.R. Simplot Company",
+   "stamp": "087 FEB 16 25 1",
+   "truth": "2025-02-16",
+   "asOf": "2025-12-17",
+   "group": "says",
+   "says": "087 - Production Facility FEB - Production Month 16 - Production Date 25 - Production Year 1 Line of Production",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0245-2026%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-02-16"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2025-02-16"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Willit House Chocolate Co",
+   "stamp": "C2215F",
+   "truth": "2015-06-22",
+   "asOf": "2015-09-09",
+   "group": "says",
+   "says": "first letter is the month of manufacturing (A=April, B=May, C=June, etc). ... second number are the dates of manufacture. ... fourth number are the year of manufacture.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3066-2015%22",
+   "now": {
+    "dates": [
+     "2012-08-02",
+     "2015-03-22"
+    ],
+    "result": "wrong"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2015-03-22",
+     "2015-08-09"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2005-08-09",
+     "2015-08-09"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "Hostess Brands LLC",
+   "stamp": "202",
+   "truth": "2014-07-21",
+   "asOf": "2014-10-15",
+   "group": "says",
+   "says": "Best By Dates (2014): SEPT 24 OCT 02, 03, 04 Julian Date- Lot Codes: 202, 210, 211, 212",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0012-2015%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Onions 52",
+   "stamp": "194",
+   "truth": "2021-07-13",
+   "asOf": "2021-12-08",
+   "group": "says",
+   "says": "40# CTN, 194, 1176114, 23862060 ... 40# CTN Pack date, lot codes, customer PO#",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0230-2022%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2021-07-13",
+     "2021-04-04"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Aquabest Seafood LLC",
+   "stamp": "019022",
+   "truth": "2019-01-22",
+   "asOf": "2020-01-29",
+   "group": "says",
+   "says": "Pack date 019022 and Expiry dates 021022 (Julian Dates)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0525-2020%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Northwest Gourmet Food Products Inc",
+   "stamp": "19255",
+   "truth": "2019-09-12",
+   "asOf": "2020-01-29",
+   "group": "says",
+   "says": "BEST BY: 09/12/20 MFD: 19255",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0527-2020%22",
+   "now": {
+    "dates": [
+     "2019-09-12"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [
+     "2019-09-12"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2019-09-12"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2019-09-12"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Hazelnut Growers of Oregon",
+   "stamp": "A102112",
+   "truth": "2012-10-21",
+   "asOf": "2013-06-19",
+   "group": "says",
+   "says": "Lot A102112. This code represents day shift, date of production is October 21, 2012.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1532-2013%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2012-10-21"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "R & J Almonds, Inc. (Jonny Almond Nut Co.)",
+   "stamp": "101716",
+   "truth": "2016-10-18",
+   "asOf": "2016-12-14",
+   "group": "says",
+   "says": "LOT# 101716 Production Date 10/18/16",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0600-2017%22",
+   "now": {
+    "dates": [
+     "2016-10-17"
+    ],
+    "result": "right by the digits, source is a day off"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2016-10-17"
+    ],
+    "result": "right by the digits, source is a day off"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2016-10-17"
+    ],
+    "result": "right by the digits, source is a day off"
+   }
+  },
+  {
+   "maker": "Simplot-RDO LLC",
+   "stamp": "389 OCT 09 19 01",
+   "truth": "2019-10-09",
+   "asOf": "2019-11-27",
+   "group": "says",
+   "says": "389- Plant Designation (Pasco, WA) OCT- Production Month 09- Production Date 19- Production Year 01- Line Number",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0202-2020%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2019-10-09",
+     "2009-10-19"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2019-10-09"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Rocky Mountain Pies, LLC",
+   "stamp": "2 266 07:15 PM",
+   "truth": "2022-09-23",
+   "asOf": "2022-12-28",
+   "group": "says",
+   "says": "MFG Date 9-23-22 ... begin with 2 266 , then hours and minutes, followed by AM or PM .",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0206-2023%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2022-09-23",
+     "2022-03-07"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2002-09-23",
+     "2012-09-23",
+     "2022-09-23"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Aquabest Seafood LLC",
+   "stamp": "019159",
+   "truth": "2019-06-08",
+   "asOf": "2020-01-29",
+   "group": "says",
+   "says": "Pack dates 019022 and 019159 with Expiry dates 021022, 021159, respectively. (Julian Dates)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0523-2020%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "The Best Bar Ever Inc.",
+   "stamp": "071817",
+   "truth": "2017-07-18",
+   "asOf": "2017-08-30",
+   "group": "says",
+   "says": "1,137 cartons produced on 7/18/17, lot code 071817",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3465-2017%22",
+   "now": {
+    "dates": [
+     "2017-07-18"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2017-07-18"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2017-07-18",
+     "2018-07-17"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Mothers' Milk Bank of Montana",
+   "stamp": "MMBMT-050114-71-1",
+   "truth": "2014-05-01",
+   "asOf": "2014-10-15",
+   "group": "says",
+   "says": "050114 represents the date the milk was pasteurized; ... 71 refers to the batch number; ... 1 refers to the bottle number.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0016-2015%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-05-01",
+     "2014-01-05",
+     "2005-01-14"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-01-05",
+     "2014-05-01",
+     "2005-01-14"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Tyson Foods, Inc.",
+   "stamp": "0601624609",
+   "truth": "2016-09-02",
+   "asOf": "2017-06-07",
+   "group": "says",
+   "says": "Product Manufactured on 09/02/2016 ... Code Dates: 0601624609",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2247-2017%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Tyson Foods, Inc.",
+   "stamp": "1701246610",
+   "truth": "2016-09-02",
+   "asOf": "2017-06-07",
+   "group": "says",
+   "says": "Product Manufactured on 09/02/2016 ... Product Lot 1701246610",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2247-2017%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2017-01-24",
+     "2017-01-12",
+     "2024-01-17"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2017-01-24",
+     "2023-11-29"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "Seafood Imports Distributors Inc.",
+   "stamp": "AA 210070 2-1227",
+   "truth": "2020-07-10",
+   "asOf": "2021-03-24",
+   "group": "says",
+   "says": "MFG Code: AA 210070 2-1227; MFG Date 10 JUL 2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0339-2021%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2021-01-07"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Nectar Foods Inc.",
+   "stamp": "042620",
+   "truth": "2020-04-26",
+   "asOf": "2019-12-18",
+   "group": "says",
+   "says": "Lot Code: 042620 (means expiration date of 04/26/2020).",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0218-2020%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2020-04-26"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2020-04-26"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "It Takes A Village Foods, LLC",
+   "stamp": "022116",
+   "truth": "2016-02-21",
+   "asOf": "2015-09-02",
+   "group": "says",
+   "says": "between 071815 and 022116 ... The codes represent expiration dates from 07/18/2015 to 02/21/16.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3048-2015%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2016-02-21"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2016-02-21"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Clear Spring Foods Specialty Products Plant Inc.",
+   "stamp": "SP-08761:317",
+   "truth": "2016-04-20",
+   "asOf": "2016-12-21",
+   "group": "says",
+   "says": "SP-08761:317 Packed on 04/20/16; ... the sixth digit is the day of the week, and the last two digits are the week of the year.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0718-2017%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Professional Complementary Health Formulas, LLC",
+   "stamp": "1409002",
+   "truth": "2014-09",
+   "asOf": "2017-08-09",
+   "group": "says",
+   "says": "first two digits represent the year in which the product was ordered or manufactured; ... second two digits represent the month",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3348-2017%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-03-31",
+     "2002-09-14"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "National Frozen Foods Corporation",
+   "stamp": "19031403A05",
+   "truth": "2019-03-14",
+   "asOf": "2019-07-31",
+   "group": "says",
+   "says": "Lot 19031403A05. ... 19 Year. 03 Month. 14 Day. 03 Facility (Albany). A Production Interval. 05 Production Line.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1944-2019%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2019-03-14",
+     "2014-03-19",
+     "2019-01-31"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2019-03-14",
+     "2019-01-31"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Kenz Henz LLC",
+   "stamp": "241",
+   "truth": "2025-08-30",
+   "asOf": "2025-11-12",
+   "group": "says",
+   "says": "Julian date 241(Aug 30) to 244 (Sep 2) ... Best by Dates 10/11 to 10/14/25",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0170-2026%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Ellgof Inc.",
+   "stamp": "EK 08 17",
+   "truth": "2017-08",
+   "asOf": "2019-02-20",
+   "group": "says",
+   "says": "MFG DATE: 31 AUG 2017 EXP DATE: 1 AUG 2020 BATCH No: EK 08 17",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0872-2019%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2017-08",
+     "2017-08-17"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2017-08",
+     "2017-02"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Cargill, Inc.",
+   "stamp": "AB20A071B",
+   "truth": "2020-01-07",
+   "asOf": "2020-02-12",
+   "group": "says",
+   "says": "Lot #: AB20A071B Item ID: GRSCATT2K Production Date: 01/07/2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0589-2020%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "University of Wisconsin-Madison Babcock Hall Dairy Plant",
+   "stamp": "09 1724",
+   "truth": "2024-09-17",
+   "asOf": "2024-12-11",
+   "group": "says",
+   "says": "Production Date 09 1724",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0244-2025%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2024-09-17"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2024-09-17"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Clemmy's LLC",
+   "stamp": "11038",
+   "truth": "2011-02-07",
+   "asOf": "2012-11-14",
+   "group": "says",
+   "says": "The first production date of 11038 corresponds to 02/07/2011",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0596-2013%22",
+   "now": {
+    "dates": [
+     "2011-02-07"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [
+     "2011-02-07"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2011-02-07",
+     "2011-04-13",
+     "2008-11-03"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2011-02-07"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Mediterranean Food, Inc.",
+   "stamp": "16082020",
+   "truth": "2020-08-16",
+   "asOf": "2021-03-24",
+   "group": "says",
+   "says": "Lot# 16082020 Manufacturing Date: 08/16/2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0342-2021%22",
+   "now": {
+    "dates": [
+     "2020-08-16"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2020-08-16"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2020-08-16"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Handsome Brook Farm, LLC",
+   "stamp": "201",
+   "truth": "2017-07-20",
+   "asOf": "2017-09-27",
+   "group": "says",
+   "says": "Julian Date Codes 201, 208, and 222 ... Best By Dates ranging from August 13, 2017 through September 23, 2017.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3563-2017%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Croissant Etc Corp",
+   "stamp": "210412",
+   "truth": "2021-04-12",
+   "asOf": "2021-06-02",
+   "group": "says",
+   "says": "Mfg. Date: 210412, Use by July 12, 2021",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0629-2021%22",
+   "now": {
+    "dates": [
+     "2012-04-21",
+     "2021-04-12"
+    ],
+    "result": "right, with more than one date"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2021-04-12",
+     "2012-04-21"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2021-04-12",
+     "2012-04-21",
+     "2021-12-04"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Ming Hong International, Inc.",
+   "stamp": "160526",
+   "truth": "2016-05-26",
+   "asOf": "2017-01-25",
+   "group": "says",
+   "says": "Manufacture date code: 160526",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1241-2017%22",
+   "now": {
+    "dates": [
+     "2016-05-26"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2016-05-26",
+     "2026-05-16"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2016-05-26",
+     "2026-05-16"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Gano Excel USA Inc",
+   "stamp": "290712",
+   "truth": "2012-07",
+   "asOf": "2014-02-19",
+   "group": "says",
+   "says": "Lot: 290712 (290712 MFG July 2012)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1477-2014%22",
+   "now": {
+    "dates": [
+     "2012-07-29"
+    ],
+    "result": "right"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-07-29",
+     "2029-07-12",
+     "2029-12-07"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2012-07-29",
+     "2029-07-12"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Super World Trading Inc.",
+   "stamp": "20270120",
+   "truth": "2027-01-20",
+   "asOf": "2026-04-08",
+   "group": "says",
+   "says": "EXP 20270120",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0641-2026%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2027-01-20"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2027-01-20"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "New York Wholesale Group",
+   "stamp": "VK 04",
+   "truth": "2022-07",
+   "asOf": "2025-04-30",
+   "group": "lot number",
+   "says": "Batch No: VK 04 Mfd. Date: July / 2022",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0723-2025%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "New York Wholesale Group",
+   "stamp": "GD 04",
+   "truth": "2022-07",
+   "asOf": "2025-04-30",
+   "group": "lot number",
+   "says": "Batch No: GD 04 Mfd. Date: July / 2022",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0722-2025%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Deseret Biologicals Inc",
+   "stamp": "020323126",
+   "truth": "2023-04",
+   "asOf": "2024-12-18",
+   "group": "lot number",
+   "says": "LOT 020323126 MFG 04/2023",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0262-2025%22",
+   "now": {
+    "dates": [
+     "2023-02-03"
+    ],
+    "result": "wrong"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2023-02-03",
+     "2023-03-02",
+     "2023-05-06"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2023-02-03",
+     "2023-03-02",
+     "2002-03-23"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "ReNew Life Formulas, Inc.",
+   "stamp": "49370",
+   "truth": "2012-08-07",
+   "asOf": "2015-04-22",
+   "group": "lot number",
+   "says": "Lot 49370, Exp. Date 8/2015 (Mfg date 8/7/2012)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1945-2015%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "ReNew Life Formulas, Inc.",
+   "stamp": "49413",
+   "truth": "2012-08-20",
+   "asOf": "2015-04-22",
+   "group": "lot number",
+   "says": "Lot 49413, Exp. Date 8/2015 (Mfg date 8/20/2012)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1946-2015%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Alex Kontos/Flavor-Pic Tomato Company",
+   "stamp": "3-182769",
+   "truth": "2025-05-07",
+   "asOf": "2025-06-11",
+   "group": "lot number",
+   "says": "Lot Number: 3-182769; Pack Date: May07",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0013-2025%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "International Flavors & Fragrances, Inc",
+   "stamp": "0004706362",
+   "truth": "2012-04-25",
+   "asOf": "2013-03-27",
+   "group": "lot number",
+   "says": "Batch 0004706362, and Production Date 04/25/2012.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1233-2013%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "International Flavors & Fragrances, Inc",
+   "stamp": "0004702577",
+   "truth": "2012-04-23",
+   "asOf": "2013-03-27",
+   "group": "lot number",
+   "says": "Batch 0004702577, and Production Date 04/23/2012.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1235-2013%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "P. East Trading Corp.",
+   "stamp": "FDS T499/18",
+   "truth": "2018-04",
+   "asOf": "2018-11-07",
+   "group": "lot number",
+   "says": "Lot No. FDS T499/18 with Production Date April 2018",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0348-2019%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Frunut Global Commodities LLC",
+   "stamp": "FDS T690/18",
+   "truth": "2018-10",
+   "asOf": "2019-07-31",
+   "group": "lot number",
+   "says": "Production Date: OCT 2018 Lot No. FDS T690/18",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1943-2019%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Onions 52",
+   "stamp": "1176574",
+   "truth": "2021-07-08",
+   "asOf": "2021-12-08",
+   "group": "lot number",
+   "says": "5# CTN, July 8, 1176574, 16078470. 5# CTN Pack date, lot codes, customer PO#",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0228-2022%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2021-06-25",
+     "2011-06-25",
+     "2001-06-25"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "Kwei Chow Sauce Industry Co., Ltd.",
+   "stamp": "SA1612",
+   "truth": "2016-10-20",
+   "asOf": "2017-04-12",
+   "group": "lot number",
+   "says": "Manufacturing dates 2016.10.20, 2016.01.28, 2017.01.10, 2016.12.12. ... Codes SA1612, SA1601, JAN092019, DEC112018",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1835-2017%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "SAN Corporation",
+   "stamp": "C1909182",
+   "truth": "2019-11",
+   "asOf": "2021-06-30",
+   "group": "lot number",
+   "says": "C1909182 MFG 11-2019",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0704-2021%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2019-09-18",
+     "2018-09-19"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2019-09-18",
+     "2019-07-09"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "KBF Inc",
+   "stamp": "KBF/05",
+   "truth": "2020-06-15",
+   "asOf": "2021-09-15",
+   "group": "lot number",
+   "says": "Batch code KBF/05 MFG 15.06.2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1004-2021%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "K & T Oriental Imports Inc.",
+   "stamp": "7227-7228",
+   "truth": "2018-11-08",
+   "asOf": "2018-12-19",
+   "group": "lot number",
+   "says": "lot number 7227-7228 with a production date of 11-8-2018",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0735-2019%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2017-08-15",
+     "2017-08-16",
+     "2007-08-15",
+     "2007-08-16"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "Schafer Fisheries",
+   "stamp": "14278",
+   "truth": "2013-07",
+   "asOf": "2016-10-19",
+   "group": "lot number",
+   "says": "Lot Number: 14278, 11945, 12562 ... Manufacture date: 7/2/2013, 7/23/2013.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0040-2017%22",
+   "now": {
+    "dates": [
+     "2014-10-05"
+    ],
+    "result": "wrong"
+   },
+   "before": {
+    "dates": [
+     "2014-10-05"
+    ],
+    "result": "wrong"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-10-05",
+     "1978-05-22"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-10-05"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "Iowa Corn Processors",
+   "stamp": "600-02-12",
+   "truth": "2019-03",
+   "asOf": "2019-05-08",
+   "group": "lot number",
+   "says": "Manufacture date range 3/11/2019 - 3/22/2019 Lots: 600-02-12, 600-02-13",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1311-2019%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Alfa Vitamins Laboratories, Inc.",
+   "stamp": "31453",
+   "truth": "2019-06",
+   "asOf": "2020-05-06",
+   "group": "lot number",
+   "says": "LOT 31453 MFG 06 2019",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0926-2020%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Adams Extract & Spice LLC",
+   "stamp": "25J000055805-01",
+   "truth": "2025-10-24",
+   "asOf": "2026-07-15",
+   "group": "lot number",
+   "says": "Lot: 25J000054451-01, 25J000055805-01, ... Manufacture Date: 8/11/2027, 10/24/2025,",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-1142-2026%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Inn Foods Inc.",
+   "stamp": "87151056",
+   "truth": "2015-04-30",
+   "asOf": "2015-08-12",
+   "group": "lot number",
+   "says": "Lot 87151056, 960 cases, packed on 4/30/15",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2935-2015%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Olam Edible Nuts",
+   "stamp": "15718-20",
+   "truth": "2021-05-11",
+   "asOf": "2021-09-08",
+   "group": "lot number",
+   "says": "Lot # 15718-20, MFG 5-11-2021",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0955-2021%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2018-06-06",
+     "2018-07-15"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Herb Garden Productions",
+   "stamp": "821009-009",
+   "truth": "2014-07",
+   "asOf": "2014-11-05",
+   "group": "lot number",
+   "says": "LOT#: 821009-009 EXP.:07/2015 Manufacture Date: 07/2014",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0083-2015%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "1982-10-09"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "Herb Garden Productions",
+   "stamp": "721002-013",
+   "truth": "2014-04",
+   "asOf": "2014-11-05",
+   "group": "lot number",
+   "says": "LOT#: 721002-013 EXP.:04/2017 Manufacture Date: 04/2014",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0081-2015%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Queso Palmita GP LLC",
+   "stamp": "PQ-1-0024",
+   "truth": "2026-04-22",
+   "asOf": "2026-10-14",
+   "group": "lot number",
+   "says": "Batch/lot code: PQ-1-0024. Manufacturing date: 04/22/2026.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0015-2027%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "S. Martinelli Harvest Facility",
+   "stamp": "0001100265",
+   "truth": "2023-05-04",
+   "asOf": "2023-07-12",
+   "group": "lot number",
+   "says": "Production Date 5/4/2023 Pallet/Batch 0001100265",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1017-2023%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Seeking Health LLC",
+   "stamp": "022221182",
+   "truth": "2021-09",
+   "asOf": "2022-10-26",
+   "group": "lot number",
+   "says": "LOT # 022221182, MFG 09/2021",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0048-2023%22",
+   "now": {
+    "dates": [
+     "2021-02-22"
+    ],
+    "result": "wrong"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "All American Seasonings, Inc.",
+   "stamp": "80681",
+   "truth": "2018-02-22",
+   "asOf": "2018-04-18",
+   "group": "lot number",
+   "says": "Lot 80681, Manufacture Date: February 22, 2018",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1008-2018%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2018-03-09",
+     "2008-03-08",
+     "1981-08-06"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2008-03-09",
+     "2018-03-09"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "New Algae Company",
+   "stamp": "EY1",
+   "truth": "2013-08",
+   "asOf": "2013-11-27",
+   "group": "lot number",
+   "says": "Lot EY1, manufacturing date of 8/2013.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0216-2014%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Marsee Foods Inc",
+   "stamp": "08 06",
+   "truth": "2018-08-06",
+   "asOf": "2018-09-05",
+   "group": "no year",
+   "says": "The master cases has a manufacturing dates: 08 06, 08 07, 08 08",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1852-2018%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2018-08-06",
+     "2018-06-08",
+     "2006-08",
+     "2008-06"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2018-08-06",
+     "2018-06-08",
+     "2006-08"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "TJs Place",
+   "stamp": "0825",
+   "truth": "2014-08-25",
+   "asOf": "2014-10-08",
+   "group": "no year",
+   "says": "Code represents month (08) and day (25) of expiration",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2539-2014%22",
+   "now": {
+    "dates": [
+     "2005-03-23"
+    ],
+    "result": "wrong"
+   },
+   "before": {
+    "dates": [
+     "2005-03-23"
+    ],
+    "result": "wrong"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-08-25",
+     "2025-08"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-08-25",
+     "2025-08"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Sage Creek Inc",
+   "stamp": "paterson 195 12:24",
+   "truth": "2012-07-13",
+   "asOf": "2013-04-17",
+   "group": "no year",
+   "says": "can code: paterson 195 12:24. This code is interpreted as: Paterson apricot type, Julian date 1955, and processing time.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1314-2013%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Sage Creek Inc",
+   "stamp": "fairtime 264 12:24",
+   "truth": "2012-09-20",
+   "asOf": "2013-04-17",
+   "group": "no year",
+   "says": "can code: fairtime 264 12:24. ... Julian date 264 or 265, and processing time.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1312-2013%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-09-20",
+     "2013-09-21"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Driscoll Watsonville",
+   "stamp": "0103910512",
+   "truth": "2015-05-12",
+   "asOf": "2015-06-24",
+   "group": "no year",
+   "says": "First 2 digits - Harvest location Next four digits: grower ranch number Final four digits: - Harvest date (month/day).",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2732-2015%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "1991-01-03",
+     "1991-03-01"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "Sysco Merchandising and Supply",
+   "stamp": "182",
+   "truth": "2021-07-01",
+   "asOf": "2021-11-24",
+   "group": "no year",
+   "says": "Julian Dates: 182 through 243",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0174-2022%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Sysco Merchandising and Supply",
+   "stamp": "243",
+   "truth": "2021-08-31",
+   "asOf": "2021-11-24",
+   "group": "no year",
+   "says": "Julian Dates: 182 through 243",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0173-2022%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2021-08-31",
+     "2020-08-31"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Albertsons Companies, Inc.",
+   "stamp": "009",
+   "truth": "2016-01-09",
+   "asOf": "2016-02-17",
+   "group": "no year",
+   "says": "Julian Date 009",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0563-2016%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Dfi Marketing Inc",
+   "stamp": "826",
+   "truth": "2012-08-26",
+   "asOf": "2012-10-10",
+   "group": "no year",
+   "says": "\"826\" is the packing date.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0014-2013%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Tasty Bake Inc",
+   "stamp": "213",
+   "truth": "2013-08-01",
+   "asOf": "2013-09-25",
+   "group": "no year",
+   "says": "Julian Dates 213-220 It interprets that product was made on August 1 through August 8.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1884-2013%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2013-08-01",
+     "2013-02-13"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2013-08-01",
+     "2003-08-01"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Pier-C Produce, Inc.",
+   "stamp": "DP479/218",
+   "truth": "2021-08-06",
+   "asOf": "2021-11-24",
+   "group": "no year",
+   "says": "Lot Code/Julian Code - DP479/218",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0177-2022%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Breadfarm",
+   "stamp": "122",
+   "truth": "2012-05-01",
+   "asOf": "2012-08-29",
+   "group": "no year",
+   "says": "\"122\", \"130\", \"137\", \"148\", \"165\". These are the julian dates that the dough was made,baked and packaged.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1967-2012%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-05-01",
+     "2011-05-02",
+     "2012-01-22",
+     "2012-12-02"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2012-05-01"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Prime Time International",
+   "stamp": "280",
+   "truth": "2016-10-06",
+   "asOf": "2016-12-14",
+   "group": "no year",
+   "says": "Julian date code sticker: 280",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0576-2017%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Bake Rite Rolls (Northeast Foods)",
+   "stamp": "304",
+   "truth": "2015-10-31",
+   "asOf": "2016-02-24",
+   "group": "no year",
+   "says": "Julian Code: 304, 305, Fresh Through Code: 11-11, 11-12",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0598-2016%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "CNC Noodle Corporation",
+   "stamp": "051",
+   "truth": "2026-02-20",
+   "asOf": "2026-03-18",
+   "group": "no year",
+   "says": "Lot code (Julian date): 051; 055",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0614-2026%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2026-02-20",
+     "2025-02-20"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "CNC Noodle Corporation",
+   "stamp": "047",
+   "truth": "2026-02-16",
+   "asOf": "2026-03-18",
+   "group": "no year",
+   "says": "Lot code (Julian date): 047; 054; 056; 058",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0613-2026%22",
+   "now": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  }
+ ]
+}

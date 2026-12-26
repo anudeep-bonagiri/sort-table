@@ -3,11 +3,12 @@
 //   node --env-file=.env.local measure/chatbot.mjs gemini-3.6-flash     one try per code, saves every reply
 //   node --env-file=.env.local measure/chatbot.mjs claude-haiku-5-5
 //   node measure/chatbot.mjs --score                                   scores the saved replies again. No key, no calls
-//   ... --fresh                                                        the same, on the 120 codes of December 26 in codes-fresh.json
+//   ... --fresh                                                        the same, on the 120 codes of December 26 in codes-fresh.json. --second: on codes-second.json
 //   ... --try "4193" 2026-12-24                                        one question that is not in the test, to check the wiring
 import { existsSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { datesIn, score } from "./score.mjs";
 
 const here = import.meta.dirname;
 const MODELS = ["gemini-3.6-flash", "claude-haiku-5-5"];
@@ -61,28 +62,11 @@ async function askBatch(model, texts) {
   }
 }
 
-/** The dates on the last DATE line. An empty list means it did not give one. */
-export function datesIn(reply) {
-  const line = reply.split("\n").filter((l) => /DATE\s*:/i.test(l)).at(-1) ?? "";
-  return { dates: [...new Set(line.match(/\d{4}-\d{2}(?:-\d{2})?/g) ?? [])], unsure: /can.?t tell|cannot tell|unsure|unknown/i.test(line) || !line };
-}
-
-// A source can give a full date, a month, a year, or a month and day with no year. An answer with only a month counts if the month is right.
-const same = (date, truth) => (/^\d{4}/.test(truth) ? date.startsWith(truth) || truth.startsWith(date) : date.endsWith(truth));
-
-/** One rule for the chatbot and for ours. */
-export function score(dates, unsure, row) {
-  const hit = dates.some((d) => same(d, row.truth));
-  if (hit) return dates.length === 1 ? "right" : "right, with more than one date";
-  if (row.dayNumberIs && dates.some((d) => same(d, row.dayNumberIs))) return "right by the digits, source is a day off";
-  if (!dates.length || unsure) return "asks a person";
-  return "wrong";
-}
 const KEYS = ["right", "right, with more than one date", "right by the digits, source is a day off", "asks a person", "wrong"];
 const count = (rows) => Object.fromEntries([["codes", rows.length], ...KEYS.map((k) => [k, rows.filter((r) => r.result === k).length])]);
 
 const args = process.argv.slice(2);
-const fresh = args.includes("--fresh") ? "-fresh" : "";
+const fresh = args.includes("--fresh") ? "-fresh" : args.includes("--second") ? "-second" : "";
 const codes = args.includes("--try") ? [] : JSON.parse(await readFile(path.join(here, `codes${fresh}.json`), "utf8"));
 const file = (m) => path.join(here, `chatbot${fresh}-${m}.json`);
 

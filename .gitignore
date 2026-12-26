@@ -37,3 +37,5 @@ docs/look.json
 docs/script.json
 measure/made-up-*/
 measure/real-photos/
+# company photos from FDA recall notices. Linked in measure/notice-photos.json, not copied here.
+measure/notice-photos/
