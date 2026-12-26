@@ -304,11 +304,11 @@ Mark 1 asked for 12 fewer to the lead. It got 18 fewer, so that one holds. Mark 
 
 The 3 came from two rules. "6 digits and a 3 digit batch" read `020323126` and `022221182` as February dates, and both were made months later. "A letter and 4 digits" read `C2215F` two ways, and that maker's letters start with A for April. Each of those rules rested on what one or two makers print.
 
-The replies are in `measure/chatbot-fresh-*.json` and every code with its result in `measure/versus-fresh.json`. To count this try again, check out commit 051a59e. The three replies cost $0.45.
+The replies are in `measure/chatbot-fresh-*.json` and every code with its result in `measure/versus-fresh.json`. To count this try again, check out commit 051a59e. The two sets of replies cost $0.45.
 
 ## 2026-12-26 The second try: written before the run
 
-The 120 codes are now practice codes, because they have been looked at. With the 49 and the 74 that makes 243. The rules were cut back to one idea: **a format stays only if at least two makers print it and none of the 243 goes against it.** Four formats went out, and 6 digits, 8 digits and month names may now also be a best by date up to 3 years ahead. On the 243 the rules that are left add 47 right dates and no wrong one. That is what they were tuned on, so again it proves nothing yet.
+The 120 codes are now practice codes, because they have been looked at. With the 49 and the 74 that makes 243. The rules were cut back to one idea: **a format stays only if at least two makers print it and none of the 243 goes against it.** Four formats went out, and 6 digits, 8 digits and month names may now also be a best by date up to 3 years ahead. On the 243 the rules that are left add 45 right dates and no wrong one. That is what they were tuned on, so again it proves nothing yet.
 
 **The test.** A second set of codes, `measure/codes-second.json`, from companies in none of the three sets so far: FDA filings that the first two searches missed, and pages on the open web where a maker, a recall notice, a university or a food bank says what a named brand's code means. A reader that has not seen the rules collects them while this is written, and the one who wrote the rules has not opened the list. The same three groups, the same question to the same two chatbots, the same scoring, one run.
 
