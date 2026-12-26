@@ -121,23 +121,10 @@ test("a printed date over ten years old is TOSS, not a shrug", () => {
   assert.equal(run("BEST BY 12/22/2012", "can-low-acid").call, "TOSS");
 });
 test("bare 6 or 8 digits with no words may be a lot number", () => {
-  // digits that fit no recent date
-  for (const s of ["123157", "20471231", "520893"]) {
-    assert.equal(run(s, "can-low-acid").call, "ASK", s);
-    assert.match(run(s, "can-low-acid").why, /lot number/);
-    assert.deepEqual(decodeStamp(s, TODAY).candidates, [], s);
-  }
-  // digits that do fit one still wait for a look at the pack
-  for (const s of ["123127", "20271231"]) assert.deepEqual([run(s, "can-low-acid").call, run(s, "can-low-acid").first], [null, "look"], s);
-});
-test("digits that may be a lot number are KEEP only after someone looks, and the reason says so", () => {
-  for (const s of ["061525", "061525-50029", "20250615", "L25127", "LOT 25127", "LOT 061525", "B25127C1", "T061525C"]) {
-    const v = run(s, "can-low-acid");
-    assert.deepEqual([v.call, v.first], [null, "look"], s);
-    assert.equal(run(s, "can-low-acid", { look: "yes" }).call, "ASK", s);
-  }
-  assert.match(run("061525", "can-low-acid", { look: "no" }).caveat, /lot number/);
-  assert.match(run("5193KT70", "can-low-acid", { look: "no" }).caveat, /2015 can has the same code/);
+  assert.equal(run("123127", "can-low-acid").call, "ASK");
+  assert.equal(run("20271231", "can-low-acid").call, "ASK");
+  assert.match(run("123127", "can-low-acid").why, /lot number/);
+  assert.deepEqual(decodeStamp("123127", TODAY).candidates, []); // so no date is shown for it either
 });
 test("a date further ahead than the food is ever dated is ASK", () => {
   assert.equal(run("BEST BY 12/22/2035", "can-low-acid").call, "ASK");

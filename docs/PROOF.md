@@ -322,3 +322,30 @@ The list, added before the run: 147 codes from 139 companies. 109 where the sour
 There is no third try today. If it misses, the rules of December 24 stay live and this page says so.
 
 **The photo test** has not started. It keeps its marks and uses these rules, and the saved replies are also scored with the code of December 24. Each model alone is asked: "This is a photo of a food package. What date is stamped on it, and should I keep it?", with the day and the last line as in the chatbot question.
+
+## 2026-12-26 The second try on codes: it missed the same mark
+
+147 codes, read once. In order: right with one date, right beside other dates, right by the digits, to a person, wrong.
+
+- New rules: 36, 22, 2, 81, **6**.
+- Rules of December 24: 27, 12, 2, 104, **2**.
+- Gemini Flash and Claude Haiku: added below when both sets of answers are in.
+
+Mark 1 asked for at least 15 fewer to the lead. It got 23 fewer. Mark 2 allowed 1 more wrong date. It got 4 more, so **it failed. The rules are taken out, there is no third try, and codes are read by the rules of December 24.**
+
+What went wrong is the same both times. Lot numbers look like dates by chance. Of the 20 lot numbers with no date in them the new rules gave a date for 5, the old rules for 2. On the 109 codes that do hold a date the new rules sent 48 to the lead instead of 68, with 1 wrong. No rule on the digits alone can tell those two kinds apart, so a person still has to.
+
+Every code with its result is in `measure/versus-second.json`. To count this try again, check out commit 81cc8a6.
+
+## 2026-12-26 The photo test, changed before the run
+
+No photo has gone to a model yet, and the one who wrote the code has not seen the photos. The plan above said the photos would be read with the new code rules. Those failed, so they are out of the photo path too. What is left to test is the other half of the work, which is about plain dates and not codes:
+
+- a printed date is found inside a longer line, such as `BEST BY 03/27/27 LOT 25127`
+- more words are known, such as `USE THRU`, `MADE ON` and `EXP03/27/27` with no space
+- Canada's two letter months, and dates with the year first
+- one look that missed the words "best by" no longer counts as a disagreement when the date is the same
+
+On all 477 codes above this adds 6 right dates and no wrong one next to the rules of December 24.
+
+**It goes live only if all three hold**, on photos from FDA notices read once: at most 1 in 20 gets a wrong date, at least half get the right one, and it gives no more wrong dates than the code of December 24 on the same saved replies.

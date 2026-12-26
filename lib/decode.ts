@@ -1,6 +1,5 @@
 // Date decoder. Spec: docs/DECODER_SPEC.md. Plain code, no AI, no network.
 import { fromDayOfYear, iso, MONTHS, parseIso, resolveYearDigit, sayDate, validYmd, daysInMonth, isLeap, WINDOW_YEARS } from "./dates.ts";
-import { readFormat, type Format } from "./formats.ts";
 
 export { fromDayOfYear, iso, parseIso, resolveYearDigit, sayDate, validYmd, daysInMonth, isLeap };
 
@@ -18,8 +17,7 @@ export interface Decoded {
   candidates: Candidate[]; // oldest first, no duplicates
   old: Candidate[]; // readings that are 11 to 16 years old, oldest first
   digits: string | null; // the digits, when the stamp is nothing but digits
-  code: boolean; // read from a maker's code, so the year can be a guess between decades, or the digits a lot number
-  format: Format | null; // the rule in lib/formats.ts that read it, if one did
+  code: boolean; // read as a day-of-year pack code, so the year is a guess between decades
   notes: string[]; // assumptions the screen must show
 }
 
@@ -70,27 +68,16 @@ function twoDigitYear(yy: number): number {
   return 2000 + yy;
 }
 
-/** Every date the stamp could mean. First the whole stamp as one date or code, then one printed date among other text, then the makers' formats. */
+/** Every date the stamp could mean. First the whole stamp as one date or code, then one printed date among other text. */
 export function decodeStamp(rawInput: string, today: string): Decoded {
   const raw = rawInput.toUpperCase().replace(/\bB\. ?B\./g, "BB ").replace(CANADA, (_, y, m, d) => `${y} ${MONTHS[CANADA_MONTHS.indexOf(m)]} ${d}`).replace(/\s+/g, " ").trim();
-  const whole = decodeWhole(raw, today), lot = /^(LOT|BATCH)/.test(whole.kindWords ?? "");
-  if (lot && /^\d+$/.test(whole.body)) whole.code = true; // digits after "lot" may be a count and no date, so someone looks first
+  const whole = decodeWhole(raw, today);
+  // Digits after the word lot may be a count and no date.
+  if (/^(LOT|BATCH)/.test(whole.kindWords ?? "") && !DATE_LIKE.test(whole.body)) return decodeWhole("", today, raw);
   if (whole.candidates.length || !/\d/.test(raw)) return whole;
   const part = onePrintedDate(raw, today);
-  if (part) return { ...part, raw };
-  // A maker's code has no words with it, or only "packed" words.
-  if (whole.kind !== null && whole.kind !== "pack") return whole;
-  const code = readFormat(whole.body, today, lot ? "lot" : whole.kind ? "packed" : "");
-  if (!code) return whole;
-  const ahead = code.dates.some((d) => d.iso > today);
-  return {
-    ...whole, candidates: unique(code.dates), old: unique(code.old), code: !(ahead && code.format.sure), format: code.format,
-    kind: ahead ? "unlabelled" : "pack", // nothing is packed in the future, so a date still ahead is one to use it by
-    notes: [],
-  };
+  return part ? { ...part, raw } : whole;
 }
-
-const unique = (dates: Candidate[]) => dates.filter((c, i) => dates.findIndex((x) => x.iso === c.iso) === i).sort((a, b) => a.iso.localeCompare(b.iso));
 
 /** "BEST BY 05/12/27 L2 14:33 PLANT 7": the date is plain, the rest is not one. Null when there is any doubt which date counts. */
 function onePrintedDate(raw: string, today: string): Decoded | null {
@@ -118,9 +105,9 @@ function onePrintedDate(raw: string, today: string): Decoded | null {
   return named[0] ?? seen[0];
 }
 
-function decodeWhole(raw: string, today: string): Decoded & { body: string } {
+function decodeWhole(raw: string, today: string, shown = raw): Decoded & { body: string } {
   const ty = parseIso(today).y;
-  const out: Decoded & { body: string } = { raw, kind: null, kindWords: null, candidates: [], old: [], digits: null, code: false, format: null, notes: [], body: "" };
+  const out: Decoded & { body: string } = { raw: shown, kind: null, kindWords: null, candidates: [], old: [], digits: null, code: false, notes: [], body: "" };
   if (!raw || raw === "UNREADABLE") return out;
 
   const spaced = raw.replace(GLUED, "$1 ");
@@ -139,7 +126,7 @@ function decodeWhole(raw: string, today: string): Decoded & { body: string } {
   out.body = body;
 
   if (out.kind === null && /^\d+$/.test(body)) out.digits = body;
-  // 6 or 8 bare digits with no words may be a lot number as easily as a date. lib/formats.ts reads them, with more care.
+  // 6 or 8 bare digits with no words may be a lot number as easily as a date, so no date is offered.
   if (out.digits && (body.length === 6 || body.length === 8)) return out;
 
   const found: Candidate[] = [];

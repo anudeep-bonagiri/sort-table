@@ -30,7 +30,7 @@ The words next to the date set the type. Matching ignores case.
 - `A MON B` with two 2 digit numbers: day A in year 20B, and year 20A day B, when each is a real date.
 - 6 digits after words such as BEST BY: MMDDYY, DDMMYY and YYMMDD, each kept when it is a real date.
 - 8 digits after words: YYYYMMDD, MMDDYYYY and DDMMYYYY, each kept when it is a real date.
-- 6 or 8 digits with no words may be a lot number. Section 4 says when they are read as a date.
+- 6 or 8 digits with no words may be a lot number, so they give no date.
 - `YYYY MON DD`: one meaning. After words, `MM DD YYYY` and `MM DD YY` with spaces are read like the same date with slashes, and `MM YYYY` like `MM/YYYY`.
 - Canada's two letter months (JA, FE, MR, AL, MA, JN, JL, AU, SE, OC, NO, DE) are read like the month names. The Canadian Food Inspection Agency publishes them.
 - `MONDDYY` with no spaces, such as `OCT1927`: one meaning. `OCT2027` is read as the month and the year.
@@ -56,27 +56,11 @@ A bare number of 4 or 5 digits is read as a pack code.
 - Some makers order the digits another way. The ones in the test are in `lib/orders.ts`: Bush Brothers (month, day, year, from a list from about 2001, so it may be out of date), Napoleon, Yerba Prima, Twin City Foods and Deli Star. The digits cannot show which order was used. Only the brand can.
 - Example: `4193` read on 2026-12-23 is day 193 of 2024, which is July 11, 2024. The other reading, day 419, is not valid.
 
-## 4. Codes with more on them than a date
+## 4. Unknown formats
 
-`lib/formats.ts` holds these. A rule is only in there when at least two makers printed codes that way in public notices and none of the 243 practice codes goes against it. One notice is linked in the file for each. A rule gives every date the digits could be, not the likeliest one.
+A clock time next to a code (`4193 23:16`) is left out first. Anything else returns no dates. That includes maker codes with letters such as `A70319R 23:16`, digits after the word LOT, an empty stamp and the word UNREADABLE.
 
-| Shape | Example | Who prints it |
-| --- | --- | --- |
-| 5 digits, year and day of the year, with a plant, a line or the word LOT around them | `B25127` | Peak Cocktails (FDA H-0203-2025), Peanut Processors, Ventura Foods and others |
-| the same shape with the shift first and one year digit is listed as a second date | `11002A` | Cucina Fresca (FDA F-2359-2012) |
-| 4 digits, year digit and day of the year, or the day first, with a plant after them | `3269KT70` | Pringles (FDA F-1476-2014), Harry & David (FDA F-0561-2013) |
-| 6 digits as month, day, year or year, month, day, alone or with a plant or a batch | `030122-50029`, `T041613C` | Cascade International (FDA F-0984-2023), Townsend Farms and 21 others |
-| 8 digits as a date, alone or with a letter in front | `20250710` | Super World Trading (FDA H-0643-2026), Mediterranean Food, Freedom Snacks |
-| month name run together with day, year and a plant or line | `420AUG071703` | J R Simplot (FDA F-3577-2017), Ito En |
-
-- Nothing over ten years old. A day of the year is the day it was packed, so it is never in the future. 6 or 8 digits and month names can also be a best by date, so those may lie up to 3 years ahead, unless the word packed stands in front.
-- With one digit for the year and letters around it, one of the dates has to be from the last 3 years, the longest limit on the chart. Otherwise any lot number would fit.
-- 6 digits with a letter beside them are read only when they fit month, day, year. Lot number `181121U` fits year first and was made in 2023.
-- 4 digits after the word LOT give no date. They are too often a count.
-- Any of these digits can also be a plain lot number, so a KEEP asks for a look at the pack first (section 5) and says why.
-- Tried and taken out, because a test on fresh codes caught them: a letter and 4 digits (`C2215F` is June 22, 2015 from a maker whose A is April), and 6 digits with a 3 digit batch (`020323126` was made in April).
-
-Everything else returns no dates: `A70319R 23:16`, 7, 9 or 10 digits in a row, a letter and 4 digits, a day of the year with no year, 4 digits with a dash and a number, an empty stamp and the word UNREADABLE. A clock time next to a code (`4193 23:16`) is left out first.
+Rules for codes with letters, batches or the word LOT around them were tried on December 26 and taken out. On two sets of fresh codes they gave too many wrong dates, because lot numbers look like dates by chance. The numbers are in docs/PROOF.md.
 
 ## 5. Verdict
 
@@ -123,11 +107,11 @@ An item counts toward "kept past its printed date" only when it has a printed da
 
 ## Not handled yet
 
-- Most codes only one maker uses, such as letters for the day or the year.
+- Maker specific codes with letters for months or plants.
 - `BEST USED BY`, `ENJOY BY` and other words not in section 1. A date after them counts as a date with no words, which is handled like best by. Next to a second date they stop the read.
 - Bare 4 digits meant as MMYY or MMDD, and maker orders nobody has published. They are read as day-of-year codes. A plain lot number can look like one too.
 - Orders with the day before the month after a year, such as YYYY/DD/MM. No maker in the test uses one.
 
 ## How it is measured
 
-`measure/codes.json` holds published codes with what the source says each one means. `node measure/run.mjs` scores the decoder on them twice: as of the day each source was published, and as if every one were found today. That result was made with the rules of December 24, kept in `measure/decode-dec24.ts`. `measure/codes-fresh.json` and `measure/codes-second.json` hold the codes collected on December 26 to test the rules in section 4. The results are in docs/PROOF.md and on the page /how-often-wrong.
+`measure/codes.json` holds published codes with what the source says each one means. `node measure/run.mjs` scores the decoder on them twice: as of the day each source was published, and as if every one were found today. That result was made with the rules of December 24, kept in `measure/decode-dec24.ts`. `measure/codes-fresh.json` and `measure/codes-second.json` hold 267 more, collected on December 26 to test rules that did not pass. The results are in docs/PROOF.md and on the page /how-often-wrong.

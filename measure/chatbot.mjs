@@ -71,7 +71,8 @@ const codes = args.includes("--try") ? [] : JSON.parse(await readFile(path.join(
 const file = (m) => path.join(here, `chatbot${fresh}-${m}.json`);
 
 if (args.includes("--score")) {
-  // The 136 were scored with the rules of December 24, and those stay the ones behind that result. The fresh codes are scored with both.
+  // The 136 were scored with the rules of December 24, and those stay the ones behind that result. The later sets are scored with today's code too.
+  // The rules that were tried and dropped are in the commits named in docs/PROOF.md, and their results in versus-fresh.json and versus-second.json.
   const before = (await import("./decode-dec24.ts")).decodeStamp, now = (await import("../lib/decode.ts")).decodeStamp;
   const ours = (decode) => codes.map((c) => { const dates = decode(c.stamp, c.asOf).candidates.map((x) => x.iso); return { ...c, dates, result: score(dates, false, c) }; });
   const table = fresh ? { now: ours(now), before: ours(before) } : { ours: ours(before) };
