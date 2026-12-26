@@ -312,6 +312,8 @@ The 120 codes are now practice codes, because they have been looked at. With the
 
 **The test.** A second set of codes, `measure/codes-second.json`, from companies in none of the three sets so far: FDA filings that the first two searches missed, and pages on the open web where a maker, a recall notice, a university or a food bank says what a named brand's code means. A reader that has not seen the rules collects them while this is written, and the one who wrote the rules has not opened the list. The same three groups, the same question to the same two chatbots, the same scoring, one run.
 
+The list, added before the run: 147 codes from 139 companies. 109 where the source says what the code means, 18 with a day and no year, 20 lot numbers with no date in them. 54 come from FDA filings and 93 from web pages, many of them news copies of USDA recall notices, because the USDA site refuses scripts. The search looked for sources that explain a code, so codes nobody explains are fewer here than on a shelf.
+
 **The rules go live only if both of these hold:**
 
 1. At least 10 in every 100 codes fewer go to the lead than with the rules of December 24.

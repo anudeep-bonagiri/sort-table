@@ -86,7 +86,7 @@ export function decodeStamp(rawInput: string, today: string): Decoded {
   return {
     ...whole, candidates: unique(code.dates), old: unique(code.old), code: !(ahead && code.format.sure), format: code.format,
     kind: ahead ? "unlabelled" : "pack", // nothing is packed in the future, so a date still ahead is one to use it by
-    notes: [`Read the way ${code.format.source} prints it: ${code.format.shape}.`],
+    notes: [],
   };
 }
 
