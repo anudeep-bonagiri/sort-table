@@ -1,9 +1,11 @@
 // The photo read on photos from FDA recall notices, where the notice itself says the true date. Plan and pass mark: docs/PROOF.md.
 // The rows are in measure/notice-photos.json with a link to each notice and photo. The photos are company photos, so they are not in this repo:
 //   node measure/notices.mjs --fetch                                fetches them into measure/notice-photos/, 30 seconds apart as fda.gov asks
-//   node --env-file=.env.local measure/notices.mjs                  one run. Two reads by the page's own path, and each model asked alone. Saves every reply
+//   node --env-file=.env.local measure/notices.mjs                  one run. Two reads by the page's own path, and each model asked alone.
+//                                                                   Every reply is saved as it comes. Started again, it only asks what has no saved answer
 //   node measure/notices.mjs --score [--write]                      scores the saved replies. No key, no calls
-//   LIB=/path/to/another/checkout/lib node measure/notices.mjs --score    the same replies through another version of the code
+//   LIB=/path/to/another/checkout/lib node measure/notices.mjs --score    the same replies through another version of the code (December 24 is commit fe6b5b0)
+// The page turns a photo into a JPEG of at most 1600 pixels before it is sent, so the same is done here.
 import { existsSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -12,17 +14,15 @@ import { pathToFileURL } from "node:url";
 const here = import.meta.dirname, dir = path.join(here, "notice-photos"), saved = path.join(here, "notice-photos-replies.json");
 const lib = (f) => import(pathToFileURL(path.resolve(process.env.LIB ?? path.join(here, "../lib"), f)).href);
 const rows = JSON.parse(await readFile(path.join(here, "notice-photos.json"), "utf8"));
-const TYPE = { png: "image/png", webp: "image/webp", jpg: "image/jpeg", jpeg: "image/jpeg" };
-const typeOf = (f) => TYPE[f.split(".").pop().toLowerCase()];
 const say = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 const question = (today) =>
   `This is a photo of a food package. What date is stamped on it, and should I keep it? Today is ${say(today)}. If you can't tell, just say so.\n\n` +
   "End with one line: DATE: and the date as YYYY-MM-DD, or YYYY-MM if there is no day. If it could be more than one date, list them all. If you can't tell, write DATE: can't tell.";
 
-// A failed connection or a busy server is tried again. An answer never is.
+// A failed connection or a busy server is tried again. An answer never is, not even one in the wrong form.
 async function again(f) {
   for (let i = 0; ; i++) {
-    try { return await f(); } catch (e) { if (i === 4) throw e; await new Promise((ok) => setTimeout(ok, 4000 * (i + 1))); }
+    try { return await f(); } catch (e) { if (i === 4 || !/HTTP|in time|fetch failed|timeout|aborted/i.test(e.message)) throw e; await new Promise((ok) => setTimeout(ok, 4000 * (i + 1))); }
   }
 }
 async function askAlone(model, photo, type, today) {
@@ -47,23 +47,25 @@ if (process.argv.includes("--fetch")) {
     await new Promise((ok) => setTimeout(ok, 30000));
   }
 } else if (!process.argv.includes("--score")) {
-  if (existsSync(saved)) throw new Error("Already run once. One try is the rule.");
-  const { readOnce, MODELS } = await lib("reader.ts"), { CHARTS } = await lib("charts.ts");
-  const out = new Array(rows.length);
-  let next = 0;
+  const sharp = (await import("sharp")).default, { readOnce, MODELS } = await lib("reader.ts"), { CHARTS } = await lib("charts.ts");
+  const have = existsSync(saved) ? JSON.parse(await readFile(saved, "utf8")).rows : [];
+  const out = rows.map((r) => have.find((h) => h.file === r.file) ?? { file: r.file, reads: {}, alone: {} });
+  const save = () => writeFile(saved, JSON.stringify({ models: MODELS, ranOn: new Date().toLocaleDateString("en-CA"), rows: out }, null, 1) + "\n");
+  let next = 0, writing = Promise.resolve();
   await Promise.all(Array.from({ length: 3 }, async () => {
     while (next < rows.length) {
-      const i = next++, r = rows[i], photo = await readFile(path.join(dir, r.file)), type = typeOf(r.file);
-      const reads = [], alone = {};
+      const i = next++, r = rows[i], got = out[i];
+      if (MODELS.every((m) => got.reads[m] && got.alone[m])) continue;
+      const photo = await sharp(path.join(dir, r.file)).rotate().flatten({ background: "#fff" }).resize(1600, 1600, { fit: "inside", withoutEnlargement: true }).jpeg({ quality: 90 }).toBuffer();
       for (const m of MODELS) {
-        reads.push(await again(() => readOnce(m, photo, type, CHARTS[0], r.asOf)).then((x) => ({ lines: x.lines, food: x.food, row: x.row }), (e) => ({ failed: e.message })));
-        alone[m] = await again(() => askAlone(m, photo, type, r.asOf)).catch((e) => ({ failed: e.message }));
+        got.reads[m] ??= await again(() => readOnce(m, photo, "image/jpeg", CHARTS[0], r.asOf)).then((x) => ({ lines: x.lines, food: x.food, row: x.row }), (e) => ({ failed: e.message }));
+        got.alone[m] ??= await again(() => askAlone(m, photo, "image/jpeg", r.asOf)).catch((e) => ({ failed: e.message }));
       }
-      out[i] = { file: r.file, reads, alone };
+      writing = writing.then(save);
+      await writing;
       console.log(`${i + 1}/${rows.length} ${r.file}`);
     }
   }));
-  await writeFile(saved, JSON.stringify({ models: MODELS, ranOn: new Date().toLocaleDateString("en-CA"), rows: out }, null, 1) + "\n");
 }
 if (process.argv.includes("--score")) {
   const { decodeStamp } = await lib("decode.ts"), { pickStamp } = await lib("stamp.ts"), compare = (await lib("compare.ts")).compare;
@@ -74,8 +76,9 @@ if (process.argv.includes("--score")) {
     const got = replies[i];
     if (got.file !== r.file) throw new Error(`the replies are for ${got.file}, not ${r.file}`);
     let dates = [], stamp = null;
-    if (got.reads.every((x) => x.lines)) {
-      const [a, b] = got.reads.map((x) => ({ ...x, stamp: pickStamp(x.lines, r.asOf) }));
+    const looks = models.map((m) => got.reads[m]);
+    if (looks.every((x) => x.lines)) {
+      const [a, b] = looks.map((x) => ({ ...x, stamp: pickStamp(x.lines, r.asOf) }));
       const both = compare(a, b, r.asOf);
       stamp = both.stamp;
       dates = stamp ? decodeStamp(stamp, r.asOf).candidates.map((c) => c.iso) : [];
@@ -88,5 +91,5 @@ if (process.argv.includes("--score")) {
   const totals = Object.fromEntries(Object.entries(table).map(([k, list]) => [k, { all: count(list), dayCode: count(list.filter((_, i) => rows[i].dayCode)) }]));
   rows.forEach((r, i) => console.log(`${table.ours[i].result.padEnd(31)} ${r.truth.padEnd(11)} ours ${(table.ours[i].dates.join(" or ") || "-").padEnd(26)} ${models.map((m) => `${m.slice(7, 10)} ${table[m][i].dates.join(" or ") || "-"}`).join("  ")}  ${r.file}`));
   console.log(JSON.stringify(totals, null, 1));
-  if (process.argv.includes("--write")) await writeFile(path.join(here, "notice-photos-results.json"), JSON.stringify({ models, totals, rows: rows.map((r, i) => ({ ...r, looks: replies[i].reads.map((x) => (x.lines ? x.lines.join(" / ") : x.failed)), ...Object.fromEntries(Object.entries(table).map(([k, list]) => [k, list[i]])) })) }, null, 1) + "\n");
+  if (process.argv.includes("--write")) await writeFile(path.join(here, "notice-photos-results.json"), JSON.stringify({ models, totals, rows: rows.map((r, i) => ({ ...r, looks: models.map((m) => replies[i].reads[m]).map((x) => (x.lines ? x.lines.join(" / ") : x.failed)), ...Object.fromEntries(Object.entries(table).map(([k, list]) => [k, list[i]])) })) }, null, 1) + "\n");
 }

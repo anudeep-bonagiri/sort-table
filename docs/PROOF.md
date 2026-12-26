@@ -361,3 +361,7 @@ No photo has gone to a model yet, and the one who wrote the code has not seen th
 On all 477 codes above this adds 6 right dates and no wrong one next to the rules of December 24.
 
 **It goes live only if all three hold**, on photos from FDA notices read once: at most 1 in 20 gets a wrong date, at least half get the right one, and it gives no more wrong dates than the code of December 24 on the same saved replies.
+
+**How the photos were gathered**, written before the run. 154 notices were opened on fda.gov, one page or photo every 30 seconds as the site asks. FDA's own archive of older notices, kept at archive-it.org, gave 85 more from 2012 to 2014, one request every 25 seconds. fda.gov refused some full size photos. The smaller copy that the notice page itself shows was used for those. A reader that has not seen the code picked the photos and wrote down the true dates. The one who wrote the code has not seen them. One slip: while the second set of codes was being collected, about 100 fda.gov pages were fetched faster than the site asks. That was stopped, and it had nothing to do with the photos.
+
+Each photo is turned into a JPEG of at most 1600 pixels first, as the page does. Every reply is saved as it comes. If the run is cut off, only photos with no saved answer are asked.
