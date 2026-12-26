@@ -1,0 +1,4569 @@
+{
+ "tried": {
+  "all": {
+   "codes": 147,
+   "right": 36,
+   "right, with more than one date": 22,
+   "right by the digits, source is a day off": 2,
+   "asks a person": 81,
+   "wrong": 6
+  },
+  "says": {
+   "codes": 109,
+   "right": 36,
+   "right, with more than one date": 22,
+   "right by the digits, source is a day off": 2,
+   "asks a person": 48,
+   "wrong": 1
+  },
+  "noYear": {
+   "codes": 18,
+   "right": 0,
+   "right, with more than one date": 0,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 18,
+   "wrong": 0
+  },
+  "lot": {
+   "codes": 20,
+   "right": 0,
+   "right, with more than one date": 0,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 15,
+   "wrong": 5
+  }
+ },
+ "before": {
+  "all": {
+   "codes": 147,
+   "right": 27,
+   "right, with more than one date": 12,
+   "right by the digits, source is a day off": 2,
+   "asks a person": 104,
+   "wrong": 2
+  },
+  "says": {
+   "codes": 109,
+   "right": 27,
+   "right, with more than one date": 12,
+   "right by the digits, source is a day off": 2,
+   "asks a person": 68,
+   "wrong": 0
+  },
+  "noYear": {
+   "codes": 18,
+   "right": 0,
+   "right, with more than one date": 0,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 18,
+   "wrong": 0
+  },
+  "lot": {
+   "codes": 20,
+   "right": 0,
+   "right, with more than one date": 0,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 18,
+   "wrong": 2
+  }
+ },
+ "gemini-3.6-flash": {
+  "all": {
+   "codes": 147,
+   "right": 20,
+   "right, with more than one date": 56,
+   "right by the digits, source is a day off": 4,
+   "asks a person": 60,
+   "wrong": 7
+  },
+  "says": {
+   "codes": 109,
+   "right": 20,
+   "right, with more than one date": 54,
+   "right by the digits, source is a day off": 3,
+   "asks a person": 29,
+   "wrong": 3
+  },
+  "noYear": {
+   "codes": 18,
+   "right": 0,
+   "right, with more than one date": 2,
+   "right by the digits, source is a day off": 1,
+   "asks a person": 15,
+   "wrong": 0
+  },
+  "lot": {
+   "codes": 20,
+   "right": 0,
+   "right, with more than one date": 0,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 16,
+   "wrong": 4
+  }
+ },
+ "claude-haiku-5-5": {
+  "all": {
+   "codes": 147,
+   "right": 29,
+   "right, with more than one date": 35,
+   "right by the digits, source is a day off": 2,
+   "asks a person": 66,
+   "wrong": 15
+  },
+  "says": {
+   "codes": 109,
+   "right": 27,
+   "right, with more than one date": 33,
+   "right by the digits, source is a day off": 1,
+   "asks a person": 39,
+   "wrong": 9
+  },
+  "noYear": {
+   "codes": 18,
+   "right": 2,
+   "right, with more than one date": 2,
+   "right by the digits, source is a day off": 1,
+   "asks a person": 13,
+   "wrong": 0
+  },
+  "lot": {
+   "codes": 20,
+   "right": 0,
+   "right, with more than one date": 0,
+   "right by the digits, source is a day off": 0,
+   "asks a person": 14,
+   "wrong": 6
+  }
+ },
+ "rows": [
+  {
+   "maker": "My Chai Inc",
+   "stamp": "RC080321-MCO",
+   "truth": "2021-08-03",
+   "asOf": "2024-11-13",
+   "group": "says",
+   "says": "Up until fall of 2023, expiration dates were 2 years from the date of production. ... RC080321-MCO 8/3/23",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0106-2025%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2021-08-03",
+     "2021-03-08",
+     "2008-03-21"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2008-03-21",
+     "2021-03-08",
+     "2021-08-03"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2021-03-08",
+     "2021-08-03"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Sevillo Fine Foods",
+   "stamp": "1782501",
+   "truth": "2025-06-27",
+   "asOf": "2026-04-01",
+   "group": "says",
+   "says": "Shelf life: 365 days (frozen) from date of manufacture ... Lot 1782501- expires 6/27/2026",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0616-2026%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Coastal Green Vegetable Company",
+   "stamp": "1431930067",
+   "truth": "2014-11-15",
+   "asOf": "2015-04-15",
+   "group": "says",
+   "says": "Prod Date  11/15/2014  1,000.00 lbs  1431930067",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1912-2015%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-11-15",
+     "2015-05-18"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-11-15",
+     "2015-05-18"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Sam Dry Fruits and Nuts Enterprises",
+   "stamp": "PK00459",
+   "truth": "2025-08",
+   "asOf": "2026-01-14",
+   "group": "lot number",
+   "says": "LOT #: PK00459 NET WEIGHT: 30 LBS PACK DATE: AUGUST/2025",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0357-2026%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Sam Dry Fruits and Enterprises",
+   "stamp": "RS100119",
+   "truth": "2018-08",
+   "asOf": "2018-11-14",
+   "group": "lot number",
+   "says": "Production Date: 8/2018 ... Lot number: RS100119.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0617-2019%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2019-01-10",
+     "2019-10-01",
+     "2010-01-19"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2010-01-19",
+     "2019-01-10",
+     "2019-10-01"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [
+     "2010-01-19",
+     "2019-01-10",
+     "2019-10-01"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "GH Imports",
+   "stamp": "YDD19108",
+   "truth": "2019-05",
+   "asOf": "2019-12-11",
+   "group": "lot number",
+   "says": "Manufacturing Date: May, 2019 ... LOT: YDD19108, Expiration Date: May 2021",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0204-2020%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2019-04-18",
+     "2019-10-08",
+     "2019-01-08"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2019-04-18"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [
+     "2019-04-18"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "The Hemisphere Group",
+   "stamp": "P95497",
+   "truth": "2014-11-03",
+   "asOf": "2015-07-01",
+   "group": "lot number",
+   "says": "The shelf life is 12 months from pack date which is November 3, 2014. ... Hemisphere Code No. P95497",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2736-2015%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Arthur Schuman Midwest",
+   "stamp": "313701A01",
+   "truth": "2013-05-18",
+   "asOf": "2013-06-05",
+   "group": "says",
+   "says": "Lot Code: 313701A01; Pack Size: 2/25#; Net Pounds: 50; PACK DATE: 05/18/13",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1465-2013%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2013-05-17",
+     "2003-05-17",
+     "2023-05-17"
+    ],
+    "result": "right by the digits, source is a day off"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Arro Corporation",
+   "stamp": "3323000/18-A",
+   "truth": "2016-11-30",
+   "asOf": "2017-02-08",
+   "group": "lot number",
+   "says": "Production date 11/30/16 ... Lot: 3323000/18-A, 18-B",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1377-2017%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Catsmo",
+   "stamp": "7420",
+   "truth": "2019-11-19",
+   "asOf": "2020-02-12",
+   "group": "lot number",
+   "says": "smoked salmon products manufactured on 11/19/19 by Catsmo Acquisition LLC ... Lot Codes:  7420; 7432",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0577-2020%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2020-07-04",
+     "2020-04-07"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Rama Food Manufacture",
+   "stamp": "1128A1",
+   "truth": "2022-09-26",
+   "asOf": "2022-11-16",
+   "group": "lot number",
+   "says": "Mfg. date: 09/26/22 ... Lot code: 1128A1",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0133-2023%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2018-04-22",
+     "2021-05-08"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "Nate's Fine Foods",
+   "stamp": "2162581",
+   "truth": "2025-08-04",
+   "asOf": "2025-11-05",
+   "group": "says",
+   "says": "PACK DATE: 08/04/2025 BEST BY: 08/04/2026 ... Lot: 2162581",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0142-2026%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Netuno USA",
+   "stamp": "121020",
+   "truth": "2020-10-12",
+   "asOf": "2021-01-20",
+   "group": "says",
+   "says": "Production Code: OCT/12/2020  Best if Used by: OCT/11/2022  Lot: 121020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0206-2021%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2020-12-10",
+     "2020-10-12",
+     "2012-10-20"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2020-12-10",
+     "2020-10-12",
+     "2012-10-20"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2012-10-20",
+     "2020-10-12",
+     "2020-12-10"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Ardent Mills",
+   "stamp": "6 305 SK",
+   "truth": "2016-10-31",
+   "asOf": "2017-07-19",
+   "group": "says",
+   "says": "produced on 10/31/16 ... Lot code-  6 305 SK",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2426-2017%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2016-10-31",
+     "2006-11-01",
+     "2005-06-30"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Bleating Heart Cheese",
+   "stamp": "14-0214",
+   "truth": "2014-02-14",
+   "asOf": "2015-02-11",
+   "group": "says",
+   "says": "produced between February 14, 2014 (coded 14-0214)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0950-2015%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-02-14",
+     "2014-08-02"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-02-14",
+     "2014-08-02"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Bliss Bros Dairy",
+   "stamp": "2059",
+   "truth": "2012-02-28",
+   "asOf": "2012-06-20",
+   "group": "says",
+   "says": "Julian date code 2059",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1407-2012%22",
+   "before": {
+    "dates": [
+     "2009-07-24",
+     "2012-02-28"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2009-07-24",
+     "2012-02-28"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Blue Bell Creameries",
+   "stamp": "082621222",
+   "truth": "2021-08-26",
+   "asOf": "2019-11-06",
+   "group": "says",
+   "says": "Code Date:  082621222, produced 8/26/19 in Sylacauga, AL ... Best By Date:  8/26/2021",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0078-2020%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2021-08-26",
+     "2021-08-10"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2021-08-26"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Brookshire Brothers",
+   "stamp": "0826",
+   "truth": "2016-03-22",
+   "asOf": "2016-06-22",
+   "group": "says",
+   "says": "Julian Dates 0826 thru 1206",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1486-2016%22",
+   "before": {
+    "dates": [
+     "2016-03-22"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2016-08-26",
+     "2026-08",
+     "2016-03-22"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2016-08-26",
+     "2026-08"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [
+     "2016-03-22"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "California Shellfish (Hallmark Fisheries)",
+   "stamp": "SCO 612 250 350 3 1 126 A 1 MCS C-50575",
+   "truth": "2019-05-06",
+   "asOf": "2019-07-17",
+   "group": "no year",
+   "says": "O = Year Produced ... 126 = Julian Date of the production day",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1535-2019%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Certified Smoked Fish",
+   "stamp": "188",
+   "truth": "2015-07-07",
+   "asOf": "2015-11-25",
+   "group": "no year",
+   "says": "Julian date:(lot#) 188",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0199-2016%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2015-07-07"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Cricket Creek Farm",
+   "stamp": "055",
+   "truth": "2023-02-24",
+   "asOf": "2023-07-12",
+   "group": "no year",
+   "says": "Batch #055 Produced Feb 24, 2023",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1022-2023%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Dancing Star",
+   "stamp": "0154",
+   "truth": "2014-01-15",
+   "asOf": "2014-11-12",
+   "group": "says",
+   "says": "Julian dates (0154, 0914, 0974, 0994, 1044",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0101-2015%22",
+   "before": {
+    "dates": [
+     "2010-06-03",
+     "2014-01-15"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2010-06-03",
+     "2014-01-15"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "DSM Nutritional Products",
+   "stamp": "20389-EPP",
+   "truth": "2012-02-07",
+   "asOf": "2012-06-20",
+   "group": "says",
+   "says": "Batch #20389-EPP  Plant #55-8822  Code 1742  Date produced 07 FEB 2012",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1399-2012%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Ducktrap River of Maine",
+   "stamp": "538003",
+   "truth": "2015-09-15",
+   "asOf": "2016-06-22",
+   "group": "says",
+   "says": "5  year (2015), 38 week, 00 batch during the day if more than one batch produced, 3 day of the week, 1 is Sunday so 3 would be Tuesday.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1528-2016%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Flora Inc",
+   "stamp": "13268 10314 19R8F 268:17:49",
+   "truth": "2013-09-25",
+   "asOf": "2013-12-25",
+   "group": "says",
+   "says": "LOT 1326810314;  19RF = Organic number  268:17:49 = Manufacturing date and time",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1110-2014%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2013-09-25",
+     "2014-10-31",
+     "2010-11-10"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Honey Bunchie",
+   "stamp": "D4",
+   "truth": "2015-07-27",
+   "asOf": "2016-08-10",
+   "group": "lot number",
+   "says": "Lot Production Date Best Buy Date  D4 7/27/2015  12/27/2015",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1871-2016%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Klein Foods",
+   "stamp": "918014C",
+   "truth": "2019-08-14",
+   "asOf": "2019-12-18",
+   "group": "lot number",
+   "says": "Lot code: 918014C, produced August 14th, 2019",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0331-2020%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Lloyd's Ice Cream (Lic's)",
+   "stamp": "102",
+   "truth": "2016-04-11",
+   "asOf": "2018-10-17",
+   "group": "no year",
+   "says": "Manufactured: 4 /11 /2016   6/25/2018 ... Codes: 102,123,193,235,277,37,100,191,212,310,352,176",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0027-2019%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "M-C McLane International",
+   "stamp": "1305",
+   "truth": "2023-06-08",
+   "asOf": "2024-05-22",
+   "group": "lot number",
+   "says": "manufactured 6/8/2023 Item# 7245444 Lots: 1305/1377",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1242-2024%22",
+   "before": {
+    "dates": [
+     "2015-05-10",
+     "2021-11-01"
+    ],
+    "result": "wrong"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2013-05",
+     "2013-11-01"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [
+     "2015-05-10",
+     "2021-11-01"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "Manufacturing Solutions International (Cool Tropics)",
+   "stamp": "226",
+   "truth": "2014-05-15",
+   "asOf": "2014-08-20",
+   "group": "lot number",
+   "says": "Batch 226 and 227, Manufactured 5/15/2014 and 5/16/2014.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2326-2014%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-08-14",
+     "2015-08-14"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Meijer",
+   "stamp": "271",
+   "truth": "2017-09-28",
+   "asOf": "2017-11-22",
+   "group": "no year",
+   "says": "Best By Date / Julian Code  10/14/17 - 271",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0246-2018%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2017-09-28",
+     "2016-09-27"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Newly Weds Foods",
+   "stamp": "BM654892",
+   "truth": "2018-02-09",
+   "asOf": "2018-04-04",
+   "group": "lot number",
+   "says": "NWF Product Lot Code  2/9/2018 I46008 Lbs, flv roast dark type BM654892",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0956-2018%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Osage Gardens",
+   "stamp": "266",
+   "truth": "2016-09-22",
+   "asOf": "2016-11-09",
+   "group": "no year",
+   "says": "Julian codes: 266, 269, 272, 274, & 279.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0375-2017%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2016-09-22",
+     "2015-09-23"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2016-09-22",
+     "2015-09-23",
+     "2017-09-23"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Pacific Golden Coast Trading",
+   "stamp": "062521",
+   "truth": "2021-06-25",
+   "asOf": "2022-03-16",
+   "group": "says",
+   "says": "lot code 062521, production date 6/25/21, exp 6/24/23",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0828-2022%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2021-06-25"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2021-06-25",
+     "2025-06-21"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2021-06-25"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "PreGel America",
+   "stamp": "381081U279N",
+   "truth": "2018-04-18",
+   "asOf": "2019-09-04",
+   "group": "says",
+   "says": "Lot 381081U279N Produced 04/18/2018 Best Before 04/17/2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2108-2019%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Rose Acre Farms",
+   "stamp": "011",
+   "truth": "2018-01-11",
+   "asOf": "2018-05-02",
+   "group": "no year",
+   "says": "LOT CODES with a Julian date ranged from 011 -  102",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1410-2018%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Schmidt Baking",
+   "stamp": "344",
+   "truth": "2017-12-10",
+   "asOf": "2018-03-07",
+   "group": "no year",
+   "says": "Julian code Dates are - 344, and 345",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0858-2018%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Shri Shiva Foods (MTR)",
+   "stamp": "15J27C",
+   "truth": "2015-10-27",
+   "asOf": "2016-12-28",
+   "group": "says",
+   "says": "LOT NO: 15J27C  MFD. 27.10.15",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0941-2017%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2015-07-27",
+     "2015-09-27",
+     "2015-10-27"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Six Dog (Owl Canyon eggs)",
+   "stamp": "93",
+   "truth": "2014-04-03",
+   "asOf": "2014-07-23",
+   "group": "no year",
+   "says": "with a packing date of 93, 94, 97, or 98. ... Expiration date of 5/18/14, 5/19/14, 5/22/14, or 5/23/14",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2176-2014%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Smith's Country Cheese",
+   "stamp": "4037",
+   "truth": "2014-02-06",
+   "asOf": "2014-07-02",
+   "group": "says",
+   "says": "Julian date Code: 4037",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2049-2014%22",
+   "before": {
+    "dates": [
+     "2014-02-06"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-02-06",
+     "2004-02-06"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-02-06",
+     "2004-02-06"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2014-02-06"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Something Special Deli-Foods",
+   "stamp": "10C3304",
+   "truth": "2013-10-31",
+   "asOf": "2015-12-02",
+   "group": "says",
+   "says": "10C3304  10C4013  10C5016  10C5197 (10=10.5oz, C=cranberry Chipotle, 5=2015, Julian date)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0326-2016%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Terri Lynn",
+   "stamp": "3180",
+   "truth": "2013-06-29",
+   "asOf": "2013-11-27",
+   "group": "says",
+   "says": "Julian Code: 3180",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0217-2014%22",
+   "before": {
+    "dates": [
+     "2010-11-14",
+     "2013-06-29"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2013-06-29",
+     "2010-11-14"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2013-06-29",
+     "2010-11-14",
+     "2000-11-14"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2010-11-14",
+     "2013-06-29"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "The Kroger Co (Fred Meyer bread)",
+   "stamp": "013",
+   "truth": "2017-01-13",
+   "asOf": "2017-03-08",
+   "group": "no year",
+   "says": "Julian Dates: 013 THRU 036",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1561-2017%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Tim Campbell Farm",
+   "stamp": "07MF2022520225",
+   "truth": "2020-08-12",
+   "asOf": "2020-10-14",
+   "group": "says",
+   "says": "Lot Code:07MF2022520225  Pack Date 20225",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0004-2021%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2020-08-12",
+     "2022-07"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Tradewind Foods de Puerto Rico",
+   "stamp": "LGOBA31154",
+   "truth": "2015-07-30",
+   "asOf": "2017-05-10",
+   "group": "says",
+   "says": "Lots: LGOBA31154, LGOBA51153  Manufactured: 7/30/15 and 12/16/15",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2164-2017%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Twin Sisters Creamery",
+   "stamp": "250527B",
+   "truth": "2025-05-27",
+   "asOf": "2025-11-26",
+   "group": "says",
+   "says": "#450 Made on 5/27/2025 - Batch Code 250527B",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0193-2026%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-05-27",
+     "2027-05-25"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2025-05-27",
+     "2027-05-25"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Kinnikinnick",
+   "stamp": "2014AU10",
+   "truth": "2014-08-10",
+   "asOf": "2014-02-19",
+   "group": "says",
+   "says": "Up to and including Best Before 2014AU10, 20140810, and 140810..",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1488-2014%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-08-10"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2014-08-10"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Kinnikinnick",
+   "stamp": "140810",
+   "truth": "2014-08-10",
+   "asOf": "2014-02-19",
+   "group": "says",
+   "says": "Up to and including Best Before 2014AU10, 20140810, and 140810..",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1488-2014%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-08-10",
+     "2010-08-14",
+     "2014-10-08"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-08-10",
+     "2010-08-14",
+     "2014-10-08"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2010-08-14",
+     "2014-08-10"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "United Trading (Gazab)",
+   "stamp": "SBN1612",
+   "truth": "2016-11-22",
+   "asOf": "2017-09-13",
+   "group": "lot number",
+   "says": "Lot#: SBN1612, Sanitary #6500D00045, MFD: 11-22-2016",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3532-2017%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Weis Markets (Klein's ice cream)",
+   "stamp": "0302",
+   "truth": "2020-10-28",
+   "asOf": "2021-02-03",
+   "group": "says",
+   "says": "Julian code  0302",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0220-2021%22",
+   "before": {
+    "dates": [
+     "2012-01-30",
+     "2020-10-28"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2021-03-02",
+     "2021-02-03"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [
+     "2012-01-30",
+     "2020-10-28"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Willamette Hazelnut",
+   "stamp": "112200",
+   "truth": "2022-03-07",
+   "asOf": "2023-05-24",
+   "group": "lot number",
+   "says": "Lot Code Production Date          Expiration date  112200 3/7/2022",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0892-2023%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2000-11-22"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Winter Gardens Quality Foods",
+   "stamp": "248",
+   "truth": "2020-07-08",
+   "asOf": "2020-08-05",
+   "group": "lot number",
+   "says": "Lot # 248   Manufactured on 7/8/2020 Use By: 07/26/2020",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1046-2020%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Abdallah Candies",
+   "stamp": "5694-78645-0",
+   "truth": "2025-07-22",
+   "asOf": "2025-09-24",
+   "group": "lot number",
+   "says": "Packed On (YYMMDD):  25-07-22. ... Bulk Lot #:  5694-78645-0",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0580-2025%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Davis Chocolate",
+   "stamp": "GMPBMO-25/FTORK-DCPC-13",
+   "truth": "2018-02",
+   "asOf": "2018-04-25",
+   "group": "lot number",
+   "says": "lot GMPBMO-25/FTORK-DCPC-13 was produced starting February 8, 2018 and finishing on February 14, 2018.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1108-2018%22",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Mr. Spice",
+   "stamp": "24177",
+   "truth": "2024-06-25",
+   "asOf": "2024-07-31",
+   "group": "says",
+   "says": "These five digits in total will tell you the exact manufacturing date (“24177” = June 25, 2024)",
+   "url": "https://lang-pharma-r33p.squarespace.com/faq-3",
+   "before": {
+    "dates": [
+     "2024-06-25"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2024-06-25"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2024-06-25"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2024-06-25"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Wilton",
+   "stamp": "21114",
+   "truth": "2021-04-24",
+   "asOf": "2021-10-09",
+   "group": "says",
+   "says": "the 114 th day of 2021 was April 24 th , meaning April 24, 2021 is the manufactured date for the food item",
+   "url": "https://wilton.com/how-to-read-wilton-manufacturing-dates/",
+   "before": {
+    "dates": [
+     "2014-07-30",
+     "2021-04-24"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2021-04-24",
+     "2021-01-14",
+     "2021-11-04"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2021-04-24"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2014-07-30",
+     "2021-04-24"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Katadyn (Gourmet Reserve cans)",
+   "stamp": "99101 MOUNTAIN CHILI 03113-6226",
+   "truth": "2013-01-31",
+   "asOf": "2019-10-07",
+   "group": "says",
+   "says": "031 represents the calendar day of the year or January 31st. 13 represents the year produced.",
+   "url": "https://support.katadyngroup.com/043302-How-do-I-read-the-date-code-on-your-products",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2003-04-23",
+     "2010-11-07",
+     "2013-03-11"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "The Coffee Bean & Tea Leaf",
+   "stamp": "L24165",
+   "truth": "2024-06-13",
+   "asOf": "2024-07-31",
+   "group": "says",
+   "says": "the 165th day of 2024 is June 13th. So, the coffee in this example was roasted on June 13, 2024.",
+   "url": "https://www.papelespresso.com/?p=36686",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2024-06-13"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2024-06-13"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2024-06-13"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "SoPakCo (MRE)",
+   "stamp": "0004",
+   "truth": "2010-01-04",
+   "asOf": "2015-10-31",
+   "group": "says",
+   "says": "the 0004 date code means it was packaged on January 4 th , 2010",
+   "url": "https://offgridweb.com/preparation/mre-date-codes",
+   "before": {
+    "dates": [
+     "2010-01-04"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2010-01-04"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Briess Malt & Ingredients",
+   "stamp": "201117",
+   "truth": "2020-11-17",
+   "asOf": "2020-12-31",
+   "group": "says",
+   "says": "20 = 2020 | 11 = November | 17 = 17th day of the month ... This product was produced on November 17, 2020.",
+   "url": "https://brewingwithbriess.com/order-info/lot-codes/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2020-11-17",
+     "2017-11-20",
+     "2011-11"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2020-11-17",
+     "2017-11-20"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2017-11-20",
+     "2020-11-17"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "SunRidge Farms",
+   "stamp": "0152643",
+   "truth": "2026-01-15",
+   "asOf": "2026-02-28",
+   "group": "says",
+   "says": "First 3 digits: Day of the year ... Next 2 digits: Year ... Example: 0152643 = January 15, 2026",
+   "url": "https://shopsunridgefarms.com/?p=1982",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-01-15",
+     "2026-01-05"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Chelsea Milling (Jiffy)",
+   "stamp": "J2171B",
+   "truth": "2012-06-19",
+   "asOf": "2012-07-31",
+   "group": "says",
+   "says": "“J2171B” indicates that the product was produced on the “J” line on the 171st ... day of 2012",
+   "url": "https://www.jiffymix.com/images/pdfs/How_Fresh_Is_Your_Jiffy_product.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-06-19",
+     "2002-06-20"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2012-06-19"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Cherry Republic",
+   "stamp": "24032",
+   "truth": "2024-02-01",
+   "asOf": "2024-03-31",
+   "group": "says",
+   "says": "24032 means the product was made on February 1, 2024 (the 32nd day of 2024)",
+   "url": "https://support-desk.gorgias.help/en-US/how-to-understand-the-expiration-code-on-your-products-524384",
+   "before": {
+    "dates": [
+     "2024-02-01"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2024-02-01",
+     "2022-03-24"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2024-02-01",
+     "2024-03-02"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2024-02-01"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "OFD Foods (Mountain House)",
+   "stamp": "15312",
+   "truth": "2015-11-08",
+   "asOf": "2015-12-31",
+   "group": "says",
+   "says": "Year of manufacture = 2015 Day of the year = 312 (November 8)",
+   "url": "https://cdn.shopify.com/s/files/1/0085/1171/7440/files/how-to-determine-mountain-house-manufacturing-age.pdf",
+   "before": {
+    "dates": [
+     "2012-06-01",
+     "2015-11-08"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2015-11-08",
+     "2012-03-15"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2015-11-08"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2012-06-01",
+     "2015-11-08"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Lipton Tea",
+   "stamp": "4J24",
+   "truth": "2004-10-24",
+   "asOf": "2004-11-30",
+   "group": "says",
+   "says": "The first number is the year, the next letter is the month and the next two numbers are the day of the month. ... 4J24 is October 24, 2004",
+   "url": "https://www.lipton.com/us/en/faqs/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2004-10-24",
+     "2004-09-24"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2004-09-24"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Crisco (J.M. Smucker)",
+   "stamp": "4 122 420 0321",
+   "truth": "2004-05-01",
+   "asOf": "2004-06-30",
+   "group": "says",
+   "says": "the 4 in our example code means it was made in 2004 ... the 122 (or one hundred and twenty second day) is May 2 (May 1 during Leap Year)",
+   "url": "https://crisco.com/frequently-asked-questions/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2004-05-01",
+     "1994-05-02"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Ocean Spray",
+   "stamp": "H4186CJ213:26",
+   "truth": "2014-07-05",
+   "asOf": "2014-08-31",
+   "group": "says",
+   "says": "BEST BEFORE 31DEC15 ... 4 = Year produced ... 186 = Julian Date",
+   "url": "https://www.oceanspray.com/faq",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Ocean Spray",
+   "stamp": "DEC3115T22006",
+   "truth": "2015-12-31",
+   "asOf": "2016-01-31",
+   "group": "says",
+   "says": "DEC = Month of the year (December) ... 31 = Day of the month ... 15= Year (2015) ... T = Production facility",
+   "url": "https://www.oceanspray.com/faq",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2015-12-31"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2015-12-31"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2015-12-31"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Winland Foods (Creamette)",
+   "stamp": "FEB1112HBY",
+   "truth": "2012-02-11",
+   "asOf": "2012-03-31",
+   "group": "says",
+   "says": "The best by date (example: FEB1112HBYs read as follows: February 11, 2012. The letters following the date are plant information.",
+   "url": "https://creamette.com/faq/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-02-11",
+     "2011-02-12"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2012-02-11",
+     "2012-02"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2012-02-11"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Winland Foods (Mueller's)",
+   "stamp": "070116",
+   "truth": "2016-07-01",
+   "asOf": "2016-08-31",
+   "group": "says",
+   "says": "MMDDYY with the first two digits representing the month, the next two the date and the last two the year. For example, 070116 would reference July 1, 2016.",
+   "url": "https://www.muellerspasta.com/faqs/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2016-07-01",
+     "2016-01-07",
+     "2007-01-16"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2016-07-01",
+     "2016-01-07",
+     "2007-01-16"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2007-01-16",
+     "2016-01-07",
+     "2016-07-01"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Country Pure Foods",
+   "stamp": "E 2769D2 20:59 L2",
+   "truth": "2019-10-03",
+   "asOf": "2019-11-30",
+   "group": "says",
+   "says": "276 = Julian calendar date, October 3rd ... 9 = Year (last digit), 2019",
+   "url": "https://www.countrypure.com/faqs/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Diamond of California",
+   "stamp": "10120107331",
+   "truth": "2020-04-16",
+   "asOf": "2020-05-31",
+   "group": "says",
+   "says": "10120107331, means the product was packaged on April 16, 2020",
+   "url": "https://www.diamondnuts.com/frequently-asked-questions/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Durkee",
+   "stamp": "128 A9B",
+   "truth": "2019-05-07",
+   "asOf": "2019-06-30",
+   "group": "says",
+   "says": "The first three characters indicate the day of the year the product was packed. ... 128 = May 7th ... 9 = 2019",
+   "url": "https://durkeefoodservice.com/spice-101/storage/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2019-05-08",
+     "2019-12-08"
+    ],
+    "result": "right by the digits, source is a day off"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Spice Islands",
+   "stamp": "9E",
+   "truth": "1999-05",
+   "asOf": "1999-06-30",
+   "group": "says",
+   "says": "The first character stands for the last ... Next is a letter, which stands for the month ... 9E, the spice was packaged in May 1999",
+   "url": "https://www.razzledazzlerecipes.com/office/spice.htm",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "1989-05",
+     "1999-05"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "McCormick",
+   "stamp": "0310E",
+   "truth": "1995-07",
+   "asOf": "1995-08-31",
+   "group": "says",
+   "says": "divide the other three digits by 50 ... if the code says 0310E, the container was filled in July 1995",
+   "url": "https://www.razzledazzlerecipes.com/office/spice.htm",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "NECCO",
+   "stamp": "307191",
+   "truth": "2009-03-12",
+   "asOf": "2009-04-30",
+   "group": "says",
+   "says": "3 is Mass. company, 071 is the 71st day of the year, 9 is the year 2009",
+   "url": "https://www.candywrapperarchive.com/candy-collector/reading-candy-bar-freshness-codes/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2019-11-03",
+     "1991-11-03"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Eggland's Best (liquid egg whites)",
+   "stamp": "3019G",
+   "truth": "2013-01-19",
+   "asOf": "2013-02-28",
+   "group": "says",
+   "says": "3 tells you what year (2013), while 019 tells you what day in that year according to the Julian calendar. The G, tells you which plant",
+   "url": "https://www.egglandsbest.com/faqs/read-egglands-best-100-liquid-egg-whites-product-code",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2013-01-19",
+     "2009-10-28",
+     "2003-01-19"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2013-01-19",
+     "2003-01-19"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2009-10-28",
+     "2013-01-19"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Lagunitas",
+   "stamp": "154 7",
+   "truth": "2017-06-03",
+   "asOf": "2017-06-24",
+   "group": "says",
+   "says": "would signify that the beer was bottled on the 154th day of 2017, or June 3",
+   "url": "https://www.bangordailynews.com/2017/06/24/living/why-its-so-hard-to-figure-out-when-bottled-and-canned-beer-is-fresh/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2017-06-03"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2017-06-03"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Mike's Hard Lemonade",
+   "stamp": "A0120",
+   "truth": "2020-01-01",
+   "asOf": "2025-05-20",
+   "group": "says",
+   "says": "Batch Code Example: A0120 XXFL ... A Month January 01 Day 1st 20 Year 2020",
+   "url": "https://ussupport.mikeshard.com/en/support/solutions/articles/36000261348-how-do-you-read-the-batch-code-",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Mr. Beer",
+   "stamp": "16512",
+   "truth": "2012-06-13",
+   "asOf": "2014-12-01",
+   "group": "says",
+   "says": "16512 means that it was packaged on the 165th day of 2012, or June 13, 2012",
+   "url": "https://mrbeer.freshdesk.com/support/solutions/articles/5000515886-what-do-the-numbers-on-the-yeast-mean-",
+   "before": {
+    "dates": [
+     "2012-06-13"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-06-13",
+     "2012-05-16",
+     "2016-05-12"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2012-06-13"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2012-06-13"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Furmano Foods",
+   "stamp": "A9040",
+   "truth": "2009-02-09",
+   "asOf": "2017-03-07",
+   "group": "says",
+   "says": "The year of manufacture is the second character: 9 (2009). ... 040 (February 9)",
+   "url": "https://www.webstaurantstore.com/documents/specsheets/product_specification_-_black_eyed_peas.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2009-02-09",
+     "1999-02-09"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Furmano Foods",
+   "stamp": "A19040",
+   "truth": "2019-02-09",
+   "asOf": "2025-07-08",
+   "group": "says",
+   "says": "The year of manufacture is the second character: 19 (2019). ... 040 (February 9)",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/106700250_nutrition.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2010-07-09",
+     "2020-07-08"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [
+     "2019-02-09"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "TCHO Ventures",
+   "stamp": "10273",
+   "truth": "2023-01-27",
+   "asOf": "2023-09-26",
+   "group": "says",
+   "says": "027 - 27th day of the year ... 3 - last digit of the year for 2023",
+   "url": "https://catalog.webstaurantstore.com/documents/nutrition/mosaic.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2023-10-27",
+     "2010-09-30",
+     "2021-01-27"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2010-09-30"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Franklin Farms East",
+   "stamp": "7104.20D15.1",
+   "truth": "2020-04-15",
+   "asOf": "2023-11-30",
+   "group": "says",
+   "says": "20 represents the year of production (2020). ... D = April ... 15 represents the day of production",
+   "url": "https://catalog.webstaurantstore.com/documents/pdf/fra240-lot-codes.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Judee's (dried egg yolk)",
+   "stamp": "8085X-7",
+   "truth": "2018-03-26",
+   "asOf": "2018-04-30",
+   "group": "says",
+   "says": "Case Coding MFG 26 MAR 18 LOT 8085X-7 ... LOT NUMBER 8085X-7 = 8TH YEAR, 85TH JULIAN DATE",
+   "url": "https://www.webstaurantstore.com/documents/pdf/egg_yolk_spec_sheet.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2018-03-26",
+     "2008-03-25"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2018-03-26",
+     "2008-03-25"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Blanched slivered almonds 321088 (WebstaurantStore supplier)",
+   "stamp": "14032",
+   "truth": "2014-02-01",
+   "asOf": "2025-07-25",
+   "group": "says",
+   "says": "Best by date in MM/DD/YY format (example: 10/05/14) and Julian pack date ... (example: 14032)",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/htp087almbs5_321088_-_blanched_slivered_almonds_updated_.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-02-01",
+     "2022-03-14",
+     "2032-03-14",
+     "2032-05-19"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-02-01"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Atalanta Corporation",
+   "stamp": "XX0222 12009",
+   "truth": "2012-01-09",
+   "asOf": "2012-02-08",
+   "group": "says",
+   "says": "XX0222 YYJJJ, example: XX0222 12009 (2012 Jan 9)",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/107770222.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-01-09",
+     "2012-02-22"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2012-01-09",
+     "2009-04-30"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Agrocorp (Casa Diva, sold by Atalanta)",
+   "stamp": "LT00124",
+   "truth": "2024-01-01",
+   "asOf": "2024-03-19",
+   "group": "says",
+   "says": "LT00124: LT: lot number ... 24: corresponding to the year 2024",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/107990150_nutrition.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2024-01-01"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Seviroli Foods",
+   "stamp": "9119",
+   "truth": "2009-04-29",
+   "asOf": "2012-04-03",
+   "group": "says",
+   "says": "PACKAGE CODE 9119 = (2009, April 29)",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/75120+cheese+manicotti.pdf",
+   "before": {
+    "dates": [
+     "2009-04-29"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2009-04-29",
+     "1999-04-29"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2009-04-29",
+     "2019-04-29"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2009-04-29"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Phillips Syrup",
+   "stamp": "31179",
+   "truth": "2017-11-15",
+   "asOf": "2017-12-31",
+   "group": "says",
+   "says": "DYDYD (follows the Julian date format) (example: November 15, 2017 = 31179)",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/711dipcherry__specsheet.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Lesaffre (Red Star baking powder)",
+   "stamp": "P070521A",
+   "truth": "2021-07-05",
+   "asOf": "2022-08-26",
+   "group": "says",
+   "says": "month, date and year of manufacture (e.g. July 5th, 2021)",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/bakingpowder17620nutrition.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2021-07-05",
+     "2021-05-07"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2021-07-05",
+     "2021-05-07",
+     "2007-05-21"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2021-05-07",
+     "2021-07-05"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Lesaffre (Safmex yeast)",
+   "stamp": "P 01 13 LOT 12345/2",
+   "truth": "2013-01",
+   "asOf": "2013-02-28",
+   "group": "says",
+   "says": "P 01 13 LOT 12345/2 indicates the lot was produced in January 2013",
+   "url": "https://www.webstaurantstore.com/documents/pdf/yeast15910nongmo.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2013-01",
+     "2013-01-13"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2013-01",
+     "2013-01-13"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Eli's Cheesecake",
+   "stamp": "25001",
+   "truth": "2025-01-01",
+   "asOf": "2025-03-04",
+   "group": "says",
+   "says": "25001 represents January 1, 2025",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/108eli238410_nutrition.pdf",
+   "before": {
+    "dates": [
+     "2025-01-01"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-01-01"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2025-01-01"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2025-01-01"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Supreme Oil Company (Pro-Fry)",
+   "stamp": "041806",
+   "truth": "2006-04-18",
+   "asOf": "2006-05-31",
+   "group": "says",
+   "says": "Date code is Six–digit date. ... MM - MONTH, DD – DAY, YY – YEAR",
+   "url": "https://www.webstaurantstore.com/documents/specsheets/pro_fry_zero_tds._104012.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2006-04-18"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2006-04-18"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2006-04-18"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Oregon Fruit Company",
+   "stamp": "240711 1643",
+   "truth": "2024-07-11",
+   "asOf": "2026-01-08",
+   "group": "says",
+   "says": "Example: 240711 1643 = July 11, 2024 at 4:43 pm",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/oregon_fruit_in_hand_92906_prickly_pear_velvet_nutrition.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2024-07-11",
+     "2024-11-07",
+     "2011-07-24"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2024-07-11"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Just Bagels",
+   "stamp": "305 22",
+   "truth": "2022-11-01",
+   "asOf": "2022-11-01",
+   "group": "says",
+   "says": "Lot Number: 305 22 (Julian Date + Year= NOV 1, 2022)",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/876jus201315.pdf",
+   "before": {
+    "dates": [
+     "2022-11-01"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2022-11-01",
+     "2022-03-05",
+     "2022-05-03"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2022-11-01"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2022-11-01"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Aspire Bakeries (Alsip)",
+   "stamp": "23 AL3 006 14:23",
+   "truth": "2023-01-06",
+   "asOf": "2024-06-06",
+   "group": "says",
+   "says": "23 = Last two digits of current year ... 006 = Julian date (006 = 1/6/23)",
+   "url": "https://www.webstaurantstore.com/documents/pdf/24696.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Maple Leaf Farms (duck, Indiana)",
+   "stamp": "90600300",
+   "truth": "2019-03-01",
+   "asOf": "2019-03-01",
+   "group": "says",
+   "says": "For product produced on March 01, 2019 at P-300, 90600300.",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/tech_sheet-003010035_mlf_nat_duck_cl35_fz_1_.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Kunzler & Company",
+   "stamp": "8051",
+   "truth": "2018-02-20",
+   "asOf": "2018-03-31",
+   "group": "says",
+   "says": "Julian Date in YDDD format - 8051 is 2/20/18",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/2916_pre-cooked_bacon_strips_2.20.18_inside_pack_change_3_to_2_11.1.18.pdf",
+   "before": {
+    "dates": [
+     "2018-02-20"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2018-02-20"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2018-02-20"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2018-02-20"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "TR Toppers",
+   "stamp": "25811 15:32 S461-100",
+   "truth": "2011-09-15",
+   "asOf": "2017-02-08",
+   "group": "says",
+   "says": "JJJ = Production Julian Date 258 = September 15; Y = Last Digit of Year 1 = 2011",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/tr_toppers_s461-100_chopped_snickers_nutrition.pdf",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Idan Foods",
+   "stamp": "09010",
+   "truth": "2009-01-10",
+   "asOf": "2010-01-01",
+   "group": "says",
+   "says": "09010 refers to January 10th, 2009",
+   "url": "https://www.webstaurantstore.com/documents/specsheets/texas_fried_chicken_breading.pdf",
+   "before": {
+    "dates": [
+     "2009-01-10"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2009-01-10",
+     "2010-01-09",
+     "2010-03-31",
+     "2010-09-01"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2009-01-10"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2009-01-10"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Golden Barrel",
+   "stamp": "13158",
+   "truth": "2013-06-07",
+   "asOf": "2013-07-31",
+   "group": "says",
+   "says": "Example: 13158, where 13 = last 2 digits of year, 158 = Julian date",
+   "url": "https://www.webstaurantstore.com/documents/pdf/104sugorg50_ingredients.pdf",
+   "before": {
+    "dates": [
+     "2013-06-07"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2013-06-07"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2013-06-07"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2013-06-07"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Chefmaster (Byrnes & Kiefer)",
+   "stamp": "20001",
+   "truth": "2020-01-01",
+   "asOf": "2021-01-02",
+   "group": "says",
+   "says": "YYJJJA ... YY = YEAR ... JJJ = JULIAN DATE ... EX: 20001 = 01/01/2020",
+   "url": "https://www.webstaurantstore.com/documents/nutrition/10902_gel_deep_pink_7342_7644_8424_7443_7825.pdf",
+   "before": {
+    "dates": [
+     "2020-01-01"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2020-01-01",
+     "2000-01"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2020-01-01",
+     "2000-01-01"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2020-01-01"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Cal-Maine Foods",
+   "stamp": "P-1359D-048A",
+   "truth": "2018-02-17",
+   "asOf": "2018-04-15",
+   "group": "no year",
+   "says": "The Julian date follows the plant number, for example P-1359D-048A.",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cal-maine-foods-inc-announces-voluntary-shell-egg-recall-due-possible-health-risk",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Stutz Packing Company",
+   "stamp": "24171 1A",
+   "truth": "2024-06-19",
+   "asOf": "2024-07-19",
+   "group": "says",
+   "says": "Digits 1 & 2: YY (Year 2024) Digits 3, 4, & 5: DDD (Julian 171=June 19)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/stutz-packing-co-recalls-walnut-product-because-possible-health-risk",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2024-06-19"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2024-06-19"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Rize of Hope (South Prime Enterprises)",
+   "stamp": "368762",
+   "truth": "2026-04-13",
+   "asOf": "2026-12-14",
+   "group": "lot number",
+   "says": "Lot code ... Production date ... 368762 ... April 13, 2026",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Baldwin Richardson Foods",
+   "stamp": "4138",
+   "truth": "2024-05-17",
+   "asOf": "2024-12-26",
+   "group": "says",
+   "says": "A finished product sample collected on May 17, 2024 (Julian date 4138)",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/baldwin-richardson-foods-pennsauken-llc-699022-12262024",
+   "before": {
+    "dates": [
+     "2024-05-17"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2024-05-17",
+     "2014-05-18"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2024-05-17"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Hacienda Mexican Foods",
+   "stamp": "23100",
+   "truth": "2023-04-10",
+   "asOf": "2024-04-04",
+   "group": "says",
+   "says": "tortillas with Julian date code 23100 Best by 5/25/23",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/hacienda-mexican-foods-llc-663221-04042024",
+   "before": {
+    "dates": [
+     "2023-04-10"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2023-04-10",
+     "2020-10-23"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2023-04-10"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2023-04-10"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Oregon Wild Berries",
+   "stamp": "112817",
+   "truth": "2017-05-08",
+   "asOf": "2017-08-09",
+   "group": "says",
+   "says": "clam chowder that had been processed on May 8, 2017, and assigned lot code 112817",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/oregon-wild-berries-inc-528092-08092017",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2017-11-28"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2017-11-28"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [
+     "2017-11-28"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "maker": "Desert Premium Group",
+   "stamp": "D040620",
+   "truth": "2020-04-06",
+   "asOf": "2020-12-02",
+   "group": "says",
+   "says": "Hatch Valley Salsa in 12 oz. glass jars on 04/06/2020 under Lot D040620",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/desert-premium-group-llc-612030-12022020",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2020-04-06",
+     "2020-06-04"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2020-04-06",
+     "2020-06-04",
+     "2004-06-20"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2020-04-06",
+     "2020-06-04"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Endico Potatoes",
+   "stamp": "110625",
+   "truth": "2025-06-11",
+   "asOf": "2025-09-05",
+   "group": "says",
+   "says": "Peas and carrots: lot 110625, production date 6/11/25",
+   "url": "https://www.foodsafetynews.com/2025/09/new-york-company-recalls-frozen-vegetables-distributed-to-6-states/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-11-06",
+     "2025-06-11",
+     "2011-06-25"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2025-11-06",
+     "2025-06-11",
+     "2011-06-25"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2025-06-11",
+     "2025-11-06"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "MF Meats",
+   "stamp": "330",
+   "truth": "2023-11-26",
+   "asOf": "2024-03-01",
+   "group": "no year",
+   "says": "The products display Julian dates of 330-365 (November 26 – December 31)",
+   "url": "https://www.foodsafetynews.com/2024/03/restaurant-complaints-about-meat-result-in-46-ton-recall/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Macgregors Meat and Seafood",
+   "stamp": "3453",
+   "truth": "2023-12-11",
+   "asOf": "2024-02-03",
+   "group": "says",
+   "says": "Production Date 3453 with USE BY 2024 DE 10",
+   "url": "https://www.foodsafetynews.com/2024/02/ready-to-eat-ribs-from-canada-were-recalled-for-not-being-inspected-in-the-u-s/",
+   "before": {
+    "dates": [
+     "2023-12-11"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2023-12-11"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2023-12-11",
+     "2013-12-11",
+     "2003-12-11"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2023-12-11"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Vega Farms",
+   "stamp": "328",
+   "truth": "2025-11-24",
+   "asOf": "2025-12-13",
+   "group": "no year",
+   "says": "Julian Date (3-digit number from 001 to 365 corresponding to the day of the year): 328 and prior",
+   "url": "https://www.foodsafetynews.com/2025/12/more-than-60-sick-in-california-after-eating-eggs-recall-initiated/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2024-11-23",
+     "2025-11-24"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "TGD Cuts",
+   "stamp": "25134",
+   "truth": "2025-05-14",
+   "asOf": "2025-06-05",
+   "group": "says",
+   "says": "Julian code: 25134 – 25136, Use by: 5/27/2025 – 5/28/2025",
+   "url": "https://www.foodsafetynews.com/2025/06/tgd-cuts-llc-recalls-cucumbers-and-related-products-because-of-salmonella-risk/",
+   "before": {
+    "dates": [
+     "2025-05-14"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-05-14"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2025-05-14"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2025-05-14"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Vienna Beef",
+   "stamp": "9122",
+   "truth": "2019-05-02",
+   "asOf": "2019-05-18",
+   "group": "says",
+   "says": "The beef frank links items were produced on May 2, 2019. ... case code 013180 and package code 9122",
+   "url": "https://www.foodsafetynews.com/2019/05/one-ton-of-beef-frankfurters-recalled-for-containing-metal/",
+   "before": {
+    "dates": [
+     "2019-05-02"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2019-05-02",
+     "2009-05-02"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2019-05-02",
+     "2009-05-02"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2019-05-02"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "First Class Foods",
+   "stamp": "10341",
+   "truth": "2010-12-07",
+   "asOf": "2010-12-31",
+   "group": "says",
+   "says": "the ground beef was processed on Dec. 7 and Dec. 16, 2010 ... identifying Pack Date of “10341 and 10350 Julian date",
+   "url": "https://www.foodsafetynews.com/2010/12/organic-ground-beef-recalled-due-to-e-coli/",
+   "before": {
+    "dates": [
+     "2010-12-07"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2010-12-07",
+     "2011-02-03"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2010-12-07",
+     "2000-12-06",
+     "1990-12-07"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2010-12-07"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "The Smokehouse of Mamaroneck (Portier Fine Foods)",
+   "stamp": "066",
+   "truth": "2011-03-07",
+   "asOf": "2011-03-31",
+   "group": "no year",
+   "says": "Batch Code 066 (which represents Julian date of March 7, 2011)",
+   "url": "https://www.foodsafetynews.com/2011/03/smoked-salmon-recalled-for-possible-listeria/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2011-03-07"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Rocky Mountain Natural Meats",
+   "stamp": "14110",
+   "truth": "2010-05-21",
+   "asOf": "2010-07-08",
+   "group": "says",
+   "says": "These products bear a production date of May 21, 2010 and a Julian Code of 14110",
+   "url": "https://www.foodsafetynews.com/2010/07/e-coli-bison-recall-expands-retailers-named/",
+   "before": {
+    "dates": [
+     "2010-05-21"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2010-05-21",
+     "2014-04-20",
+     "2010-11-14"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2010-05-21",
+     "2014-04-20"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2010-05-21"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Rocky Mountain Natural Meats",
+   "stamp": "0141",
+   "truth": "2010-05-21",
+   "asOf": "2010-07-08",
+   "group": "says",
+   "says": "These products went to restaurants and bear a Julian Code of 0141.",
+   "url": "https://www.foodsafetynews.com/2010/07/e-coli-bison-recall-expands-retailers-named/",
+   "before": {
+    "dates": [
+     "2001-01-14",
+     "2010-05-21"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2010-05-21",
+     "2011-01-14",
+     "2001-01-14"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2001-01-14",
+     "2011-01-14"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [
+     "2001-01-14",
+     "2010-05-21"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Autentico Foods",
+   "stamp": "050810",
+   "truth": "2010-05-08",
+   "asOf": "2010-10-29",
+   "group": "says",
+   "says": "production dates of May 8, 2010 through September 29, 2010, appearing as “050810” through “092910” printed on each package",
+   "url": "https://www.foodsafetynews.com/2010/10/autentico-recalls-ready-to-eat-pork-products/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2005-08-10",
+     "2010-05-08",
+     "2010-08-05"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2010-05-08",
+     "2010-08-05",
+     "2005-08-10"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2005-08-10",
+     "2010-05-08",
+     "2010-08-05"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Field Roast Grain Meat Co.",
+   "stamp": "08349",
+   "truth": "2008-12-14",
+   "asOf": "2010-01-09",
+   "group": "says",
+   "says": "Juliann date codes: 08349 and 09077 (2 digit year, 3 digit number of day in that year)",
+   "url": "https://www.foodsafetynews.com/2010/01/recalls-span-globe-fda-reports-show/",
+   "before": {
+    "dates": [
+     "2008-12-14"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2008-12-14",
+     "2009-03-24"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2008-12-14"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2008-12-14"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Willamette Filbert Growers",
+   "stamp": "289091A",
+   "truth": "2009-10-16",
+   "asOf": "2010-01-23",
+   "group": "says",
+   "says": "first five digits = Julian date code + two digit year code, and last two alpha numeric digits = shift code",
+   "url": "https://www.foodsafetynews.com/2010/01/oregon-hazelnut-recalls-in-fda-report/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2009-10-16"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Firestone Farms",
+   "stamp": "310091A",
+   "truth": "2009-11-06",
+   "asOf": "2010-01-23",
+   "group": "says",
+   "says": "Julian date stamped on each 25-lb case: 310091A",
+   "url": "https://www.foodsafetynews.com/2010/01/oregon-hazelnut-recalls-in-fda-report/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2009-11-06",
+     "2009-03-10"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Park 100 Foods (Market Day)",
+   "stamp": "28209",
+   "truth": "2009-10-09",
+   "asOf": "2010-01-23",
+   "group": "says",
+   "says": "Each carton bears a Julian date “28209” ... The products were produced by Park 100 Foods on October 9, 2009",
+   "url": "https://www.foodsafetynews.com/2010/01/chicken-pot-pies-recalled/",
+   "before": {
+    "dates": [
+     "2009-10-09"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2009-10-09",
+     "2009-02-28",
+     "2028-07-27"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2009-10-09"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "America's Food Technologies",
+   "stamp": "1769",
+   "truth": "2009-06-25",
+   "asOf": "2009-10-24",
+   "group": "says",
+   "says": "Julian date code prior to 1769 or 17609, or a Made on Date prior to June 25, 2009",
+   "url": "https://www.foodsafetynews.com/2009/10/dunkin-donuts-mcdonalds-caught-up-in-recalls/",
+   "before": {
+    "dates": [
+     "2009-06-25"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2009-06-25"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2009-06-25",
+     "1999-06-25",
+     "2019-06-25"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2009-06-25"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "America's Food Technologies",
+   "stamp": "17609",
+   "truth": "2009-06-25",
+   "asOf": "2009-10-24",
+   "group": "says",
+   "says": "Julian date code prior to 1769 or 17609, or a Made on Date prior to June 25, 2009",
+   "url": "https://www.foodsafetynews.com/2009/10/dunkin-donuts-mcdonalds-caught-up-in-recalls/",
+   "before": {
+    "dates": [
+     "2009-06-25"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2009-06-17",
+     "2009-06-25"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2009-06-25"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2009-06-25"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Makowski's Real Sausage",
+   "stamp": "17812",
+   "truth": "2012-06-25",
+   "asOf": "2012-09-22",
+   "group": "says",
+   "says": "Julian dates of: 17812, 18812, 25112, 25712 or 26512. The products were produced June 25, July 5, Sept. 6, Sept. 12, and Sept. 20, 2012",
+   "url": "https://www.foodsafetynews.com/2012/09/not-listing-milk-as-allergen-brings-bratwurst-sausage-recall/",
+   "before": {
+    "dates": [
+     "2012-06-26"
+    ],
+    "result": "right by the digits, source is a day off"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-06-26",
+     "2012-08-17"
+    ],
+    "result": "right by the digits, source is a day off"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2012-06-26"
+    ],
+    "result": "right by the digits, source is a day off"
+   }
+  },
+  {
+   "maker": "Buona Vita",
+   "stamp": "1242",
+   "truth": "2012-05-03",
+   "asOf": "2012-07-07",
+   "group": "says",
+   "says": "The following items were produced on May 3, 2012 and can be identified by the case code “1242”",
+   "url": "https://www.foodsafetynews.com/2012/07/buona-vita-recalls-300000-pounds-of-meat-products-for-listeria/",
+   "before": {
+    "dates": [
+     "2011-08-30",
+     "2012-05-03"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2011-08-30",
+     "2012-05-03"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2012-05-03",
+     "2002-05-04"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2011-08-30",
+     "2012-05-03"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "J&B Group (No Name Steakhouse Burgers)",
+   "stamp": "03312",
+   "truth": "2012-02-03",
+   "asOf": "2012-05-20",
+   "group": "says",
+   "says": "the Julian date “03312.” ... The products were packaged on February 3, 2012",
+   "url": "https://www.foodsafetynews.com/2012/05/burgers-recalled-for-undeclared-allergens/",
+   "before": {
+    "dates": [
+     "2003-11-08",
+     "2012-02-02"
+    ],
+    "result": "right by the digits, source is a day off"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-02-02",
+     "2012-03-31",
+     "2003-11-08"
+    ],
+    "result": "right by the digits, source is a day off"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2012-03-31",
+     "2002-03-31",
+     "2003-11-08"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [
+     "2003-11-08",
+     "2012-02-02"
+    ],
+    "result": "right by the digits, source is a day off"
+   }
+  },
+  {
+   "maker": "Foster Farms",
+   "stamp": "1362",
+   "truth": "2011-12-28",
+   "asOf": "2012-05-19",
+   "group": "says",
+   "says": "the following Julian dates: 1362, 2027, 2033 ... The products were produced on various dates between Dec. 28, 2011, and May 10, 2012",
+   "url": "https://www.foodsafetynews.com/2012/05/allergen-alert-foster-farms-recalls-turkey-burgers-with-hydrolyzed-soy/",
+   "before": {
+    "dates": [
+     "2011-12-28",
+     "2012-05-15"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-05-15",
+     "2011-12-28"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2011-12-28",
+     "2001-12-28"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2011-12-28",
+     "2012-05-15"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Landshire",
+   "stamp": "11 237 6",
+   "truth": "2011-08-25",
+   "asOf": "2011-10-27",
+   "group": "says",
+   "says": "11 237 6 through 11 285 6. ... The 237 indicates the beginning Julian date",
+   "url": "https://www.foodsafetynews.com/2011/10/sandwich-recall-expanded-over-listeria-concern/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2011-08-25"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2011-08-25"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "River Ranch Fresh Foods",
+   "stamp": "118",
+   "truth": "2012-04-27",
+   "asOf": "2012-05-22",
+   "group": "no year",
+   "says": "code dates between 12MAY2012 – 29MAY2012 or Julian dates of 118 and 125.",
+   "url": "https://www.foodsafetynews.com/2012/05/river-ranch-expands-bagged-salad-recall/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Ruiz Food Products",
+   "stamp": "16 323",
+   "truth": "2016-11-18",
+   "asOf": "2016-12-21",
+   "group": "says",
+   "says": "tortilla products were produced on Nov. 18. ... with a production date of “16 323”",
+   "url": "https://www.foodsafetynews.com/2016/12/recalled-tortilla-products-packaged-with-brittle-clear-plastic/",
+   "before": {
+    "dates": [
+     "2016-11-18"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2016-11-18"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2016-11-18"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2016-11-18"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "National Meat and Provisions",
+   "stamp": "00028584",
+   "truth": "2016-09-14",
+   "asOf": "2016-10-15",
+   "group": "lot number",
+   "says": "packed on 9/14/2016 with a lot number of “00028584”",
+   "url": "https://www.foodsafetynews.com/2016/10/e-coli-o26-detected-in-recalled-louisiana-meat-products/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Edgewood Locker",
+   "stamp": "348",
+   "truth": "2015-12-15",
+   "asOf": "2015-12-23",
+   "group": "no year",
+   "says": "The recalled product has a lot number 348 and was packaged on December 15, 2015.",
+   "url": "https://www.foodsafetynews.com/2015/12/listeria-prompts-iowa-beef-stick-recall/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2015-12-14"
+    ],
+    "result": "right by the digits, source is a day off"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2015-12-14"
+    ],
+    "result": "right by the digits, source is a day off"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Nutriom (OvaEasy)",
+   "stamp": "0374",
+   "truth": "2014-02-06",
+   "asOf": "2014-03-27",
+   "group": "says",
+   "says": "1.75-lb. packs of “OvaEasy Plain Whole Egg” with the Julian dates “0374,” “0384,”",
+   "url": "https://www.foodsafetynews.com/2014/03/fsis-issues-public-alert-after-wa-firm-declines-to-expand-egg-products-recall/",
+   "before": {
+    "dates": [
+     "2014-02-06"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-02-06",
+     "1974-03"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2014-02-06"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Lee Bros. Foodservice (Lee's Sandwiches)",
+   "stamp": "042P",
+   "truth": "2013-02-11",
+   "asOf": "2013-12-20",
+   "group": "no year",
+   "says": "produced on 2/11/13, with an identifying code “042P” printed on the back of the package",
+   "url": "https://www.foodsafetynews.com/2013/12/dried-sausage-recalled-for-possible-staphylococcus-contamination/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Yauk's Specialty Meats",
+   "stamp": "3091",
+   "truth": "2013-04-01",
+   "asOf": "2013-12-17",
+   "group": "says",
+   "says": "produced between April 1, 2013, and Dec. 5, 2013, and can be identified by four-digit Julian dates ranging between 3091 and 3339",
+   "url": "https://www.foodsafetynews.com/2013/12/colorado-firm-recalls-meat-and-poultry-products-produced-under-insanitary-conditions/",
+   "before": {
+    "dates": [
+     "2011-11-05",
+     "2013-04-01"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2013-04-01",
+     "2011-11-05",
+     "2011-09-30"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2011-11-05",
+     "2013-04-01"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Central Valley Meat Company",
+   "stamp": "6063A3204A",
+   "truth": "2013-07-23",
+   "asOf": "2013-10-02",
+   "group": "says",
+   "says": "The products were produced on July 23, 2013, and can be further identified by case code “6063A3204A”",
+   "url": "https://www.foodsafetynews.com/2013/10/california-meat-processor-recalls-more-ground-beef-for-potential-plastic-pieces/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Suzanna's Kitchen (Freebird)",
+   "stamp": "2075",
+   "truth": "2012-03-15",
+   "asOf": "2012-12-06",
+   "group": "says",
+   "says": "use-by date of March 15, 2014, ink-jetted on each case and carton. These cases have a Julian code of “2075.”",
+   "url": "https://www.foodsafetynews.com/2012/12/frozen-chicken-recalled-nationwide-for-pieces-of-plastic/",
+   "before": {
+    "dates": [
+     "2005-07-26",
+     "2012-03-15"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2012-03-15",
+     "2002-03-16"
+    ],
+    "result": "right, with more than one date"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2005-07-26",
+     "2012-03-15"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Bob Evans (BEF Foods)",
+   "stamp": "0264",
+   "truth": "2010-09-21",
+   "asOf": "2012-10-22",
+   "group": "says",
+   "says": "any of the following Julian codes: 0264 through 0365, 1001 through 1365, and 2001 through 2293",
+   "url": "https://www.foodsafetynews.com/2012/10/bob-evans-maple-links-and-patties-recalled-for-not-listing-msg/",
+   "before": {
+    "dates": [
+     "2004-01-26",
+     "2010-09-21"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2010-09-21",
+     "2014-01-26"
+    ],
+    "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2004-01-26",
+     "2010-09-21"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "maker": "Wolverine Packing",
+   "stamp": "03 31 14",
+   "truth": "2014-03-31",
+   "asOf": "2014-05-22",
+   "group": "says",
+   "says": "production date code in the format “Packing Nos: MM DD 14” between “03 31 14” and “04 18 14.”",
+   "url": "https://www.foodsafetynews.com/2014/05/wolverine-packing-recall-what-consumers-need-to-know/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-03-31"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2014-03-31"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "Bel Brands USA (Merkts)",
+   "stamp": "LC2442A",
+   "truth": "2017-09-01",
+   "asOf": "2017-10-17",
+   "group": "no year",
+   "says": "Batch code: LC2442A, and a 9-1-17 production date",
+   "url": "https://www.foodsafetynews.com/2017/10/bell-brands-recalls-cheese-spread-consumers-found-plastic-bits/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
+   }
+  },
+  {
+   "maker": "J.T.M. Provisions",
+   "stamp": "17266",
+   "truth": "2017-09-23",
+   "asOf": "2018-04-08",
+   "group": "says",
+   "says": "The beef was produced on Sept. 23, 2017. ... A “Julian pack date” of 17266",
+   "url": "https://www.foodsafetynews.com/2018/04/ohio-company-recalls-7-tons-of-barbecued-beef-for-rubber-bits/",
+   "before": {
+    "dates": [
+     "2017-09-23"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2017-09-23"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2017-09-23"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2017-09-23"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Van Oriental Foods (Van's Kitchen)",
+   "stamp": "18150A",
+   "truth": "2018-05-30",
+   "asOf": "2018-08-04",
+   "group": "says",
+   "says": "Lot code of 18150; and Julian date of 18150A",
+   "url": "https://www.foodsafetynews.com/2018/08/consumers-find-plastic-in-pork-egg-rolls-van-oriental-recalls-5-tons-of-product/",
+   "before": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2018-05-30"
+    ],
+    "result": "right"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2018-05-30"
+    ],
+    "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2018-05-30"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "maker": "Mical Seafood",
+   "stamp": "23910",
+   "truth": "2019-04-09",
+   "asOf": "2019-10-04",
+   "group": "lot number",
+   "says": "Tuna Poke 2cm AAA IVP Mical Seafood 10lb 23910 04/09/2019",
+   "url": "https://www.foodsafetynews.com/2019/10/florida-company-recalls-frozen-tuna-after-4-confirmed-poisonings/",
+   "before": {
+    "dates": [
+     "2010-08-27"
+    ],
+    "result": "wrong"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2010-08-27",
+     "2010-09-23",
+     "2023-09-10"
+    ],
+    "result": "wrong"
+   },
+   "claude-haiku-5-5": {
+    "dates": [
+     "2010-08-27"
+    ],
+    "result": "wrong"
+   },
+   "tried": {
+    "dates": [
+     "2010-08-27"
+    ],
+    "result": "wrong"
+   }
+  }
+ ]
+}

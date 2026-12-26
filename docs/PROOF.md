@@ -329,13 +329,25 @@ There is no third try today. If it misses, the rules of December 24 stay live an
 
 - New rules: 36, 22, 2, 81, **6**.
 - Rules of December 24: 27, 12, 2, 104, **2**.
-- Gemini Flash and Claude Haiku: added below when both sets of answers are in.
+- Gemini Flash: 20, 56, 4, 60, **7**. Claude Haiku: 29, 35, 2, 66, **15**.
 
 Mark 1 asked for at least 15 fewer to the lead. It got 23 fewer. Mark 2 allowed 1 more wrong date. It got 4 more, so **it failed. The rules are taken out, there is no third try, and codes are read by the rules of December 24.**
 
 What went wrong is the same both times. Lot numbers look like dates by chance. Of the 20 lot numbers with no date in them the new rules gave a date for 5, the old rules for 2. On the 109 codes that do hold a date the new rules sent 48 to the lead instead of 68, with 1 wrong. No rule on the digits alone can tell those two kinds apart, so a person still has to.
 
 Every code with its result is in `measure/versus-second.json`. To count this try again, check out commit 81cc8a6.
+
+## 2026-12-26 What the 267 new codes say about the rules that stayed
+
+The two sets together are 267 codes from companies the rules of December 24 had never met. So they are also a second, larger run of ours against asking a chatbot.
+
+- Ours, rules of December 24: 53 right, 210 to a person, **4 wrong**.
+- Gemini Flash: 136 right, 115 to a person, **16 wrong**.
+- Claude Haiku: 122 right, 119 to a person, **26 wrong**.
+
+It is the same picture as on the 136: far fewer wrong dates, and fewer right ones. These codes are harder. 48 are lot numbers with no date in them and 34 give a day and no year, and for those the right answer is mostly to ask. On the 185 where the source says what the code means, ours gave 53 right dates, 132 to a person and none wrong. Gemini gave 128, 50 and 7, and Haiku 111, 62 and 12.
+
+The answers cost $1.08 in all.
 
 ## 2026-12-26 The photo test, changed before the run
 

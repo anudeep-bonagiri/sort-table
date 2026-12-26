@@ -1,5 +1,5 @@
 {
- "now": {
+ "tried": {
   "all": {
    "codes": 120,
    "right": 24,
@@ -144,10 +144,6 @@
    "group": "says",
    "says": "Best by dates range from 062116 through 103016 (means 6/21/2016 through 10/30/2016)",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0706-2016%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -163,6 +159,10 @@
      "2016-06-21"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -173,12 +173,6 @@
    "group": "says",
    "says": "Julian dates: 14301, 14302, 14308 ... Use By Dates between October 28th 2015 and December 5th 2015",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0938-2015%22",
-   "now": {
-    "dates": [
-     "2014-10-28"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [
      "2014-10-28"
@@ -192,6 +186,12 @@
     "result": "right"
    },
    "claude-haiku-5-5": {
+    "dates": [
+     "2014-10-28"
+    ],
+    "result": "right"
+   },
+   "tried": {
     "dates": [
      "2014-10-28"
     ],
@@ -206,12 +206,6 @@
    "group": "says",
    "says": "Julian Date 12188 through Julian Date 12206",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1976-2012%22",
-   "now": {
-    "dates": [
-     "2012-07-06"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [
      "2012-07-06"
@@ -231,6 +225,12 @@
      "2011-08-06"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2012-07-06"
+    ],
+    "result": "right"
    }
   },
   {
@@ -241,12 +241,6 @@
    "group": "says",
    "says": "Products use date code for expiration date MMDDYY ... Lots 042016 - 042018",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1154-2018%22",
-   "now": {
-    "dates": [
-     "2016-04-20"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -264,6 +258,12 @@
      "2016-04"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2016-04-20"
+    ],
+    "result": "right"
    }
   },
   {
@@ -274,10 +274,6 @@
    "group": "says",
    "says": "Manufacturing Date 2017.01.04., ... Expiry dates2019.01.03., 2018.10.06., ... Codes W20190103, W20181006,",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1837-2017%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -295,6 +291,10 @@
      "2019-03-01"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -305,10 +305,6 @@
    "group": "says",
    "says": "MADE ON 12.26.17 LOT CODE 360B7002",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0800-2018%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -318,6 +314,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -330,12 +330,6 @@
    "group": "says",
    "says": "\"Packed On\" dates: 125-14, 133-14, 147-14, 155-14",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2336-2014%22",
-   "now": {
-    "dates": [
-     "2014-05-05"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [
      "2014-05-05"
@@ -356,6 +350,12 @@
      "2014-05-05"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2014-05-05"
+    ],
+    "result": "right"
    }
   },
   {
@@ -366,10 +366,6 @@
    "group": "says",
    "says": "lot: 190628-405842, Pack Dated 6/28/2019",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1962-2019%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -385,6 +381,10 @@
      "2019-06-28"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -395,12 +395,6 @@
    "group": "says",
    "says": "Date of Manufacture: 10/05/12. Date Code 12 279",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0910-2013%22",
-   "now": {
-    "dates": [
-     "2012-10-05"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [
      "2012-10-05"
@@ -419,6 +413,12 @@
      "2012-10-05"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2012-10-05"
+    ],
+    "result": "right"
    }
   },
   {
@@ -429,10 +429,6 @@
    "group": "says",
    "says": "Lot number: 775315163E Code of packaging: ABR 24 HAB101 MFG ABR2123",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0287-2024%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -442,6 +438,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -454,10 +454,6 @@
    "group": "says",
    "says": "MADE ON 01.09.18 LOT CODE 009B8001",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0801-2018%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -467,6 +463,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -479,12 +479,6 @@
    "group": "says",
    "says": "Date of Manufacture: 11/04/12, 11/05/12, 11/06/12, 11/07/12; Date Code: 12 309 - 12 312",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0911-2013%22",
-   "now": {
-    "dates": [
-     "2012-11-04"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [
      "2012-11-04"
@@ -503,6 +497,12 @@
      "2012-11-04"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2012-11-04"
+    ],
+    "result": "right"
    }
   },
   {
@@ -513,10 +513,6 @@
    "group": "says",
    "says": "11242015 (This code represents best by date of Nov. 24, 2015)",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2964-2015%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -532,6 +528,10 @@
      "2015-11-24"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -542,12 +542,6 @@
    "group": "says",
    "says": "LOT # BS23212 (Manufactured on July, 31, 2023)",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0010-2024%22",
-   "now": {
-    "dates": [
-     "2023-07-31"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -564,6 +558,12 @@
      "2023-07-31"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2023-07-31"
+    ],
+    "result": "right"
    }
   },
   {
@@ -574,10 +574,6 @@
    "group": "says",
    "says": "Lot Code: 2517061 (on individual bags) Packed on: 6-18-25 (on product case)",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0527-2025%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -591,6 +587,10 @@
    "claude-haiku-5-5": {
     "dates": [],
     "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -601,10 +601,6 @@
    "group": "says",
    "says": "126201 (indicate the production date is 10/26/21).",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0625-2022%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -614,6 +610,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -626,12 +626,6 @@
    "group": "says",
    "says": "MFD: 20250710, EXP:20270109",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0643-2026%22",
-   "now": {
-    "dates": [
-     "2025-07-10"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -648,6 +642,12 @@
      "2025-10-07"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2025-07-10"
+    ],
+    "result": "right"
    }
   },
   {
@@ -658,10 +658,6 @@
    "group": "says",
    "says": "Best By Dates (2014): AUG 29, 30, 31 ... Julian Date- Lot Codes: 181, 182, 183",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0011-2015%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -671,6 +667,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -683,10 +683,6 @@
    "group": "says",
    "says": "Batch Codes and Production Date: A22525-08-A 8/13/2025",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0700-2026%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -696,6 +692,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -708,10 +708,6 @@
    "group": "says",
    "says": "are the following Julian date lot codes: 174, 175, 176 ... Best by dates: 7/4/2021, 7/5/2021",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0863-2021%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -726,6 +722,10 @@
    "claude-haiku-5-5": {
     "dates": [],
     "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -736,12 +736,6 @@
    "group": "says",
    "says": "Julian Codes 16245 - 17025",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1967-2017%22",
-   "now": {
-    "dates": [
-     "2016-09-01"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [
      "2016-09-01"
@@ -759,6 +753,12 @@
      "2016-09-01"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2016-09-01"
+    ],
+    "result": "right"
    }
   },
   {
@@ -769,10 +769,6 @@
    "group": "says",
    "says": "are the following Julian date lot codes: 174, 175, 176 ... Best by dates: 7/4/2021, 7/5/2021",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0862-2021%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -789,6 +785,10 @@
      "2021-06-24"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -799,10 +799,6 @@
    "group": "says",
    "says": "LOT Mfg. Date Exp. Date L262 11/26/2012 11/26/2013",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0222-2020%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -812,6 +808,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -824,13 +824,6 @@
    "group": "says",
    "says": "Julian Date 12188 through Julian Date 12206",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1983-2012%22",
-   "now": {
-    "dates": [
-     "2006-05-02",
-     "2012-07-24"
-    ],
-    "result": "right, with more than one date"
-   },
    "before": {
     "dates": [
      "2006-05-02",
@@ -854,6 +847,13 @@
      "2012-07-24"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2006-05-02",
+     "2012-07-24"
+    ],
+    "result": "right, with more than one date"
    }
   },
   {
@@ -864,12 +864,6 @@
    "group": "says",
    "says": "Best if Used by Date codes between 071815 and 032716. ... The codes represent expiration dates from 07/18/2015 to 3/27/16.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3049-2015%22",
-   "now": {
-    "dates": [
-     "2015-07-18"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -885,6 +879,12 @@
      "2015-07-18"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2015-07-18"
+    ],
+    "result": "right"
    }
   },
   {
@@ -895,12 +895,6 @@
    "group": "says",
    "says": "Julian Codes 16245 - 17025",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1969-2017%22",
-   "now": {
-    "dates": [
-     "2017-01-25"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [
      "2017-01-25"
@@ -919,6 +913,12 @@
      "2017-01-25"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2017-01-25"
+    ],
+    "result": "right"
    }
   },
   {
@@ -929,12 +929,6 @@
    "group": "says",
    "says": "04914 2/18/14 ... MFG 2/18/14",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0471-2015%22",
-   "now": {
-    "dates": [
-     "2014-02-18"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [
      "2014-02-18"
@@ -955,6 +949,12 @@
      "2014-04-09"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2014-02-18"
+    ],
+    "result": "right"
    }
   },
   {
@@ -965,10 +965,6 @@
    "group": "says",
    "says": "These are the julian dates that the dough was baked and packaged. ... The dough was made on 4/29/12 and 5/28/12 and frozen.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1966-2012%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -978,6 +974,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -990,10 +990,6 @@
    "group": "says",
    "says": "2158613 (Date of manufacture: 158 day of 2012)",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1403-2014%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1003,6 +999,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -1015,12 +1015,6 @@
    "group": "says",
    "says": "Production dates between 040919 and 281019.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0135-2020%22",
-   "now": {
-    "dates": [
-     "2019-10-28"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1038,6 +1032,12 @@
      "2028-10-19"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2019-10-28"
+    ],
+    "result": "right"
    }
   },
   {
@@ -1048,10 +1048,6 @@
    "group": "says",
    "says": "Pack on dates: 28-14, 13-14, 351-13, 336-13",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1882-2014%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1061,6 +1057,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -1073,12 +1073,6 @@
    "group": "says",
    "says": "Julian dates: 021-20, 023-20, 024-20",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1012-2020%22",
-   "now": {
-    "dates": [
-     "2020-01-21"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [
      "2020-01-21"
@@ -1092,6 +1086,12 @@
     "result": "right"
    },
    "claude-haiku-5-5": {
+    "dates": [
+     "2020-01-21"
+    ],
+    "result": "right"
+   },
+   "tried": {
     "dates": [
      "2020-01-21"
     ],
@@ -1106,10 +1106,6 @@
    "group": "says",
    "says": "Amitex Agro lot number: AAPPL/DOL/SUN/0305-22 Manufacture Date May 03, 2022",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0607-2023%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1128,6 +1124,10 @@
      "2022-05-03"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1138,10 +1138,6 @@
    "group": "says",
    "says": "Amitex Agro lot number: NI-SUNLECL-0822 Manufacture Date: August 02, 2022",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0608-2023%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1158,6 +1154,10 @@
      "2022-08"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1168,12 +1168,6 @@
    "group": "says",
    "says": "\"200\" Production Facility; \"APR\" Production Month; \"17\" Production Date; \"22\" Production Year",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1320-2022%22",
-   "now": {
-    "dates": [
-     "2022-04-17"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1189,6 +1183,12 @@
      "2022-04-17"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2022-04-17"
+    ],
+    "result": "right"
    }
   },
   {
@@ -1199,10 +1199,6 @@
    "group": "says",
    "says": "production date of 4/12/2025, best before 4/12/2026, L120425F54",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0899-2026%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1222,6 +1218,10 @@
      "2025-12-04"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1232,10 +1232,6 @@
    "group": "says",
    "says": "T = Townsend, 041613 = the date the product was produced, C or E = a two hour window of production",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0701-2014%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1251,6 +1247,10 @@
      "2013-04-16"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1261,10 +1261,6 @@
    "group": "says",
    "says": "the BEST BY code 101614. ... BEST BY 101614 = 18 month best by date.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0701-2014%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1281,6 +1277,10 @@
      "2016-10-14"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1291,10 +1291,6 @@
    "group": "says",
    "says": "Lot no.2109001,production date:Sep.10,2021",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0859-2022%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1311,6 +1307,10 @@
      "2021-09"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1321,12 +1321,6 @@
    "group": "says",
    "says": "May 29, 2018 [E2918 batch code on can]",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1855-2018%22",
-   "now": {
-    "dates": [
-     "2018-05-29"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1341,6 +1335,12 @@
    "claude-haiku-5-5": {
     "dates": [],
     "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2018-05-29"
+    ],
+    "result": "right"
    }
   },
   {
@@ -1351,10 +1351,6 @@
    "group": "says",
    "says": "\"Enjoy by 03 05\", which represents March 5th, 2014.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1677-2014%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1376,6 +1372,10 @@
      "2003-05"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1386,12 +1386,6 @@
    "group": "says",
    "says": "two digits at the end of the code represent the time the bottle was capped ... 061616 represents June 16, 1016",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0577-2017%22",
-   "now": {
-    "dates": [
-     "2016-06-16"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1403,6 +1397,12 @@
     "result": "right"
    },
    "claude-haiku-5-5": {
+    "dates": [
+     "2016-06-16"
+    ],
+    "result": "right"
+   },
+   "tried": {
     "dates": [
      "2016-06-16"
     ],
@@ -1417,10 +1417,6 @@
    "group": "says",
    "says": "MFG Dates Lot Codes 5/22/2024 PF052224",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0384-2025%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1436,6 +1432,10 @@
      "2024-05-22"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1446,12 +1446,6 @@
    "group": "says",
    "says": "B31423 Use By: APR 08 24B Manufacture Date: 11/10/2023",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0713-2024%22",
-   "now": {
-    "dates": [
-     "2023-11-10"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1466,6 +1460,12 @@
    "claude-haiku-5-5": {
     "dates": [],
     "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2023-11-10"
+    ],
+    "result": "right"
    }
   },
   {
@@ -1476,10 +1476,6 @@
    "group": "says",
    "says": "087 - Production Facility FEB - Production Month 16 - Production Date 25 - Production Year 1 Line of Production",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0245-2026%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1495,6 +1491,10 @@
      "2025-02-16"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1505,13 +1505,6 @@
    "group": "says",
    "says": "first letter is the month of manufacturing (A=April, B=May, C=June, etc). ... second number are the dates of manufacture. ... fourth number are the year of manufacture.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3066-2015%22",
-   "now": {
-    "dates": [
-     "2012-08-02",
-     "2015-03-22"
-    ],
-    "result": "wrong"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1529,6 +1522,13 @@
      "2015-08-09"
     ],
     "result": "wrong"
+   },
+   "tried": {
+    "dates": [
+     "2012-08-02",
+     "2015-03-22"
+    ],
+    "result": "wrong"
    }
   },
   {
@@ -1539,10 +1539,6 @@
    "group": "says",
    "says": "Best By Dates (2014): SEPT 24 OCT 02, 03, 04 Julian Date- Lot Codes: 202, 210, 211, 212",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0012-2015%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1552,6 +1548,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -1564,10 +1564,6 @@
    "group": "says",
    "says": "40# CTN, 194, 1176114, 23862060 ... 40# CTN Pack date, lot codes, customer PO#",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0230-2022%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1582,6 +1578,10 @@
      "2021-04-04"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1592,10 +1592,6 @@
    "group": "says",
    "says": "Pack date 019022 and Expiry dates 021022 (Julian Dates)",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0525-2020%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1605,6 +1601,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -1617,12 +1617,6 @@
    "group": "says",
    "says": "BEST BY: 09/12/20 MFD: 19255",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0527-2020%22",
-   "now": {
-    "dates": [
-     "2019-09-12"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [
      "2019-09-12"
@@ -1636,6 +1630,12 @@
     "result": "right"
    },
    "claude-haiku-5-5": {
+    "dates": [
+     "2019-09-12"
+    ],
+    "result": "right"
+   },
+   "tried": {
     "dates": [
      "2019-09-12"
     ],
@@ -1650,10 +1650,6 @@
    "group": "says",
    "says": "Lot A102112. This code represents day shift, date of production is October 21, 2012.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1532-2013%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1667,6 +1663,10 @@
      "2012-10-21"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1677,12 +1677,6 @@
    "group": "says",
    "says": "LOT# 101716 Production Date 10/18/16",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0600-2017%22",
-   "now": {
-    "dates": [
-     "2016-10-17"
-    ],
-    "result": "right by the digits, source is a day off"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1694,6 +1688,12 @@
     "result": "right by the digits, source is a day off"
    },
    "claude-haiku-5-5": {
+    "dates": [
+     "2016-10-17"
+    ],
+    "result": "right by the digits, source is a day off"
+   },
+   "tried": {
     "dates": [
      "2016-10-17"
     ],
@@ -1708,10 +1708,6 @@
    "group": "says",
    "says": "389- Plant Designation (Pasco, WA) OCT- Production Month 09- Production Date 19- Production Year 01- Line Number",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0202-2020%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1728,6 +1724,10 @@
      "2019-10-09"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1738,10 +1738,6 @@
    "group": "says",
    "says": "MFG Date 9-23-22 ... begin with 2 266 , then hours and minutes, followed by AM or PM .",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0206-2023%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1760,6 +1756,10 @@
      "2022-09-23"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1770,10 +1770,6 @@
    "group": "says",
    "says": "Pack dates 019022 and 019159 with Expiry dates 021022, 021159, respectively. (Julian Dates)",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0523-2020%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1783,6 +1779,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -1795,12 +1795,6 @@
    "group": "says",
    "says": "1,137 cartons produced on 7/18/17, lot code 071817",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3465-2017%22",
-   "now": {
-    "dates": [
-     "2017-07-18"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1817,6 +1811,12 @@
      "2018-07-17"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2017-07-18"
+    ],
+    "result": "right"
    }
   },
   {
@@ -1827,10 +1827,6 @@
    "group": "says",
    "says": "050114 represents the date the milk was pasteurized; ... 71 refers to the batch number; ... 1 refers to the bottle number.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0016-2015%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1850,6 +1846,10 @@
      "2005-01-14"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1860,10 +1860,6 @@
    "group": "says",
    "says": "Product Manufactured on 09/02/2016 ... Code Dates: 0601624609",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2247-2017%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1873,6 +1869,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -1885,10 +1885,6 @@
    "group": "says",
    "says": "Product Manufactured on 09/02/2016 ... Product Lot 1701246610",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2247-2017%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1907,6 +1903,10 @@
      "2023-11-29"
     ],
     "result": "wrong"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1917,10 +1917,6 @@
    "group": "says",
    "says": "MFG Code: AA 210070 2-1227; MFG Date 10 JUL 2020",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0339-2021%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1934,6 +1930,10 @@
    "claude-haiku-5-5": {
     "dates": [],
     "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1944,10 +1944,6 @@
    "group": "says",
    "says": "Lot Code: 042620 (means expiration date of 04/26/2020).",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0218-2020%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1963,6 +1959,10 @@
      "2020-04-26"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -1973,10 +1973,6 @@
    "group": "says",
    "says": "between 071815 and 022116 ... The codes represent expiration dates from 07/18/2015 to 02/21/16.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3048-2015%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -1992,6 +1988,10 @@
      "2016-02-21"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -2002,10 +2002,6 @@
    "group": "says",
    "says": "SP-08761:317 Packed on 04/20/16; ... the sixth digit is the day of the week, and the last two digits are the week of the year.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0718-2017%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2015,6 +2011,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2027,10 +2027,6 @@
    "group": "says",
    "says": "first two digits represent the year in which the product was ordered or manufactured; ... second two digits represent the month",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3348-2017%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2045,6 +2041,10 @@
      "2002-09-14"
     ],
     "result": "wrong"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -2055,10 +2055,6 @@
    "group": "says",
    "says": "Lot 19031403A05. ... 19 Year. 03 Month. 14 Day. 03 Facility (Albany). A Production Interval. 05 Production Line.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1944-2019%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2077,6 +2073,10 @@
      "2019-01-31"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -2087,10 +2087,6 @@
    "group": "says",
    "says": "Julian date 241(Aug 30) to 244 (Sep 2) ... Best by Dates 10/11 to 10/14/25",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0170-2026%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2100,6 +2096,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2112,10 +2112,6 @@
    "group": "says",
    "says": "MFG DATE: 31 AUG 2017 EXP DATE: 1 AUG 2020 BATCH No: EK 08 17",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0872-2019%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2133,6 +2129,10 @@
      "2017-02"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -2143,10 +2143,6 @@
    "group": "says",
    "says": "Lot #: AB20A071B Item ID: GRSCATT2K Production Date: 01/07/2020",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0589-2020%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2156,6 +2152,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2168,10 +2168,6 @@
    "group": "says",
    "says": "Production Date 09 1724",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0244-2025%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2187,6 +2183,10 @@
      "2024-09-17"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -2197,12 +2197,6 @@
    "group": "says",
    "says": "The first production date of 11038 corresponds to 02/07/2011",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0596-2013%22",
-   "now": {
-    "dates": [
-     "2011-02-07"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [
      "2011-02-07"
@@ -2222,6 +2216,12 @@
      "2011-02-07"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [
+     "2011-02-07"
+    ],
+    "result": "right"
    }
   },
   {
@@ -2232,12 +2232,6 @@
    "group": "says",
    "says": "Lot# 16082020 Manufacturing Date: 08/16/2020",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0342-2021%22",
-   "now": {
-    "dates": [
-     "2020-08-16"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2249,6 +2243,12 @@
     "result": "right"
    },
    "claude-haiku-5-5": {
+    "dates": [
+     "2020-08-16"
+    ],
+    "result": "right"
+   },
+   "tried": {
     "dates": [
      "2020-08-16"
     ],
@@ -2263,10 +2263,6 @@
    "group": "says",
    "says": "Julian Date Codes 201, 208, and 222 ... Best By Dates ranging from August 13, 2017 through September 23, 2017.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-3563-2017%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2276,6 +2272,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2288,13 +2288,6 @@
    "group": "says",
    "says": "Mfg. Date: 210412, Use by July 12, 2021",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0629-2021%22",
-   "now": {
-    "dates": [
-     "2012-04-21",
-     "2021-04-12"
-    ],
-    "result": "right, with more than one date"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2313,6 +2306,13 @@
      "2021-12-04"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2012-04-21",
+     "2021-04-12"
+    ],
+    "result": "right, with more than one date"
    }
   },
   {
@@ -2323,12 +2323,6 @@
    "group": "says",
    "says": "Manufacture date code: 160526",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1241-2017%22",
-   "now": {
-    "dates": [
-     "2016-05-26"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2346,6 +2340,12 @@
      "2026-05-16"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2016-05-26"
+    ],
+    "result": "right"
    }
   },
   {
@@ -2356,12 +2356,6 @@
    "group": "says",
    "says": "Lot: 290712 (290712 MFG July 2012)",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1477-2014%22",
-   "now": {
-    "dates": [
-     "2012-07-29"
-    ],
-    "result": "right"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2380,6 +2374,12 @@
      "2029-07-12"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2012-07-29"
+    ],
+    "result": "right"
    }
   },
   {
@@ -2390,10 +2390,6 @@
    "group": "says",
    "says": "EXP 20270120",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0641-2026%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2409,6 +2405,10 @@
      "2027-01-20"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -2419,10 +2419,6 @@
    "group": "lot number",
    "says": "Batch No: VK 04 Mfd. Date: July / 2022",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0723-2025%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2432,6 +2428,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2444,10 +2444,6 @@
    "group": "lot number",
    "says": "Batch No: GD 04 Mfd. Date: July / 2022",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0722-2025%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2457,6 +2453,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2469,12 +2469,6 @@
    "group": "lot number",
    "says": "LOT 020323126 MFG 04/2023",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0262-2025%22",
-   "now": {
-    "dates": [
-     "2023-02-03"
-    ],
-    "result": "wrong"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2494,6 +2488,12 @@
      "2002-03-23"
     ],
     "result": "wrong"
+   },
+   "tried": {
+    "dates": [
+     "2023-02-03"
+    ],
+    "result": "wrong"
    }
   },
   {
@@ -2504,10 +2504,6 @@
    "group": "lot number",
    "says": "Lot 49370, Exp. Date 8/2015 (Mfg date 8/7/2012)",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1945-2015%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2517,6 +2513,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2529,10 +2529,6 @@
    "group": "lot number",
    "says": "Lot 49413, Exp. Date 8/2015 (Mfg date 8/20/2012)",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1946-2015%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2542,6 +2538,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2554,10 +2554,6 @@
    "group": "lot number",
    "says": "Lot Number: 3-182769; Pack Date: May07",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0013-2025%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2567,6 +2563,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2579,10 +2579,6 @@
    "group": "lot number",
    "says": "Batch 0004706362, and Production Date 04/25/2012.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1233-2013%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2592,6 +2588,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2604,10 +2604,6 @@
    "group": "lot number",
    "says": "Batch 0004702577, and Production Date 04/23/2012.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1235-2013%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2617,6 +2613,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2629,10 +2629,6 @@
    "group": "lot number",
    "says": "Lot No. FDS T499/18 with Production Date April 2018",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0348-2019%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2642,6 +2638,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2654,10 +2654,6 @@
    "group": "lot number",
    "says": "Production Date: OCT 2018 Lot No. FDS T690/18",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1943-2019%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2667,6 +2663,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2679,10 +2679,6 @@
    "group": "lot number",
    "says": "5# CTN, July 8, 1176574, 16078470. 5# CTN Pack date, lot codes, customer PO#",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0228-2022%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2698,6 +2694,10 @@
      "2001-06-25"
     ],
     "result": "wrong"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -2708,10 +2708,6 @@
    "group": "lot number",
    "says": "Manufacturing dates 2016.10.20, 2016.01.28, 2017.01.10, 2016.12.12. ... Codes SA1612, SA1601, JAN092019, DEC112018",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1835-2017%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2721,6 +2717,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2733,10 +2733,6 @@
    "group": "lot number",
    "says": "C1909182 MFG 11-2019",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0704-2021%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2754,6 +2750,10 @@
      "2019-07-09"
     ],
     "result": "wrong"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -2764,10 +2764,6 @@
    "group": "lot number",
    "says": "Batch code KBF/05 MFG 15.06.2020",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1004-2021%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2777,6 +2773,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2789,10 +2789,6 @@
    "group": "lot number",
    "says": "lot number 7227-7228 with a production date of 11-8-2018",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0735-2019%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2809,6 +2805,10 @@
      "2007-08-16"
     ],
     "result": "wrong"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -2819,12 +2819,6 @@
    "group": "lot number",
    "says": "Lot Number: 14278, 11945, 12562 ... Manufacture date: 7/2/2013, 7/23/2013.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0040-2017%22",
-   "now": {
-    "dates": [
-     "2014-10-05"
-    ],
-    "result": "wrong"
-   },
    "before": {
     "dates": [
      "2014-10-05"
@@ -2843,6 +2837,12 @@
      "2014-10-05"
     ],
     "result": "wrong"
+   },
+   "tried": {
+    "dates": [
+     "2014-10-05"
+    ],
+    "result": "wrong"
    }
   },
   {
@@ -2853,10 +2853,6 @@
    "group": "lot number",
    "says": "Manufacture date range 3/11/2019 - 3/22/2019 Lots: 600-02-12, 600-02-13",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1311-2019%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2866,6 +2862,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2878,10 +2878,6 @@
    "group": "lot number",
    "says": "LOT 31453 MFG 06 2019",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0926-2020%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2891,6 +2887,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2903,10 +2903,6 @@
    "group": "lot number",
    "says": "Lot: 25J000054451-01, 25J000055805-01, ... Manufacture Date: 8/11/2027, 10/24/2025,",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-1142-2026%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2916,6 +2912,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2928,10 +2928,6 @@
    "group": "lot number",
    "says": "Lot 87151056, 960 cases, packed on 4/30/15",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2935-2015%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2941,6 +2937,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -2953,10 +2953,6 @@
    "group": "lot number",
    "says": "Lot # 15718-20, MFG 5-11-2021",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0955-2021%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2971,6 +2967,10 @@
    "claude-haiku-5-5": {
     "dates": [],
     "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -2981,10 +2981,6 @@
    "group": "lot number",
    "says": "LOT#: 821009-009 EXP.:07/2015 Manufacture Date: 07/2014",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0083-2015%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -2998,6 +2994,10 @@
      "1982-10-09"
     ],
     "result": "wrong"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -3008,10 +3008,6 @@
    "group": "lot number",
    "says": "LOT#: 721002-013 EXP.:04/2017 Manufacture Date: 04/2014",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0081-2015%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3021,6 +3017,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -3033,10 +3033,6 @@
    "group": "lot number",
    "says": "Batch/lot code: PQ-1-0024. Manufacturing date: 04/22/2026.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0015-2027%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3046,6 +3042,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -3058,10 +3058,6 @@
    "group": "lot number",
    "says": "Production Date 5/4/2023 Pallet/Batch 0001100265",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1017-2023%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3071,6 +3067,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -3083,12 +3083,6 @@
    "group": "lot number",
    "says": "LOT # 022221182, MFG 09/2021",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0048-2023%22",
-   "now": {
-    "dates": [
-     "2021-02-22"
-    ],
-    "result": "wrong"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3100,6 +3094,12 @@
    "claude-haiku-5-5": {
     "dates": [],
     "result": "asks a person"
+   },
+   "tried": {
+    "dates": [
+     "2021-02-22"
+    ],
+    "result": "wrong"
    }
   },
   {
@@ -3110,10 +3110,6 @@
    "group": "lot number",
    "says": "Lot 80681, Manufacture Date: February 22, 2018",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1008-2018%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3132,6 +3128,10 @@
      "2018-03-09"
     ],
     "result": "wrong"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -3142,10 +3142,6 @@
    "group": "lot number",
    "says": "Lot EY1, manufacturing date of 8/2013.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0216-2014%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3155,6 +3151,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -3167,10 +3167,6 @@
    "group": "no year",
    "says": "The master cases has a manufacturing dates: 08 06, 08 07, 08 08",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1852-2018%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3191,6 +3187,10 @@
      "2006-08"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -3201,12 +3201,6 @@
    "group": "no year",
    "says": "Code represents month (08) and day (25) of expiration",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2539-2014%22",
-   "now": {
-    "dates": [
-     "2005-03-23"
-    ],
-    "result": "wrong"
-   },
    "before": {
     "dates": [
      "2005-03-23"
@@ -3226,6 +3220,12 @@
      "2025-08"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [
+     "2005-03-23"
+    ],
+    "result": "wrong"
    }
   },
   {
@@ -3236,10 +3236,6 @@
    "group": "no year",
    "says": "can code: paterson 195 12:24. This code is interpreted as: Paterson apricot type, Julian date 1955, and processing time.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1314-2013%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3249,6 +3245,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -3261,10 +3261,6 @@
    "group": "no year",
    "says": "can code: fairtime 264 12:24. ... Julian date 264 or 265, and processing time.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1312-2013%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3279,6 +3275,10 @@
    "claude-haiku-5-5": {
     "dates": [],
     "result": "asks a person"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -3289,10 +3289,6 @@
    "group": "no year",
    "says": "First 2 digits - Harvest location Next four digits: grower ranch number Final four digits: - Harvest date (month/day).",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-2732-2015%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3307,6 +3303,10 @@
      "1991-03-01"
     ],
     "result": "wrong"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -3317,10 +3317,6 @@
    "group": "no year",
    "says": "Julian Dates: 182 through 243",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0174-2022%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3330,6 +3326,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -3342,10 +3342,6 @@
    "group": "no year",
    "says": "Julian Dates: 182 through 243",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0173-2022%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3360,6 +3356,10 @@
      "2020-08-31"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -3370,10 +3370,6 @@
    "group": "no year",
    "says": "Julian Date 009",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0563-2016%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3383,6 +3379,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -3395,10 +3395,6 @@
    "group": "no year",
    "says": "\"826\" is the packing date.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0014-2013%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3408,6 +3404,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -3420,10 +3420,6 @@
    "group": "no year",
    "says": "Julian Dates 213-220 It interprets that product was made on August 1 through August 8.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1884-2013%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3441,6 +3437,10 @@
      "2003-08-01"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -3451,10 +3451,6 @@
    "group": "no year",
    "says": "Lot Code/Julian Code - DP479/218",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0177-2022%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3464,6 +3460,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -3476,10 +3476,6 @@
    "group": "no year",
    "says": "\"122\", \"130\", \"137\", \"148\", \"165\". These are the julian dates that the dough was made,baked and packaged.",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-1967-2012%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3498,6 +3494,10 @@
      "2012-05-01"
     ],
     "result": "right"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -3508,10 +3508,6 @@
    "group": "no year",
    "says": "Julian date code sticker: 280",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0576-2017%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3521,6 +3517,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -3533,10 +3533,6 @@
    "group": "no year",
    "says": "Julian Code: 304, 305, Fresh Through Code: 11-11, 11-12",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22F-0598-2016%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3546,6 +3542,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
@@ -3558,10 +3558,6 @@
    "group": "no year",
    "says": "Lot code (Julian date): 051; 055",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0614-2026%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3576,6 +3572,10 @@
      "2025-02-20"
     ],
     "result": "right, with more than one date"
+   },
+   "tried": {
+    "dates": [],
+    "result": "asks a person"
    }
   },
   {
@@ -3586,10 +3586,6 @@
    "group": "no year",
    "says": "Lot code (Julian date): 047; 054; 056; 058",
    "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0613-2026%22",
-   "now": {
-    "dates": [],
-    "result": "asks a person"
-   },
    "before": {
     "dates": [],
     "result": "asks a person"
@@ -3599,6 +3595,10 @@
     "result": "asks a person"
    },
    "claude-haiku-5-5": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "tried": {
     "dates": [],
     "result": "asks a person"
    }
