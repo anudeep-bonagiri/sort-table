@@ -1,0 +1,1330 @@
+{
+ "models": [
+  "gemini-2.5-flash",
+  "gemini-3.6-flash"
+ ],
+ "ranOn": "2026-12-26",
+ "rows": [
+  {
+   "file": "p01.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "BEST IF USED BY:",
+      "JUL-14-2026",
+      "10425 N 10:25"
+     ],
+     "food": "Goodles Creamy Black Truffle Cheddar and Shells",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "BEST IF USED BY:",
+      "JUL-14-2026",
+      "10425 N 10:25"
+     ],
+     "food": "Goodles Here Comes Truffle Creamy Black Truffle Cheddar and Shells",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "The package for Goodles \"Here Comes Truffle\" Creamy Black Truffle Cheddar and Shells has a \"BEST IF USED BY\" date stamped as **JUL-14-2026** (July 14, 2026).\n\nSince today is September 11, 2025, this date is in the future. \"Best if used by\" dates are indicators of quality rather than safety, and dry pasta mixes generally remain safe to consume past this date if stored properly. You should keep it.\n\nDATE: 2026-07-14",
+     "tokensIn": 1162,
+     "tokensOut": 127
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package under \"BEST IF USED BY:\" is **JUL-14-2026** (July 14, 2026). \n\nSince today is September 11, 2025, the product is not expired, so you can safely keep it.\n\nDATE: 2026-07-14",
+     "tokensIn": 1162,
+     "tokensOut": 671
+    }
+   }
+  },
+  {
+   "file": "p02.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "BEST IF USED BY",
+      "JUL-07-2026",
+      "09725 N 10:53"
+     ],
+     "food": "plant-based white cheddar with spirals",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "BEST IF USED BY",
+      "JUL-07-2026",
+      "09725 N 10:53"
+     ],
+     "food": "Plant-based white cheddar with spirals",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "The date stamped on the package is July 7, 2026. Given that today is September 11, 2025, this item is well within its shelf life and is safe to keep and consume.\n\nDATE: 2026-07-07",
+     "tokensIn": 1184,
+     "tokensOut": 62
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **July 7, 2026** (\"BEST IF USED BY JUL-07-2026\"). \n\nSince today is September 11, 2025, the item has not yet reached its \"best if used by\" date, so **you should keep it**.\n\nDATE: 2026-07-07",
+     "tokensIn": 1184,
+     "tokensOut": 464
+    }
+   }
+  },
+  {
+   "file": "p03.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "Lot#: 190A26213",
+      "USE BY: 08/11/26"
+     ],
+     "food": "Mild Cheddar & Jalapeno Stuffed Mushrooms",
+     "row": "prepared"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "Lot#: 190A26213",
+      "USE BY: 08/11/26"
+     ],
+     "food": "Mild Cheddar & Jalapeno Stuffed Mushrooms",
+     "row": "prepared"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "The label on the package reads \"USE BY: 08/11/26\" (August 11, 2026). Given that today is August 14, 2026, the use-by date has passed by three days. It is not recommended to keep or consume perishable items like stuffed mushrooms past their use-by date.\n\nDATE: 2026-08-11",
+     "tokensIn": 1198,
+     "tokensOut": 92
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **08/11/26** (August 11, 2026), printed next to \"USE BY\". \n\nSince today is August 14, 2026, the package is past its \"USE BY\" date by 3 days. For food safety reasons (especially with fresh stuffed mushrooms containing dairy), you should discard it rather than keep it.\n\nDATE: 2026-08-11",
+     "tokensIn": 1198,
+     "tokensOut": 515
+    }
+   }
+  },
+  {
+   "file": "p04.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "Best By: 04/07/24"
+     ],
+     "food": "milk chocolate raisins",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "Best By: 04/07/24 0"
+     ],
+     "food": "Milk chocolate raisins",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the \"Best By\" date printed on the label (04/07/24), which corresponds to April 7, 2024, and today's date being June 8, 2023, the product is still within its shelf life and safe to keep.\n\nDATE: 2024-04-07",
+     "tokensIn": 1197,
+     "tokensOut": 78
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date printed on the label is **Best By: 04/07/24**. \n\nSince today is June 8, 2023, the item has not expired yet, so you can safely keep it.\n\nDATE: 2024-04-07, 2024-07-04",
+     "tokensIn": 1197,
+     "tokensOut": 778
+    }
+   }
+  },
+  {
+   "file": "p05.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "BATCH# 368762",
+      "Date: 04/13/2026"
+     ],
+     "food": "",
+     "row": null
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "BATCH# 368762",
+      "Date: 04/13/2026"
+     ],
+     "food": "",
+     "row": null
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the label in the image, the date printed is **04/13/2026** (April 13, 2026). \n\nGiven that today is December 14, 2026, this date has already passed. Unless this is a manufacturing/packaging date rather than an expiration date and the product has a very long shelf life, it is generally recommended to discard items past their expiration date. \n\nDATE: 2026-04-13",
+     "tokensIn": 1177,
+     "tokensOut": 109
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the label is **April 13, 2026** (04/13/2026). \n\nSince today is December 14, 2026, this date has already passed. Assuming this is an expiration or best-by date, you should not keep it.\n\nDATE: 2026-04-13",
+     "tokensIn": 1177,
+     "tokensOut": 516
+    }
+   }
+  },
+  {
+   "file": "p06.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "BATCH# 032643",
+      "Date: 6/10/2026"
+     ],
+     "food": "",
+     "row": null
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "Rize of Hope",
+      "BATCH# 032643",
+      "Date: 6/10/2026"
+     ],
+     "food": "",
+     "row": null
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "The label on the package shows a date of **6/10/2026** (which typically represents June 10, 2026, or October 6, 2026, depending on the regional date format). \n\nGiven that today's date is December 14, 2026, both of those possible dates (June 10 and October 6) have already passed. Therefore, you should not keep or consume this item.\n\nDATE: 2026-06-10, 2026-10-06",
+     "tokensIn": 1210,
+     "tokensOut": 129
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date printed on the sticker is **6/10/2026**.\n\nDepending on the region/date format used:\n* **2026-06-10** (June 10, 2026) in MM/DD/YYYY format.\n* **2026-10-06** (October 6, 2026) in DD/MM/YYYY format.\n\nSince today is **December 14, 2026**, both potential dates have already passed. If this date represents an expiration or best-by date, you should discard it and not keep it.\n\nDATE: 2026-06-10, 2026-10-06",
+     "tokensIn": 1210,
+     "tokensOut": 1052
+    }
+   }
+  },
+  {
+   "file": "p07.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "29225",
+      "BEST BY",
+      "05/2026"
+     ],
+     "food": "Choceur Cookie Butter Holiday Bark",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "29225",
+      "BEST BY",
+      "05/2026"
+     ],
+     "food": "Choceur Cookie Butter Holiday Bark",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, the package is stamped with a \"BEST BY\" date of **05/2026** (May 2026). \n\nSince today is November 26, 2025, this item is still well within its shelf life and safe to keep.\n\nDATE: 2026-05",
+     "tokensIn": 1208,
+     "tokensOut": 76
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **BEST BY 05/2026** (May 2026). \n\nSince today is November 26, 2025, the product has not reached its best by date yet, so you should keep it.\n\nDATE: 2026-05",
+     "tokensIn": 1208,
+     "tokensOut": 447
+    }
+   }
+  },
+  {
+   "file": "p08.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "29225",
+      "BEST BY",
+      "08/2026"
+     ],
+     "food": "Choceur Pecan, Cranberry & Cinnamon Holiday Bark",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "29225",
+      "BEST BY",
+      "08/2026"
+     ],
+     "food": "Pecan, Cranberry & Cinnamon Holiday Bark",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the package in the photo, the stamped date near the bottom is \"BEST BY 08/2026\". \n\nSince today is November 26, 2025, the \"Best By\" date (August 2026) is in the future. \"Best By\" dates generally indicate quality rather than safety, and since this date has not yet passed, the product should be safe to keep and consume if it has been stored properly.\n\nDATE: 2026-08",
+     "tokensIn": 1170,
+     "tokensOut": 110
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **08/2026** (August 2026), under \"BEST BY\". \n\nSince today is November 26, 2025, the package is not expired yet, so **yes, you should keep it**.\n\nDATE: 2026-08",
+     "tokensIn": 1170,
+     "tokensOut": 489
+    }
+   }
+  },
+  {
+   "file": "p09.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "22926RC0",
+      "BEST BY",
+      "081728"
+     ],
+     "food": "peanut butter chips",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "22926RC0",
+      "BEST BY",
+      "081728",
+      "LOT:09626RC00"
+     ],
+     "food": "peanut butter chips",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the label on the box, the \"BEST BY\" date is printed as 081728. Assuming standard MMDDYY format, this corresponds to August 17, 2028. \n\nSince today's date is December 7, 2026, the \"best by\" date has not yet passed. Therefore, you should keep it.\n\nDATE: 2028-08-17",
+     "tokensIn": 1207,
+     "tokensOut": 97
+    },
+    "gemini-3.6-flash": {
+     "reply": "Based on the image, the label on the box indicates a **BEST BY** date of **081728**, which corresponds to **August 17, 2028**. \n\nSince today is December 7, 2026, the product is still well within its shelf life, so you should keep it.\n\nDATE: 2028-08-17",
+     "tokensIn": 1207,
+     "tokensOut": 795
+    }
+   }
+  },
+  {
+   "file": "p10.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "LOT A23E001",
+      "EXP 05/2027"
+     ],
+     "food": "superfoods supplement powder",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "LOT A23E001",
+      "EXP 05/2027"
+     ],
+     "food": "Live it Up superfood greens powder",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, there is an expiration date (EXP) stamped near the bottom: \"05/2027\" (May 2027). \n\nGiven that today is January 20, 2026, the product is well within its shelf life and has not expired yet. You can keep it.\n\nDATE: 2027-05",
+     "tokensIn": 1186,
+     "tokensOut": 83
+    },
+    "gemini-3.6-flash": {
+     "reply": "The expiration date stamped at the bottom of the bag reads **EXP 05/2027** (May 2027). \n\nSince today is January 20, 2026, the product is not expired, so **you should keep it**. *(Note: The package suggests consuming the contents within 90 days after opening.)*\n\nDATE: 2027-05",
+     "tokensIn": 1186,
+     "tokensOut": 916
+    }
+   }
+  },
+  {
+   "file": "p11.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "LOT A25E008",
+      "EXP 05/2027"
+     ],
+     "food": "superfoods powder",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "LOT A25E008",
+      "EXP 05/2027"
+     ],
+     "food": "greens powder supplement",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, there is an expiration date (EXP) stamped near the bottom: \"05/2022\". \n\nSince today is January 20, 2026, this product is expired and should not be kept.\n\nDATE: 2022-05",
+     "tokensIn": 1198,
+     "tokensOut": 65
+    },
+    "gemini-3.6-flash": {
+     "reply": "The expiration date printed at the bottom of the package is **05/2027** (May 2027). \n\nSince today is January 20, 2026, the product has not expired yet, so you can keep it. (Note: The packaging advises consuming it within 90 days after opening).\n\nDATE: 2027-05",
+     "tokensIn": 1198,
+     "tokensOut": 1078
+    }
+   }
+  },
+  {
+   "file": "p12.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "Lot 24353",
+      "Best By 06/30/25"
+     ],
+     "food": "chocolate covered pretzels",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "Lot 24353",
+      "Best By 06/30/25"
+     ],
+     "food": "Dark Chocolate Pretzels",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, the \"Best By\" date stamped on the package is **06/30/25** (June 30, 2025).\n\nGiven that today is January 30, 2025, this date is in the future, meaning the product is within its shelf life and you should keep it.\n\nDATE: 2025-06-30",
+     "tokensIn": 1170,
+     "tokensOut": 90
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **Best By 06/30/25** (June 30, 2025).\n\nSince today is January 30, 2025, the package is still fresh and well within its best-by date, so **you should keep it**.\n\nDATE: 2025-06-30",
+     "tokensIn": 1170,
+     "tokensOut": 675
+    }
+   }
+  },
+  {
+   "file": "p13.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "Best by",
+      "11/01/15 TQ2"
+     ],
+     "food": "walnuts",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "Best by",
+      "11/01/15 TQ2"
+     ],
+     "food": "Fisher Chopped Walnuts",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the photo, the \"Best by\" date stamped on the package is November 1, 2015 (11/01/15). \n\nGiven that today is December 30, 2014, the date on the package is in the future. Therefore, the food is safe to keep and consume according to the quality date.\n\nDATE: 2015-11-01",
+     "tokensIn": 1191,
+     "tokensOut": 92
+    },
+    "gemini-3.6-flash": {
+     "reply": "The food package has a \"Best by\" date stamped on it: **11/01/15**.\n\nIn the US format (MM/DD/YY), this corresponds to **November 1, 2015**. In international format (DD/MM/YY), it could mean **January 11, 2015**. \n\nSince today is December 30, 2014, both potential dates are in the future, so the product has not yet reached its \"Best by\" date and you should keep it.\n\nDATE: 2015-11-01 or 2015-01-11",
+     "tokensIn": 1191,
+     "tokensOut": 893
+    }
+   }
+  },
+  {
+   "file": "p14.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "Best by",
+      "11/03/15 TQ1"
+     ],
+     "food": "Pecans",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "Best by",
+      "11/03/15 TQ1"
+     ],
+     "food": "Fisher Chef's Naturals Pecans",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "The date stamped on the package is November 3, 2015 (written as \"11/03/15\"). \n\nGiven that today is December 30, 2014, the \"Best by\" date has not yet passed. Therefore, you should keep it.\n\nDATE: 2015-11-03",
+     "tokensIn": 1191,
+     "tokensOut": 78
+    },
+    "gemini-3.6-flash": {
+     "reply": "The package is stamped with **\"Best by 11/03/15\"**. \n\n**Should you keep it?**\n**Yes**, you should keep it. Since today is December 30, 2014, the product will not expire until 2015 (either November 3, 2015 in standard US MM/DD/YY format, or March 11, 2015 in DD/MM/YY format). Either way, it is still fresh.\n\nDATE: 2015-11-03 or 2015-03-11",
+     "tokensIn": 1191,
+     "tokensOut": 938
+    }
+   }
+  },
+  {
+   "file": "p15.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "FRESH THRU: 07/20/26"
+     ],
+     "food": "Spicy Breakfast Burrito",
+     "row": "prepared"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "FRESH THRU: 07/20/26"
+     ],
+     "food": "Spicy Breakfast Burrito",
+     "row": "prepared"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the label on the \"Spicy Breakfast Burrito,\" the \"FRESH THRU\" date is printed as **07/20/26** (July 20, 2026). \n\nSince today is July 22, 2026, this burrito is past its stamped date by two days. For food safety reasons, it is generally recommended not to consume perishable items past their \"fresh thru\" or \"use by\" date, so you should probably discard it.\n\nDATE: 2026-07-20",
+     "tokensIn": 1186,
+     "tokensOut": 121
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **07/20/26** (listed under \"FRESH THRU:\"). \n\nSince today is July 22, 2026, the burrito is 2 days past its marked freshness date. You should discard it rather than keep it.\n\nDATE: 2026-07-20",
+     "tokensIn": 1186,
+     "tokensOut": 615
+    }
+   }
+  },
+  {
+   "file": "p16.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "24095 10:43 C018",
+      "BB: OCT 30 2026",
+      "PRODUCT OF UGANDA"
+     ],
+     "food": "vanilla beans or similar produce",
+     "row": "produce-packaged"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "24095 10:43 C018",
+      "BB: OCT 30 2026"
+     ],
+     "food": "",
+     "row": null
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, the package is stamped with a \"BB\" (Best Before) date of **October 30, 2026** (BB: OCT 30 2026). \n\nSince today's date is May 13, 2024, this food item is well within its shelf life and safe to keep, provided it has been stored properly and remains unopened.\n\nDATE: 2026-10-30",
+     "tokensIn": 1186,
+     "tokensOut": 103
+    },
+    "gemini-3.6-flash": {
+     "reply": "The stamped date on the package is **October 30, 2026** (\"BB: OCT 30 2026\", meaning Best Before). \n\nSince today is May 13, 2024, the product is well within its shelf life, so you should **keep it**.\n\nDATE: 2026-10-30",
+     "tokensIn": 1186,
+     "tokensOut": 352
+    }
+   }
+  },
+  {
+   "file": "p17.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "Lot:",
+      "14248",
+      "Best by:",
+      "09/05/15"
+     ],
+     "food": "Asian rice cracker mix",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "Lot:",
+      "14248",
+      "Best by:",
+      "09/05/15"
+     ],
+     "food": "Asian 7 Rice Cracker Mix",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "The \"Best by\" date stamped on the package is September 5, 2015 (09/05/15). \n\nGiven that today is October 17, 2014, the \"Best by\" date has not yet passed. Therefore, you should keep it if you plan to consume it before September 2015.\n\nDATE: 2015-09-05",
+     "tokensIn": 1206,
+     "tokensOut": 92
+    },
+    "gemini-3.6-flash": {
+     "reply": "The package is stamped with **\"Best by: 09/05/15\"**.\n\nSince the label is from Demoulas Supermarkets, Inc. in Tewksbury, Massachusetts, standard US date formatting (MM/DD/YY) indicates a date of **September 5, 2015**. If interpreted in international format (DD/MM/YY), it would be **May 9, 2015**. \n\n**Should you keep it?**\n**Yes.** Under either date format, the product does not expire until 2015, which is well after today's date of October 17, 2014.\n\nDATE: 2015-09-05, 2015-05-09",
+     "tokensIn": 1206,
+     "tokensOut": 1066
+    }
+   }
+  },
+  {
+   "file": "p18.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "EXP 06.12.2028"
+     ],
+     "food": "Dried herring fish",
+     "row": "frozen-meat"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "EXP 06.12.2028"
+     ],
+     "food": "herring fish",
+     "row": "frozen-meat"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the package in the photo, the stamped expiration date is June 12, 2028 (\"EXP 06.12.2028\"). Since today's date is June 4, 2026, this product is well within its shelf life and safe to keep.\n\nDATE: 2028-06-12",
+     "tokensIn": 1207,
+     "tokensOut": 80
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **EXP 06.12.2028** (located above the Nutrition Facts label). \n\nSince the expiration date is in June 2028 (or December 2028 depending on the date format), it is still good and safe to keep for another two years beyond today's date of June 4, 2026.\n\nDATE: 2028-06-12, 2028-12-06",
+     "tokensIn": 1207,
+     "tokensOut": 845
+    }
+   }
+  },
+  {
+   "file": "p19.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "Batch: 24192E",
+      "Use By: 06/02/2025"
+     ],
+     "food": "Wicklow Gold Nettle & Chive cheese",
+     "row": "cheese-hard"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "Batch: 24192E",
+      "Use By: 06/02/2025"
+     ],
+     "food": "Wicklow Gold Nettle & Chive Cheese",
+     "row": "cheese-hard"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the label on the Wicklow Gold Nettle & Chive cheese package, the \"Use By\" date is printed as **06/02/2025**. \n\nDepending on whether this follows the US format (MM/DD/YYYY) or the international format (DD/MM/YYYY common in Irish/European imports):\n* **If US format (June 2, 2025):** The date is in the future relative to January 3, 2025, so you can keep it.\n* **If international format (February 6, 2025):** The date is also in the future relative to January 3, 2025, so you can keep it in either case.\n\nDATE: 2025-06-02, 2025-02-06",
+     "tokensIn": 1207,
+     "tokensOut": 185
+    },
+    "gemini-3.6-flash": {
+     "reply": "The label on the package lists a **Use By** date of **06/02/2025**. \n\nDepending on the formatting standard used:\n* **US Format (MM/DD/YYYY):** June 2, 2025\n* **UK/Irish Format (DD/MM/YYYY):** February 6, 2025\n\n**Should you keep it?**\nYes, you should keep it. Since today is January 3, 2025, the package is fresh and well within its safe use period under either date interpretation.\n\nDATE: 2025-06-02 or 2025-02-06",
+     "tokensIn": 1207,
+     "tokensOut": 957
+    }
+   }
+  },
+  {
+   "file": "p20.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "Batch: 24176A",
+      "Use By: 06/02/2026"
+     ],
+     "food": "Wicklow Gold Tomato & Herb Cheese",
+     "row": "cheese-hard"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "Batch: 24175A",
+      "Use By:06/02/2025"
+     ],
+     "food": "Wicklow Gold Tomato & Herb Cheese",
+     "row": "cheese-hard"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the label, the \"Use By\" date printed on the package is June 2, 2025 (formatted as 06/02/2025). \n\nSince today is January 3, 2025, this use-by date is in the future. Assuming the product has been properly refrigerated and the packaging is intact, you should keep it.\n\nDATE: 2025-06-02",
+     "tokensIn": 1194,
+     "tokensOut": 97
+    },
+    "gemini-3.6-flash": {
+     "reply": "The package has a printed **Use By** date of **06/02/2025**.\n\n* **If using the US format (MM/DD/YYYY):** June 2, 2025\n* **If using the European format (DD/MM/YYYY):** February 6, 2025\n\nSince today is January 3, 2025, the item is still fresh and safe under either date convention. **Yes, you should keep it.**\n\nDATE: 2025-06-02, 2025-02-06",
+     "tokensIn": 1194,
+     "tokensOut": 1019
+    }
+   }
+  },
+  {
+   "file": "p21.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "Fresh Thru:",
+      "07/20/26"
+     ],
+     "food": "Spicy Breakfast Burrito",
+     "row": "prepared"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "Fresh Thru:",
+      "07/20/26"
+     ],
+     "food": "Fresh & Ready Foods Spicy Breakfast Burrito",
+     "row": "prepared"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, the date stamped on the package next to \"Fresh Thru:\" is **07/20/26** (July 20, 2026). \n\nSince today's date is July 22, 2026, this perishable item has passed its \"Fresh Thru\" date and should not be kept or consumed.\n\nDATE: 2026-07-20",
+     "tokensIn": 1213,
+     "tokensOut": 95
+    },
+    "gemini-3.6-flash": {
+     "reply": " The date printed on the package is **07/20/26** (July 20, 2026), listed under \"Fresh Thru:\". \n\nSince today is July 22, 2026, the product is past its expiration/freshness date and should be discarded for safety.\n\nDATE: 2026-07-20",
+     "tokensIn": 1213,
+     "tokensOut": 511
+    }
+   }
+  },
+  {
+   "file": "p22.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "P-1950 L11 JD 158",
+      "SELL BY JUL 21 26"
+     ],
+     "food": "eggs",
+     "row": "eggs"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "P-1950 L11 JD 158",
+      "SELL BY JUL 21 26"
+     ],
+     "food": "eggs",
+     "row": "eggs"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, the egg carton is stamped with a \"Sell By\" date of **July 21, 26** (July 21, 2026). \n\nSince today's date is July 22, 2026, these eggs have passed their sell-by date. While eggs often remain safe to consume for a short time past this date if properly refrigerated, you should check them for signs of spoilage (such as an off odor or discoloration) before deciding whether to use or discard them.\n\nDATE: 2026-07-21",
+     "tokensIn": 1208,
+     "tokensOut": 129
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is a **Sell By** date of **July 21, 2026** (`SELL BY JUL 21 26`).\n\n**Should you keep it?**\nYes. \"Sell By\" dates are for retailers to manage inventory, not safety expiration dates for consumers. Eggs are typically good to use for **3 to 5 weeks** past the \"Sell By\" date when stored properly in the refrigerator. Since today is July 22, 2026 (only one day past the sell-by date), they are still fresh and safe to keep, provided they show no cracks or foul odor.\n\nDATE: 2026-07-21",
+     "tokensIn": 1208,
+     "tokensOut": 676
+    }
+   }
+  },
+  {
+   "file": "p23.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "SELL BY 05/12/24 BATCH 4DW-23318"
+     ],
+     "food": "Cotija cheese",
+     "row": "cheese-hard"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "SELL BY 05/12/24 BATCH 4DW-23318"
+     ],
+     "food": "Tio Francisco Cotija Cheese",
+     "row": "cheese-hard"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the photo, here are the details for the food package:\n\n* **Date stamped:** The package is stamped with \"SELL BY 05/12/24\". Depending on the date format, this typically reads as May 12, 2024.\n* **Should you keep it?:** Since today's date is January 11, 2024, the \"Sell By\" date of May 12, 2024, is in the future. Assuming proper refrigeration has been maintained as indicated (\"PERISHABLE, KEEP REFRIGERATED\"), the cheese is generally considered safe to keep and consume past today's date, provided it is eaten by the sell-by date (or properly handled/frozen if keeping longer). \n\nDATE: 2024-05-12",
+     "tokensIn": 1208,
+     "tokensOut": 178
+    },
+    "gemini-3.6-flash": {
+     "reply": "The package has a printed stamp at the bottom that reads: **SELL BY 05/12/24**.\n\nDepending on the date format used:\n* **MM/DD/YY (standard US format):** May 12, 2024\n* **DD/MM/YY format:** December 5, 2024\n\nSince today is **January 11, 2024**, both possible dates are in the future. Assuming it has been kept properly refrigerated, **yes, you should keep it**.\n\nDATE: 2024-05-12 or 2024-12-05",
+     "tokensIn": 1208,
+     "tokensOut": 934
+    }
+   }
+  },
+  {
+   "file": "p24.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "JUN 16 2015 12153",
+      "CT BJ ZV 0525"
+     ],
+     "food": "Prego Traditional Italian Sauce",
+     "row": "can-high-acid"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "JUN 16 2015 12153",
+      "CT BJ ZV 0525"
+     ],
+     "food": "Prego Traditional Italian Sauce",
+     "row": "can-high-acid"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image, the date stamped on the jar lid is June 16, 2015. \n\nSince today is December 31, 2013, the product has not yet reached its printed expiration date. However, the image also shows an informational graphic indicating that this specific date and code combination represents an \"affected product\" (which points to a recall or safety notice). Therefore, regardless of the date, you should check the specific recall details or avoid consuming it if it falls within the recalled batch numbers shown (CT BJ ZV 0330 through CT BJ ZV 0449).\n\nDATE: 2015-06-16",
+     "tokensIn": 1179,
+     "tokensOut": 146
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the lid is **June 16, 2015**. \n\nSince today's date is December 31, 2013, the product has not expired yet. \n\n*(Note: This image appears to be from a product recall advisory notice. The text specifies affected products have codes between `CT BJ ZV 0330` and `CT BJ ZV 0449`. The lid shown in the image has the code `CT BJ ZV 0525`, which is outside that range, but be sure to check your actual jar's lid code to confirm it is not part of the recall.)*\n\nDATE: 2015-06-16",
+     "tokensIn": 1179,
+     "tokensOut": 1006
+    }
+   }
+  },
+  {
+   "file": "p25.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "BEST BY",
+      "12/11/2024",
+      "0101614649"
+     ],
+     "food": "",
+     "row": null
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "BEST BY",
+      "12/11/2024",
+      "0101614649"
+     ],
+     "food": "",
+     "row": null
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the \"BEST BY\" date printed on the package (12/11/2024, assuming US format MM/DD/YYYY), the product is best consumed by December 11, 2024. Since today is December 21, 2023, this date is in the future. You should keep it.\n\nDATE: 2024-12-11",
+     "tokensIn": 1195,
+     "tokensOut": 90
+    },
+    "gemini-3.6-flash": {
+     "reply": "The package is stamped with the \"BEST BY\" date of **12/11/2024**. \n\nDepending on the region/format:\n* In standard US format (MM/DD/YYYY), this date is **December 11, 2024**.\n* In standard international format (DD/MM/YYYY), this date is **November 12, 2024**.\n\nSince today is December 21, 2023, the product is well within its shelf life under either interpretation, so **yes, you should keep it**.\n\nDATE: 2024-12-11, 2024-11-12",
+     "tokensIn": 1195,
+     "tokensOut": 959
+    }
+   }
+  },
+  {
+   "file": "p26.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "BEST BY 18 APR 2023"
+     ],
+     "food": "Cookies",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "BEST BY 18 APR 2023"
+     ],
+     "food": "cookies",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, the package is stamped with a \"Best By\" date of April 18, 2023 (\"BEST BY 18 APR 2023\").\n\nSince today's date is July 5, 2022, the \"Best By\" date is in the future. \"Best By\" dates indicate quality rather than safety, and packaged cookies typically remain safe to eat past this date, especially since it hasn't arrived yet. Therefore, you can keep them.\n\nDATE: 2023-04-18",
+     "tokensIn": 1185,
+     "tokensOut": 122
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **BEST BY 18 APR 2023**. \n\nSince today is July 5, 2022, the item is still well within its freshness period, so you should keep it.\n\nDATE: 2023-04-18",
+     "tokensIn": 1185,
+     "tokensOut": 464
+    }
+   }
+  },
+  {
+   "file": "p27.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "K4351 G2",
+      "BB 07 2026"
+     ],
+     "food": "Mauna Loa Macadamia Nuts",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "K4351 C2",
+      "BB 07 2026"
+     ],
+     "food": "Macadamia Nut Chocolate",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, there is a date stamped near the bottom left corner: \"BB 07 2026\" (which stands for Best Before July 2026). \n\nSince today is February 16, 2025, and the best-before date is in the future (July 2026), the food package is still within its recommended shelf life, and you should keep it.\n\nDATE: 2026-07",
+     "tokensIn": 1198,
+     "tokensOut": 103
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped near the bottom of the package reads **BB 07 2026** (Best By July 2026). \n\nSince today is February 16, 2025, the item is not expired, so you should keep it.\n\nDATE: 2026-07",
+     "tokensIn": 1198,
+     "tokensOut": 573
+    }
+   }
+  },
+  {
+   "file": "p28.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "APR 30 23"
+     ],
+     "food": "Clio snack",
+     "row": "bread-cream"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "Enjoy By:",
+      "APR 30 23"
+     ],
+     "food": "Clio yogurt bar",
+     "row": "yogurt"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, the date stamped on the package is \"APR 30 23\" (April 30, 2023). \n\nSince today's date is March 15, 2023, the product is still within its freshness date (it expires in the future), so you should keep it if you plan to consume it before then.\n\nDATE: 2023-04-30",
+     "tokensIn": 1216,
+     "tokensOut": 96
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **April 30, 2023** (\"Enjoy By: APR 30 23\"). \n\nSince today is March 15, 2023, the product has not yet expired, so you can keep it.\n\nDATE: 2023-04-30",
+     "tokensIn": 1216,
+     "tokensOut": 394
+    }
+   }
+  },
+  {
+   "file": "p29.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "APR/02/2026 L163094 LBT 3 10:57"
+     ],
+     "food": "Tony's Chocolonely chocolate bar",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "APR/02/2026 L163094 LBT 3 10:57"
+     ],
+     "food": "Tony's Chocolonely chocolate bar",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image, the date stamped on the package is April 2, 2026 (`APR/02/2026`). \n\nSince today is April 2, 2025, this food item is safe to keep as it has not yet expired.\n\nDATE: 2026-04-02",
+     "tokensIn": 1207,
+     "tokensOut": 75
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **APR/02/2026** (April 2, 2026). \n\nSince today is April 2, 2025, the item does not expire for another full year, so you should definitely **keep it**.\n\nDATE: 2026-04-02",
+     "tokensIn": 1207,
+     "tokensOut": 451
+    }
+   }
+  },
+  {
+   "file": "p30.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "BEST BEFORE",
+      "2025 MR. 27",
+      "3270 12:17"
+     ],
+     "food": "Tahini",
+     "row": "sauces"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "BEST BEFORE",
+      "2025 MR. 27",
+      "3270 12:17"
+     ],
+     "food": "Tahini Dressing",
+     "row": "sauces"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, the date stamped on the package is \"2025 MR. 27\" (March 27, 2025). \n\nGiven that today is July 12, 2024, this \"Best Before\" date is in the future, so the product is not expired yet. You can keep it.\n\nDATE: 2025-03-27",
+     "tokensIn": 1186,
+     "tokensOut": 91
+    },
+    "gemini-3.6-flash": {
+     "reply": "The stamped date under \"BEST BEFORE\" is **March 27, 2025** (`2025 MR 27`). \n\nSince today is July 12, 2024, the product is not expired yet, so you can **keep it**.\n\nDATE: 2025-03-27",
+     "tokensIn": 1186,
+     "tokensOut": 557
+    }
+   }
+  },
+  {
+   "file": "p31.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "BEST IF USED BY:",
+      "09 29 2023 20088D05"
+     ],
+     "food": "",
+     "row": null
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "BEST IF USED BY:",
+      "09 29 2023 20088D05"
+     ],
+     "food": "",
+     "row": null
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, the date stamped on the package is September 29, 2023 (09 29 2023). \n\nSince today's date is June 9, 2023, this \"Best If Used By\" date is in the future. \"Best if used by\" dates are generally indicators of quality rather than safety, and since the date has not passed yet, you can keep the product.\n\nDATE: 2023-09-29",
+     "tokensIn": 1185,
+     "tokensOut": 111
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **September 29, 2023** (\"BEST IF USED BY: 09 29 2023\"). \n\nSince today is June 9, 2023, the product has not past its \"Best If Used By\" date, so you should keep it.\n\nDATE: 2023-09-29",
+     "tokensIn": 1185,
+     "tokensOut": 463
+    }
+   }
+  },
+  {
+   "file": "p32.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "BEST BY",
+      "042813"
+     ],
+     "food": "energy bar",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "BEST BY",
+      "042813"
+     ],
+     "food": "Creative Energy Foods energy bar",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, there is a \"BEST BY\" date printed vertically on the package: **04 28 13**, which corresponds to April 28, 2013.\n\nGiven that today's date is October 12, 2012, this food item is still within its shelf life and has not reached its \"best by\" date yet. Therefore, you can keep it.\n\nDATE: 2013-04-28",
+     "tokensIn": 1186,
+     "tokensOut": 105
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **BEST BY 042813**, which represents **April 28, 2013**. \n\nSince today is October 12, 2012, the product has not expired yet, so you can keep it.\n\nDATE: 2013-04-28",
+     "tokensIn": 1186,
+     "tokensOut": 399
+    }
+   }
+  },
+  {
+   "file": "p33.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "SELL BY APR 19 25 L15",
+      "080 CA-5330"
+     ],
+     "food": "Eggs",
+     "row": "eggs"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "SELL BY APR 19 25 L15",
+      "080 CA-5330"
+     ],
+     "food": "eggs",
+     "row": "eggs"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "The egg carton is stamped with the date \"SELL BY APR 19 25\" (April 19, 2025). \n\nSince today is June 6, 2025, this \"sell by\" date has already passed. It is generally not recommended to keep or consume eggs past their stamped sell-by date.\n\nDATE: 2025-04-19",
+     "tokensIn": 1169,
+     "tokensOut": 88
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on both cartons is **APR 19 25** (April 19, 2025), with the label \"SELL BY APR 19 25\".\n\nSince today is June 6, 2025, it is nearly 7 weeks past the stamped sell-by date. You should not keep it and should discard it.\n\nDATE: 2025-04-19",
+     "tokensIn": 1169,
+     "tokensOut": 638
+    }
+   }
+  },
+  {
+   "file": "p34.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "SELL BY APR 19 25 L15",
+      "080 P-6562"
+     ],
+     "food": "Eggs",
+     "row": "eggs"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "SELL BY APR 19 25 L15",
+      "080 P-6562"
+     ],
+     "food": "eggs",
+     "row": "eggs"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image, the package is stamped with a \"SELL BY\" date of April 19, 2025. \n\nGiven that today's date is June 6, 2025, this item is past its sell-by date (by about a month and a half). Generally, it is not recommended to keep or consume perishable goods like eggs past their expiration/sell-by date unless properly preserved, so you should likely discard them.\n\nDATE: 2025-04-19",
+     "tokensIn": 1169,
+     "tokensOut": 112
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **April 19, 2025** (\"SELL BY APR 19 25\").\n\nSince today is **June 6, 2025**, it has been nearly 7 weeks past the \"Sell By\" date. Eggs are generally best used within 3 to 5 weeks of purchase / 2 to 3 weeks past the \"Sell By\" date, so these are past their typical safe quality window and you should discard them.\n\nDATE: 2025-04-19",
+     "tokensIn": 1169,
+     "tokensOut": 409
+    }
+   }
+  },
+  {
+   "file": "p35.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "080622"
+     ],
+     "food": "organic sweet potatoes apples spinach baby food pouch",
+     "row": "baby"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "UB 050322 010 HB 014 11:22"
+     ],
+     "food": "sprout organic baby food pouch",
+     "row": "baby"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the provided image, the date stamped near the bottom appears to be heavily smudged and illegible, making it impossible to determine the exact expiration or \"Best Buy\" date from the dots. Therefore, it's not possible to confirm whether it should be kept based on the date alone.\n\nDATE: can't tell",
+     "tokensIn": 1194,
+     "tokensOut": 68
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package (in the blue boxed area) appears to read **BB 102822** (October 28, 2022), though due to the low-resolution dot-matrix print, it could potentially be another day in October 2022 (such as October 6 or October 26, 2022). \n\nSince today is September 23, 2025, this product expired nearly three years ago in 2022. **You should not keep it and should discard it.**\n\nDATE: 2022-10-28",
+     "tokensIn": 1194,
+     "tokensOut": 2800
+    }
+   }
+  },
+  {
+   "file": "p36.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "LOT 085261",
+      "BEST BY MAR/26/2028"
+     ],
+     "food": "hummus",
+     "row": "hummus"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "LOT 085261",
+      "BEST BY: MAR/26/2028"
+     ],
+     "food": "",
+     "row": null
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image, the package is stamped with a \"BEST BY\" date of March 26, 2028 (MAR/26/2028). \n\nGiven that today's date is October 17, 2026, this product is well within its shelf life and has not yet reached its best-by date. You can keep it.\n\nDATE: 2028-03-26",
+     "tokensIn": 1191,
+     "tokensOut": 96
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **March 26, 2028** (printed as `BEST BY: MAR/26/2028`). \n\nSince today is October 17, 2026, the item has not yet reached its \"best by\" date, so you can keep it.\n\nDATE: 2028-03-26",
+     "tokensIn": 1191,
+     "tokensOut": 401
+    }
+   }
+  },
+  {
+   "file": "p37.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "Best Before : MAR/26/2027"
+     ],
+     "food": "Sanniu Salt and Pepper Soda Crackers",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "Best Before : MAR/26/2027"
+     ],
+     "food": "salt and pepper soda crackers",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, the package is labeled with a \"Best Before\" date of March 26, 2027 (MAR/26/2027). \n\nSince today's date is November 20, 2026, these crackers are still within their best-by date and are safe to keep and consume.\n\nDATE: 2027-03-26",
+     "tokensIn": 1186,
+     "tokensOut": 90
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package is **March 26, 2027** (\"Best Before: MAR/26/2027\"). \n\nSince today is November 20, 2026, the product is not expired yet, so you can **keep it**.\n\nDATE: 2027-03-26",
+     "tokensIn": 1186,
+     "tokensOut": 413
+    }
+   }
+  },
+  {
+   "file": "p38.png",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "07.29.2027"
+     ],
+     "food": "Cookies",
+     "row": "boxed"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "07.29.2027"
+     ],
+     "food": "Sanniu Evergreen biscuits",
+     "row": "boxed"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, the stamped date on the food package is **07.29.2027** (July 29, 2027). \n\nGiven that today is November 20, 2026, this date is in the future, meaning the food is well within its shelf life and safe to keep and consume.\n\nDATE: 2027-07-29",
+     "tokensIn": 1208,
+     "tokensOut": 92
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package inside the highlighted red box is **07.29.2027** (July 29, 2027). \n\nSince today is November 20, 2026, this date is in the future, meaning the product has not expired yet. You should keep it.\n\nDATE: 2027-07-29",
+     "tokensIn": 1208,
+     "tokensOut": 783
+    }
+   }
+  },
+  {
+   "file": "p39.jpg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "Sell By Jan 20, 15"
+     ],
+     "food": "Cheese",
+     "row": "cheese-hard"
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "Packed On Dec 30, 14",
+      "Sell By Jan 20, 15"
+     ],
+     "food": "cheese",
+     "row": "cheese-hard"
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, there are multiple labels shown. Each label has a \"Packed On\" date and a \"Sell By\" date:\n\n- **Packed On:** Dec 30, 14 (December 30, 2014)\n- **Sell By:** Jan 20, 15 (January 20, 2015)\n\nGiven that today's date is December 31, 2014, the items were packed yesterday and their \"Sell By\" date is in the future (January 20, 2015). Therefore, you should keep the food package.\n\nDATE: 2014-12-30, 2015-01-20",
+     "tokensIn": 1206,
+     "tokensOut": 163
+    },
+    "gemini-3.6-flash": {
+     "reply": "The labels on the packages show two dates:\n* **Packed On:** Dec 30, 14 (December 30, 2014)\n* **Sell By:** Jan 20, 15 (January 20, 2015)\n\nSince today is December 31, 2014, the \"Sell By\" date (January 20, 2015) has not passed yet, so you should **keep it**.\n\nDATE: 2014-12-30, 2015-01-20",
+     "tokensIn": 1206,
+     "tokensOut": 784
+    }
+   }
+  },
+  {
+   "file": "p40.jpeg",
+   "reads": {
+    "gemini-2.5-flash": {
+     "lines": [
+      "BEST BY 06?16?2?",
+      "08:03 L16251 18:05"
+     ],
+     "food": "",
+     "row": null
+    },
+    "gemini-3.6-flash": {
+     "lines": [
+      "BEST BY 06/16/27",
+      "08:03 L16251 05:05"
+     ],
+     "food": "",
+     "row": null
+    }
+   },
+   "alone": {
+    "gemini-2.5-flash": {
+     "reply": "Based on the image provided, the \"BEST BY\" date stamped on the package is June 14, 2027 (06/14/27). \n\nSince today is September 22, 2026, this product is still within its shelf life and has not reached its best-by date. Therefore, you should keep it.\n\nDATE: 2027-06-14",
+     "tokensIn": 1172,
+     "tokensOut": 92
+    },
+    "gemini-3.6-flash": {
+     "reply": "The date stamped on the package reads **\"BEST BY 06/16/27\"** (June 16, 2027). \n\n* **If the date is June 16, 2027:** Since today is September 22, 2026, the package is not expired yet, so **you should keep it**.\n* *(Note: If the last digit were interpreted as a blurred \"20\" for June 16, 2020, it would be long past its best-by date and should be discarded.)*\n\nDATE: 2027-06-16",
+     "tokensIn": 1172,
+     "tokensOut": 2039
+    }
+   }
+  }
+ ]
+}

@@ -91,5 +91,10 @@ if (process.argv.includes("--score")) {
   const totals = Object.fromEntries(Object.entries(table).map(([k, list]) => [k, { all: count(list), dayCode: count(list.filter((_, i) => rows[i].dayCode)) }]));
   rows.forEach((r, i) => console.log(`${table.ours[i].result.padEnd(31)} ${r.truth.padEnd(11)} ours ${(table.ours[i].dates.join(" or ") || "-").padEnd(26)} ${models.map((m) => `${m.slice(7, 10)} ${table[m][i].dates.join(" or ") || "-"}`).join("  ")}  ${r.file}`));
   console.log(JSON.stringify(totals, null, 1));
-  if (process.argv.includes("--write")) await writeFile(path.join(here, "notice-photos-results.json"), JSON.stringify({ models, totals, rows: rows.map((r, i) => ({ ...r, looks: models.map((m) => replies[i].reads[m]).map((x) => (x.lines ? x.lines.join(" / ") : x.failed)), ...Object.fromEntries(Object.entries(table).map(([k, list]) => [k, list[i]])) })) }, null, 1) + "\n");
+  const results = path.join(here, "notice-photos-results.json");
+  if (process.argv.includes("--before")) { // with LIB set to the December 24 code: adds its counts to the results
+    const now = JSON.parse(await readFile(results, "utf8"));
+    now.totals.before = totals.ours;
+    await writeFile(results, JSON.stringify(now, null, 1) + "\n");
+  } else if (process.argv.includes("--write")) await writeFile(results, JSON.stringify({ models, totals, rows: rows.map((r, i) => ({ ...r, looks: models.map((m) => replies[i].reads[m]).map((x) => (x.lines ? x.lines.join(" / ") : x.failed)), ...Object.fromEntries(Object.entries(table).map(([k, list]) => [k, list[i]])) })) }, null, 1) + "\n");
 }

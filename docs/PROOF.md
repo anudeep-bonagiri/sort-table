@@ -367,3 +367,26 @@ On all 477 codes above this adds 6 right dates and no wrong one next to the rule
 Each photo is turned into a JPEG of at most 1600 pixels first, as the page does. Every reply is saved as it comes. If the run is cut off, only photos with no saved answer are asked.
 
 **The list, added before the run:** 40 photos from 31 notices, out of 121 looked at. 21 of the packs show a day-of-year code. All 40 also show a plain date, so this tests photos of US packs with such codes on them, and not a code standing alone. Of the 81 left out, 50 showed no stamp, 16 had a date the notice does not give, 8 could not be read by a person, and 7 were label drawings, repeats or over two a notice. For 7 the notice gives a range of dates that the stamp falls in. In 2 the notice repeats figures that could be read two ways, and the US reading was taken. In 2 the company had typed the date beside the pack.
+
+## 2026-12-26 The photo test: the results
+
+Run once. All 40 photos got all four answers, 160 replies, none missing. In order: right with one date, right beside other dates, to a person, wrong.
+
+- Ours: 25, 10, 5, **0 wrong**.
+- The code of December 24 on the same saved replies: 17, 5, 18, **0 wrong**.
+- Gemini 2.5 Flash alone: 34, 3, 1, **2 wrong**.
+- Gemini 3.6 Flash alone: 28, 11, 0, **1 wrong**.
+
+On the 21 packs with a day-of-year code: ours 12, 4, 5, 0. Gemini 2.5 alone 18, 1, 1, 1. Gemini 3.6 alone 16, 4, 0, 1.
+
+**All three marks hold**: 0 of 40 wrong where 1 in 20 was allowed, 35 right where 20 were needed, and no more wrong dates than before. So the plain date part goes live. The code rules stay out.
+
+What it does not say:
+
+- The models alone got more dates right, 37 and 39 against 35. 0 wrong against 2 and 1 is too small a gap to call a win on 40 photos.
+- Every pack shows a plain date too. A photo where a code like `4193` is the only stamp is still untested.
+- The true dates were taken from the notices by an AI reader, twice. No person has checked the list yet.
+
+The replies are in `measure/notice-photos-replies.json`, the results in `measure/notice-photos-results.json`, and `node measure/notices.mjs --score` counts them again.
+
+The same code change gives 12 right, 8 to a person and 0 wrong on the 20 Wikimedia photos, where December 24 had 9, 11 and 0. Those 20 were looked at while the code was written, so the December 24 count stays the result. On the 136 codes it is 63 to a person and 2 wrong, where December 24 had 67 and 2, for the same reason.

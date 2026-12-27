@@ -29,9 +29,23 @@ With a Gemini key on the server there is also a button for your own photo. Then:
 
 Steps 2, 3, 5 and 6 are plain code with no AI. The rules, and which of them are mine and not the food bank's, are in [docs/DECODER_SPEC.md](docs/DECODER_SPEC.md).
 
-## The test: 136 codes and 20 photos
+## The test on photos: 40 US packs
 
-**136 date codes from 113 makers**, each published with its meaning, mostly in FDA recall notices:
+| | Right date | To a person | Wrong date |
+|---|---|---|---|
+| **Sort Table** | 35 | 5 | 0 |
+| Gemini 2.5 Flash alone | 37 | 1 | 2 |
+| Gemini 3.6 Flash alone | 39 | 0 | 1 |
+
+The photos come from 31 recall notices the FDA published. The photo shows the stamp, and the notice says the true date in words. Each was read once, and the mark to pass was committed first. Of the 35 right, 10 are shown beside another date the digits could mean, such as day first.
+
+The code of December 24 sent 18 of the 40 to a person, from the same readings. It now finds a plain date in a line like `BEST BY 03/27/27 LOT 25127`, so 5 go.
+
+21 of the packs show a day-of-year code, always beside a plain date. A photo of a code on its own, like `4193`, is still to be tested.
+
+## The test on codes: 136, then 267 more
+
+**136 date codes from 113 makers**, December 24, each published with its meaning, mostly in FDA recall notices:
 
 | | All 136 | The 87 kept back |
 |---|---|---|
@@ -43,11 +57,17 @@ Steps 2, 3, 5 and 6 are plain code with no AI. The rules, and which of them are 
 
 Each code was read as of the day its source was published. A code from 2014 read today looks like one from 2024, because one digit for the year comes round every ten years. So the same 136 were also run as if found today on canned corn: 5 were keep, none of them too old. 12 asked for a look first, and 7 of those are too old to keep. An earlier version said keep for all 7.
 
-**20 photos of real packages**, taken by strangers and shared on Wikimedia Commons: 3 right with one date, 6 right beside other dates, 11 sent to the lead, 0 wrong. It is a small test, mostly packs from outside the US, with no day-of-year code in it.
+**The first 20 photos**, December 24, were taken by strangers and shared on Wikimedia Commons. 3 right with one date, 6 right beside other dates, 11 sent to the lead, 0 wrong. It is a small test, mostly packs from outside the US, with no day-of-year code in it.
 
 **Against asking a chatbot**, on the same 136 codes and by the same rule: ours gave 2 wrong dates, Gemini Flash 9 and Claude Haiku 13. The chatbots also got more dates right (87 and 83, ours 67), because ours sends 67 to a person and they send 40. The question and the scoring were committed before the run. `node measure/chatbot.mjs --score` counts the saved answers again.
 
 ![Wrong dates out of 136 codes: Sort Table 2, Gemini Flash 9, Claude Haiku 13. Sort Table sends 67 codes to a person, the chatbots 40](docs/media/ours-vs-theirs.png)
+
+**On 267 new codes**, collected two days later from companies it had never met, the rules of December 24 gave 4 wrong dates, Gemini Flash 16 and Claude Haiku 26. On the 185 where the source says what the code means it was 0, 7 and 12. What ours gives up is the same as before: it got 53 dates right and sent 210 codes to a person. Gemini got 136 right and Claude 122. 48 of the 267 are lot numbers with no date in them.
+
+![Wrong dates out of 267 new codes: Sort Table 4, Gemini Flash 16, Claude Haiku 26](docs/media/new-codes.png)
+
+**Two tries at sending fewer to a person did not pass.** Rules for codes with letters and batch numbers around them would have sent 169 of the 267 to a person, not 210. They also gave 11 wrong dates, not 4, because lot numbers look like dates by chance. The mark set before each run allowed 1 more. So those rules are not in the app.
 
 Two models can still agree on a wrong number. On 32 drawings made for a test they did that twice.
 
@@ -65,7 +85,7 @@ The chart is [charts/arkansas-foodbank.json](charts/arkansas-foodbank.json), cop
 ## Not done yet
 
 - No pantry has used it yet.
-- No test on photos of US cans with day-of-year codes.
+- No test on a photo where a code like `4193` is the only stamp.
 - Codes with letters in them mostly go to the lead. Each maker has its own.
 - A plain lot number can look like a date code, and a maker can use an order nobody has published.
 - Only one chart, and the tally is not shared between phones.
@@ -96,6 +116,7 @@ The photo button shows only when the server has a Gemini key. With no key it is 
 Each photo is two Gemini calls. One visitor gets 20 photos in 10 minutes. `GEMINI_MODEL` and `GEMINI_MODEL_2` swap the models.
 
 ```sh
+node measure/notices.mjs --score    # counts the 40 photos again from the saved replies, no key
 npm run photos spike/photos   # two paid calls a photo. Tests the read on your own photos, see spike/photos/README.md
 ```
 

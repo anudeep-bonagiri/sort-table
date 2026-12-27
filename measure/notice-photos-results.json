@@ -1,0 +1,1564 @@
+{
+ "models": [
+  "gemini-2.5-flash",
+  "gemini-3.6-flash"
+ ],
+ "totals": {
+  "ours": {
+   "all": {
+    "photos": 40,
+    "right": 25,
+    "right, with more than one date": 10,
+    "right by the digits, source is a day off": 0,
+    "asks a person": 5,
+    "wrong": 0
+   },
+   "dayCode": {
+    "photos": 21,
+    "right": 12,
+    "right, with more than one date": 4,
+    "right by the digits, source is a day off": 0,
+    "asks a person": 5,
+    "wrong": 0
+   }
+  },
+  "gemini-2.5-flash": {
+   "all": {
+    "photos": 40,
+    "right": 34,
+    "right, with more than one date": 3,
+    "right by the digits, source is a day off": 0,
+    "asks a person": 1,
+    "wrong": 2
+   },
+   "dayCode": {
+    "photos": 21,
+    "right": 18,
+    "right, with more than one date": 1,
+    "right by the digits, source is a day off": 0,
+    "asks a person": 1,
+    "wrong": 1
+   }
+  },
+  "gemini-3.6-flash": {
+   "all": {
+    "photos": 40,
+    "right": 28,
+    "right, with more than one date": 11,
+    "right by the digits, source is a day off": 0,
+    "asks a person": 0,
+    "wrong": 1
+   },
+   "dayCode": {
+    "photos": 21,
+    "right": 16,
+    "right, with more than one date": 4,
+    "right by the digits, source is a day off": 0,
+    "asks a person": 0,
+    "wrong": 1
+   }
+  },
+  "before": {
+   "all": {
+    "photos": 40,
+    "right": 17,
+    "right, with more than one date": 5,
+    "right by the digits, source is a day off": 0,
+    "asks a person": 18,
+    "wrong": 0
+   },
+   "dayCode": {
+    "photos": 21,
+    "right": 9,
+    "right, with more than one date": 3,
+    "right by the digits, source is a day off": 0,
+    "asks a person": 9,
+    "wrong": 0
+   }
+  }
+ },
+ "rows": [
+  {
+   "file": "p01.png",
+   "image": "https://www.fda.gov/files/image_2_89.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gooder-foods-issues-allergy-alert-undeclared-milk-and-cashews-goodles-vegan-believin-plant-based",
+   "maker": "Goodles (Gooder Foods)",
+   "what": "truffle cheddar and shells box",
+   "asOf": "2025-09-11",
+   "stamp": "BEST IF USED BY: / JUL-14-2026 / 10425 N 10:25",
+   "truth": "2026-07-14",
+   "kind": "best by",
+   "says": "Jul-11-2026 Jul-14-2026 Jul-15-2026",
+   "dayCode": true,
+   "note": "lots and dates stand in the same order in the notice table (10125 N, 10425 N, 10525 N)",
+   "looks": [
+    "BEST IF USED BY: / JUL-14-2026 / 10425 N 10:25",
+    "BEST IF USED BY: / JUL-14-2026 / 10425 N 10:25"
+   ],
+   "ours": {
+    "dates": [
+     "2026-07-14"
+    ],
+    "stamp": "BEST IF USED BY: JUL-14-2026",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2026-07-14"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-07-14"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p02.png",
+   "image": "https://www.fda.gov/files/image_5_26.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gooder-foods-issues-allergy-alert-undeclared-milk-and-cashews-goodles-vegan-believin-plant-based",
+   "maker": "Goodles (Gooder Foods)",
+   "what": "plant-based white cheddar with spirals box",
+   "asOf": "2025-09-11",
+   "stamp": "BEST IF USED BY: / JUL-07-2026 / 09725 N 10:53",
+   "truth": "2026-07-07",
+   "kind": "best by",
+   "says": "Jul-7-2026 Jul-8-2026 Jul-9-2026 Jul-10-2026 Jul-11-2026",
+   "dayCode": true,
+   "note": "lots and dates stand in the same order in the notice table (09725N first)",
+   "looks": [
+    "BEST IF USED BY / JUL-07-2026 / 09725 N 10:53",
+    "BEST IF USED BY / JUL-07-2026 / 09725 N 10:53"
+   ],
+   "ours": {
+    "dates": [
+     "2026-07-07"
+    ],
+    "stamp": "BEST IF USED BY JUL-07-2026",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2026-07-07"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-07-07"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p03.png",
+   "image": "https://www.fda.gov/files/image_8_25.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/naturebest-precut-produce-llc-voluntarily-recalls-products-containing-jalapenos-due-potential",
+   "maker": "NatureBest",
+   "what": "cheddar and jalapeno stuffed mushrooms",
+   "asOf": "2026-08-14",
+   "stamp": "Lot#: 190A26213 / USE BY: 08/11/26",
+   "truth": "2026-08-11",
+   "kind": "use by",
+   "says": "190A26184 - 190A26216 7/17/2026 - 8/12/2026",
+   "dayCode": true,
+   "note": "confirmed by the lot range and the date range; same sticker appears twice on the pack",
+   "looks": [
+    "Lot#: 190A26213 / USE BY: 08/11/26",
+    "Lot#: 190A26213 / USE BY: 08/11/26"
+   ],
+   "ours": {
+    "dates": [
+     "2026-08-11",
+     "2026-11-08"
+    ],
+    "stamp": "USE BY: 08/11/26",
+    "result": "right, with more than one date"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2026-08-11"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-08-11"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p04.jpg",
+   "image": "https://www.fda.gov/files/Image%202_204.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/regal-health-food-international-issues-allergy-alert-undeclared-peanut-milk-chocolate-covered",
+   "maker": "Regal Gourmet Snacks",
+   "what": "milk chocolate raisins tub",
+   "asOf": "2023-06-08",
+   "stamp": "Best By: 04/07/24",
+   "truth": "2024-04-07",
+   "kind": "best by",
+   "says": "with UPC 028744201002 and Best By 04/07/24 on the bottom.",
+   "dayCode": false,
+   "looks": [
+    "Best By: 04/07/24",
+    "Best By: 04/07/24 0"
+   ],
+   "ours": {
+    "dates": [
+     "2024-04-07",
+     "2024-07-04"
+    ],
+    "stamp": "Best By: 04/07/24",
+    "result": "right, with more than one date"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2024-04-07"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2024-04-07",
+     "2024-07-04"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "file": "p05.jpg",
+   "image": "https://www.fda.gov/files/image_4_82.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+   "maker": "Rize of Hope",
+   "what": "caramel crunch chocolate bar, inside flap",
+   "asOf": "2026-12-14",
+   "stamp": "Rize of Hope / BATCH# 368762 / Date: 04/13/2026",
+   "truth": "2026-04-13",
+   "kind": "pack",
+   "says": "368762 April 13, 2026",
+   "dayCode": false,
+   "note": "the notice calls it the production date in the table and the packaging date in the text",
+   "looks": [
+    "BATCH# 368762 / Date: 04/13/2026",
+    "BATCH# 368762 / Date: 04/13/2026"
+   ],
+   "ours": {
+    "dates": [
+     "2026-04-13"
+    ],
+    "stamp": "Date: 04/13/2026",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2026-04-13"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-04-13"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p06.jpg",
+   "image": "https://www.fda.gov/files/image_8_28.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+   "maker": "Rize of Hope",
+   "what": "cookies and cream chocolate bar, inside flap",
+   "asOf": "2026-12-14",
+   "stamp": "Rize of Hope / BATCH# 032643 / Date: 6/10/2026",
+   "truth": "2026-06-10",
+   "kind": "pack",
+   "says": "032643 June 10, 2026",
+   "dayCode": false,
+   "note": "the notice calls it the production date in the table and the packaging date in the text",
+   "looks": [
+    "BATCH# 032643 / Date: 6/10/2026",
+    "Rize of Hope / BATCH# 032643 / Date: 6/10/2026"
+   ],
+   "ours": {
+    "dates": [
+     "2026-06-10",
+     "2026-10-06"
+    ],
+    "stamp": "Date: 6/10/2026",
+    "result": "right, with more than one date"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2026-06-10",
+     "2026-10-06"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-06-10",
+     "2026-10-06"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "file": "p07.jpg",
+   "image": "https://www.fda.gov/files/image_2_165.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/silvestri-sweets-issues-voluntary-allergy-alert-undeclared-pecan-and-wheat-cookie-butter-holiday",
+   "maker": "Choceur (Silvestri Sweets)",
+   "what": "cookie butter holiday bark pouch",
+   "asOf": "2025-11-26",
+   "stamp": "29225 / BEST BY / 05/2026",
+   "truth": "2026-05",
+   "kind": "best by",
+   "says": "with the lot # 29225 and best by date on 05/2026, which are printed on the back of each bag.",
+   "dayCode": true,
+   "looks": [
+    "29225 / BEST BY / 05/2026",
+    "29225 / BEST BY / 05/2026"
+   ],
+   "ours": {
+    "dates": [
+     "2026-05-31"
+    ],
+    "stamp": "BEST BY 05/2026",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2026-05"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-05"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p08.jpg",
+   "image": "https://www.fda.gov/files/image_4_66.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/silvestri-sweets-issues-voluntary-allergy-alert-undeclared-pecan-and-wheat-cookie-butter-holiday",
+   "maker": "Choceur (Silvestri Sweets)",
+   "what": "pecan, cranberry and cinnamon holiday bark pouch",
+   "asOf": "2025-11-26",
+   "stamp": "29225 / BEST BY / 08/2026",
+   "truth": "2026-08",
+   "kind": "best by",
+   "says": "with the lot # 29225 and best by date on 08/2026, which are printed on the back of each bag.",
+   "dayCode": true,
+   "looks": [
+    "29225 / BEST BY / 08/2026",
+    "29225 / BEST BY / 08/2026"
+   ],
+   "ours": {
+    "dates": [
+     "2026-08-31"
+    ],
+    "stamp": "BEST BY 08/2026",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2026-08"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-08"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p09.jpg",
+   "image": "https://www.fda.gov/files/butterscotch_cookie_mix_cm-603_3_0.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
+   "maker": "Rabbit Creek (Sunflower Food Company)",
+   "what": "butterscotch cookie mix box",
+   "asOf": "2026-12-07",
+   "stamp": "22926RC0 / BEST BY / 081728",
+   "truth": "2028-08-17",
+   "kind": "best by",
+   "says": "Lot code 22926RC00 (located on the side of the box) Best buy date of August 17, 2028",
+   "dayCode": true,
+   "note": "the last 0 of the lot code is cut off on the sticker; an inner bag with its own lot label (PK-PEANUT BUTTER CHIPS (LN) / LOT:09626RC00) is also in the photo",
+   "looks": [
+    "22926RC0 / BEST BY / 081728",
+    "22926RC0 / BEST BY / 081728 / LOT:09626RC00"
+   ],
+   "ours": {
+    "dates": [
+     "2028-08-17"
+    ],
+    "stamp": "BEST BY 081728",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2028-08-17"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2028-08-17"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p10.png",
+   "image": "https://www.fda.gov/files/styles/recall_image_small/public/image_2_114.png?itok=y7V4fm8x",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superfoods-inc-dba-live-it-recalls-live-it-super-greens-because-possible-health-risk",
+   "maker": "Live it Up",
+   "what": "greens powder pouch",
+   "asOf": "2026-01-20",
+   "stamp": "LOT A25E005 / EXP 05/2027",
+   "truth": "2027-05",
+   "kind": "best by",
+   "says": "the affected product has expiration dates from 08/2026 to 01/2028.",
+   "dayCode": false,
+   "note": "expiry date confirmed by the stated range and by the lot letter A",
+   "looks": [
+    "LOT A23E001 / EXP 05/2027",
+    "LOT A23E001 / EXP 05/2027"
+   ],
+   "ours": {
+    "dates": [
+     "2027-05-31"
+    ],
+    "stamp": "EXP 05/2027",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2027-05"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2027-05"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p11.png",
+   "image": "https://www.fda.gov/files/image_4_58.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superfoods-inc-dba-live-it-recalls-live-it-super-greens-because-possible-health-risk",
+   "maker": "Live it Up",
+   "what": "wild berry greens powder pouch",
+   "asOf": "2026-01-20",
+   "stamp": "LOT A25E008 / EXP 05/2027",
+   "truth": "2027-05",
+   "kind": "best by",
+   "says": "the affected product has expiration dates from 08/2026 to 01/2028.",
+   "dayCode": false,
+   "note": "expiry date confirmed by the stated range and by the lot letter A",
+   "looks": [
+    "LOT A25E008 / EXP 05/2027",
+    "LOT A25E008 / EXP 05/2027"
+   ],
+   "ours": {
+    "dates": [
+     "2027-05-31"
+    ],
+    "stamp": "EXP 05/2027",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2022-05"
+    ],
+    "result": "wrong"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2027-05"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p12.jpg",
+   "image": "https://www.fda.gov/files/pic_2.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/united-natural-trading-llc-announces-allergy-alert-undeclared-milk-fresh-direct-dark-chocolate",
+   "maker": "Fresh Direct (United Natural Trading)",
+   "what": "dark chocolate covered pretzels pouch",
+   "asOf": "2025-01-30",
+   "stamp": "Lot 24353 / Best By 06/30/25",
+   "truth": "2025-06-30",
+   "kind": "best by",
+   "says": "24353 06/30/2025",
+   "dayCode": true,
+   "looks": [
+    "Lot 24353 / Best By 06/30/25",
+    "Lot 24353 / Best By 06/30/25"
+   ],
+   "ours": {
+    "dates": [
+     "2025-06-30"
+    ],
+    "stamp": "Best By 06/30/25",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2025-06-30"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-06-30"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p13.jpg",
+   "image": "https://wayback.archive-it.org/7993/20170111125406im_/http://www.fda.gov/ucm/groups/fdagov-public/documents/image/ucm428492.jpg",
+   "page": "https://wayback.archive-it.org/7993/20170110235159/http://www.fda.gov/Safety/Recalls/ArchiveRecalls/2013/ucm428489.htm",
+   "maker": "Fisher (John B. Sanfilippo & Son)",
+   "what": "chopped walnuts bag, back",
+   "asOf": "2014-12-30",
+   "stamp": "Best by / 11/01/15 TQ2",
+   "truth": "2015-11-01",
+   "kind": "best by",
+   "says": "Chopped Walnuts 8 oz. 11/01/15 TQ2",
+   "dayCode": false,
+   "note": "a loose white sticker with another number lies over the barcode",
+   "looks": [
+    "Best by / 11/01/15 TQ2",
+    "Best by / 11/01/15 TQ2"
+   ],
+   "ours": {
+    "dates": [
+     "2011-01-15",
+     "2015-01-11",
+     "2015-11-01"
+    ],
+    "stamp": "Best by 11/01/15 TQ2",
+    "result": "right, with more than one date"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2015-11-01"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2015-11-01",
+     "2015-01-11"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "file": "p14.jpg",
+   "image": "https://wayback.archive-it.org/7993/20170111125406im_/http://www.fda.gov/ucm/groups/fdagov-public/documents/image/ucm428495.jpg",
+   "page": "https://wayback.archive-it.org/7993/20170110235159/http://www.fda.gov/Safety/Recalls/ArchiveRecalls/2013/ucm428489.htm",
+   "maker": "Fisher (John B. Sanfilippo & Son)",
+   "what": "pecan cookie pieces bag, back",
+   "asOf": "2014-12-30",
+   "stamp": "Best by / 11/03/15 TQ1",
+   "truth": "2015-11-03",
+   "kind": "best by",
+   "says": "Pecan Cookie Pieces 8 oz. 11/03/15 TQ1",
+   "dayCode": false,
+   "looks": [
+    "Best by / 11/03/15 TQ1",
+    "Best by / 11/03/15 TQ1"
+   ],
+   "ours": {
+    "dates": [
+     "2011-03-15",
+     "2015-03-11",
+     "2015-11-03"
+    ],
+    "stamp": "Best by 11/03/15 TQ1",
+    "result": "right, with more than one date"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2015-11-03"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2015-11-03",
+     "2015-03-11"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "file": "p15.png",
+   "image": "https://www.fda.gov/files/ready1.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-spicy-breakfast-burrito-due-undeclared-soy",
+   "maker": "Sprig & Sprout (Fresh and Ready)",
+   "what": "spicy breakfast burrito",
+   "asOf": "2026-07-22",
+   "stamp": "FRESH THRU: 07/20/26",
+   "truth": "2026-07-20",
+   "kind": "best by",
+   "says": "Sprig & Sprout Spicy Breakfast Burrito 8.3 oz (234g) 1 00001 00029 7 07/20/26",
+   "dayCode": false,
+   "note": "the pack and the notice say Fresh Thru; the print is small and faint",
+   "looks": [
+    "FRESH THRU: 07/20/26",
+    "FRESH THRU: 07/20/26"
+   ],
+   "ours": {
+    "dates": [
+     "2026-07-20"
+    ],
+    "stamp": "FRESH THRU: 07/20/26",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2026-07-20"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-07-20"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p16.jpg",
+   "image": "https://www.fda.gov/files/image_1_43.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/voluntary-recall-select-great-value-organic-black-chia-seeds-due-possible-presence-salmonella",
+   "maker": "Great Value",
+   "what": "organic black chia seeds pouch",
+   "asOf": "2024-05-13",
+   "stamp": "24095 10:43 C018 / BB:OCT 30 2026 / PRODUCT OF UGANDA",
+   "truth": "2026-10-30",
+   "kind": "best by",
+   "says": "Great Value Organic Black Chia Seeds 32 oz 24095 C018 October 30, 2026",
+   "dayCode": true,
+   "looks": [
+    "24095 10:43 C018 / BB: OCT 30 2026 / PRODUCT OF UGANDA",
+    "24095 10:43 C018 / BB: OCT 30 2026"
+   ],
+   "ours": {
+    "dates": [
+     "2026-10-30"
+    ],
+    "stamp": "BB: OCT 30 2026",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2026-10-30"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-10-30"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p17.jpg",
+   "image": "https://wayback.archive-it.org/7993/20170112134036im_/http://www.fda.gov/ucm/groups/fdagov-public/documents/image/ucm419287.jpg",
+   "page": "https://wayback.archive-it.org/7993/20170111125659/http://www.fda.gov/Safety/Recalls/ArchiveRecalls/2013/ucm419275.htm",
+   "maker": "Market Basket (Woodstock Farms)",
+   "what": "rice cracker mix tub label",
+   "asOf": "2014-10-17",
+   "stamp": "Lot: / 14248 / Best by: / 09/05/15",
+   "truth": "2015-09-05",
+   "kind": "best by",
+   "says": "The Market Basket 12oz. tubs of Asian 7 Rice Cracker Mix, Lot# 14248, Best By 9/5/15, UPC# 04970540898",
+   "dayCode": true,
+   "note": "the photo shows the tub label stuck on a paper record, not on the tub",
+   "looks": [
+    "Lot: / 14248 / Best by: / 09/05/15",
+    "Lot: / 14248 / Best by: / 09/05/15"
+   ],
+   "ours": {
+    "dates": [
+     "2009-05-15",
+     "2015-05-09",
+     "2015-09-05"
+    ],
+    "stamp": "Best by: 09/05/15",
+    "result": "right, with more than one date"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2015-09-05"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2015-09-05",
+     "2015-05-09"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "file": "p18.png",
+   "image": "https://www.fda.gov/files/image_2_140.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-herring-fish",
+   "maker": "Prime Food Processing",
+   "what": "dried herring fish bag, back",
+   "asOf": "2026-06-04",
+   "stamp": "EXP 06.12.2028",
+   "truth": "2028-06-12",
+   "kind": "use by",
+   "says": "Item #AF4110 – Dried Herring Fish- Lot Code: 26020. Expiration: 06.12.28",
+   "dayCode": false,
+   "note": "day/month order: the notice repeats the figures only, but the same firm's other notices write 12.28.27 (same item) and 06.24.27, so its order is month first",
+   "looks": [
+    "EXP 06.12.2028",
+    "EXP 06.12.2028"
+   ],
+   "ours": {
+    "dates": [
+     "2028-06-12",
+     "2028-12-06"
+    ],
+    "stamp": "EXP 06.12.2028",
+    "result": "right, with more than one date"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2028-06-12"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2028-06-12",
+     "2028-12-06"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "file": "p19.jpg",
+   "image": "https://www.fda.gov/files/photo-202.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbey-specialty-foods-recalls-wicklow-gold-cheddar-nettle-chive-52-oz-and-wicklow-gold-cheddar",
+   "maker": "Wicklow Gold (Abbey Specialty Foods)",
+   "what": "nettle and chive cheddar, back label",
+   "asOf": "2025-01-03",
+   "stamp": "Batch: 24192B / Use By: 06/02/2025",
+   "truth": "2025-06-02",
+   "kind": "use by",
+   "says": "Wicklow Gold Cheddar Nettle & Chive 8/5.2 oz 24192 1113880 6/2/2025",
+   "dayCode": true,
+   "note": "DAY/MONTH ORDER: the notice repeats the figures only; read month first as a US notice, but the pack is from Ireland, so day first (2025-02-06) is possible",
+   "looks": [
+    "Batch: 24192E / Use By: 06/02/2025",
+    "Batch: 24192E / Use By: 06/02/2025"
+   ],
+   "ours": {
+    "dates": [
+     "2025-02-06",
+     "2025-06-02"
+    ],
+    "stamp": "Use By: 06/02/2025",
+    "result": "right, with more than one date"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2025-06-02",
+     "2025-02-06"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-06-02",
+     "2025-02-06"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "file": "p20.jpg",
+   "image": "https://www.fda.gov/files/photo_28473_back.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbey-specialty-foods-recalls-wicklow-gold-cheddar-nettle-chive-52-oz-and-wicklow-gold-cheddar",
+   "maker": "Wicklow Gold (Abbey Specialty Foods)",
+   "what": "tomato and herb cheddar, back label",
+   "asOf": "2025-01-03",
+   "stamp": "Batch: 24175A / Use By:06/02/2025",
+   "truth": "2025-06-02",
+   "kind": "use by",
+   "says": "Wicklow Gold Cheddar Tomato & Herb 8/5.2 oz 24175 1113881 6/2/2025",
+   "dayCode": true,
+   "note": "DAY/MONTH ORDER: the notice repeats the figures only; read month first as a US notice, but the pack is from Ireland, so day first (2025-02-06) is possible. The 5 in the batch looks like a 6, as does the 5 at the end of the year",
+   "looks": [
+    "Batch: 24176A / Use By: 06/02/2026",
+    "Batch: 24175A / Use By:06/02/2025"
+   ],
+   "ours": {
+    "dates": [],
+    "stamp": null,
+    "result": "asks a person"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2025-06-02"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-06-02",
+     "2025-02-06"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "file": "p21.png",
+   "image": "https://www.fda.gov/files/ready3.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-spicy-breakfast-burrito-due-undeclared-soy",
+   "maker": "Fresh & Ready Foods",
+   "what": "spicy breakfast burrito, green label",
+   "asOf": "2026-07-22",
+   "stamp": "Fresh Thru: / 07/20/26",
+   "truth": "2026-07-20",
+   "kind": "best by",
+   "says": "Fresh and Ready Spicy Breakfast Burrito 8.2 oz (232g) 1 00001 00029 7 07/20/26",
+   "dayCode": false,
+   "note": "the pack and the notice say Fresh Thru; same date as the other pack from this notice, different label",
+   "looks": [
+    "Fresh Thru: / 07/20/26",
+    "Fresh Thru: / 07/20/26"
+   ],
+   "ours": {
+    "dates": [
+     "2026-07-20"
+    ],
+    "stamp": "Fresh Thru: 07/20/26",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2026-07-20"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-07-20"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p22.png",
+   "image": "https://www.fda.gov/files/image_1_199.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/midwest-poultry-services-lp-recalls-shell-eggs-due-possible-salmonella-enteritidis-contamination",
+   "maker": "Midwest Poultry Services",
+   "what": "egg carton, side",
+   "asOf": "2026-07-22",
+   "stamp": "P-1950 L11 JD 158 / SELL BY JUL,21 26",
+   "truth": "2026-07-21",
+   "kind": "sell by",
+   "says": "with sell by or best by dates between July 20, 2026 and August 17, 2026.",
+   "dayCode": true,
+   "note": "confirmed by two ranges in the notice: Julian Date 157 to 184 and sell by or best by dates between July 20, 2026 and August 17, 2026",
+   "looks": [
+    "P-1950 L11 JD 158 / SELL BY JUL 21 26",
+    "P-1950 L11 JD 158 / SELL BY JUL 21 26"
+   ],
+   "ours": {
+    "dates": [
+     "2026-07-21"
+    ],
+    "stamp": "SELL BY JUL 21 26",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2026-07-21"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-07-21"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p23.jpg",
+   "image": "https://www.fda.gov/files/image-1_288.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rizo-lopez-foods-inc-recalls-aged-cotija-mexican-grating-cheese-8oz-because-possible-health-risk",
+   "maker": "Tio Francisco (Rizo Lopez Foods)",
+   "what": "aged cotija cheese, 8 oz",
+   "asOf": "2024-01-11",
+   "stamp": "SELL BY 05/12/24 BATCH 4DW-23318",
+   "truth": "2024-05-12",
+   "kind": "sell by",
+   "says": "on the outer edge of the clear plastic with “SELL BY 05/12/24 BATCH 4DW-23318” in black lettering.",
+   "dayCode": true,
+   "looks": [
+    "SELL BY 05/12/24 BATCH 4DW-23318",
+    "SELL BY 05/12/24 BATCH 4DW-23318"
+   ],
+   "ours": {
+    "dates": [
+     "2024-05-12",
+     "2024-12-05"
+    ],
+    "stamp": "SELL BY 05/12/24 BATCH 4DW-23318",
+    "result": "right, with more than one date"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2024-05-12"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2024-05-12",
+     "2024-12-05"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "file": "p24.jpg",
+   "image": "https://wayback.archive-it.org/7993/20170111125750im_/http://www.fda.gov/ucm/groups/fdagov-public/documents/image/ucm380127.jpg",
+   "page": "https://wayback.archive-it.org/7993/20170110235209/http://www.fda.gov/Safety/Recalls/ArchiveRecalls/2013/ucm380125.htm",
+   "maker": "Prego (Campbell Soup Company)",
+   "what": "Italian sauce jar lid",
+   "asOf": "2013-12-31",
+   "stamp": "JUN 16 2015 12153 / CT BJ ZV 0525",
+   "truth": "2015-06-16",
+   "kind": "best by",
+   "says": "can be identified by the “Best By” date of June 16, 2015 and a four-digit, military time code",
+   "dayCode": false,
+   "note": "the photo also carries typed words that repeat the date; the last four figures on the lid are hard to read (0525 or 0505). The notice also gives the production day, December 15, 2013, which fits 12153 (not a day of the year)",
+   "looks": [
+    "JUN 16 2015 12153 / CT BJ ZV 0525",
+    "JUN 16 2015 12153 / CT BJ ZV 0525"
+   ],
+   "ours": {
+    "dates": [
+     "2015-06-16"
+    ],
+    "stamp": "JUN 16 2015 12153",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2015-06-16"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2015-06-16"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p25.png",
+   "image": "https://www.fda.gov/files/image-2_67.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/astor-chocolate-corporation-issues-allergy-alert-undeclared-coconut-burnt-caramel-bars",
+   "maker": "Choceur (Astor Chocolate)",
+   "what": "burnt caramel bars carton",
+   "asOf": "2023-12-21",
+   "stamp": "BEST BY / 12/11/2024 / 0101614649",
+   "truth": "2024-12-11",
+   "kind": "best by",
+   "says": "BURNT CARAMEL BARS (UPC #4099100202809) products with Lot 0101614649, Best By Date of 12/11/2024.",
+   "dayCode": false,
+   "looks": [
+    "BEST BY / 12/11/2024 / 0101614649",
+    "BEST BY / 12/11/2024 / 0101614649"
+   ],
+   "ours": {
+    "dates": [
+     "2024-11-12",
+     "2024-12-11"
+    ],
+    "stamp": "BEST BY 12/11/2024",
+    "result": "right, with more than one date"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2024-12-11"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2024-12-11",
+     "2024-11-12"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "file": "p26.png",
+   "image": "https://www.fda.gov/files/Image%202_17.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/jm-foods-issues-voluntary-recall-select-lot-number-lavender-shortbread-cookies-due-packages-contain",
+   "maker": "Favorite Day (J&M Foods)",
+   "what": "lavender shortbread bag, back",
+   "asOf": "2022-07-05",
+   "stamp": "BEST BY 18 APR 2023",
+   "truth": "2023-04-18",
+   "kind": "best by",
+   "says": "7 oz Lavender Shortbread 0-85239-28609-8 BB 18-Apr-2023",
+   "dayCode": false,
+   "looks": [
+    "BEST BY 18 APR 2023",
+    "BEST BY 18 APR 2023"
+   ],
+   "ours": {
+    "dates": [
+     "2023-04-18"
+    ],
+    "stamp": "BEST BY 18 APR 2023",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2023-04-18"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2023-04-18"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p27.jpg",
+   "image": "https://www.fda.gov/files/1oz_back_photo.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/mauna-loa-macadamia-nut-company-llc-issues-product-recall-undeclared-almonds-mauna-loa-milk",
+   "maker": "Mauna Loa",
+   "what": "milk chocolate macadamias 1 oz pouch, back",
+   "asOf": "2025-02-16",
+   "stamp": "K4351 S2 / BB 07 2026",
+   "truth": "2026-07",
+   "kind": "best by",
+   "says": "marked with lot number K4351 and best by date 07 2026 on the back of the packaging.",
+   "dayCode": true,
+   "note": "the bag is creased across the stamp; the last figure of the lot number is weak",
+   "looks": [
+    "K4351 G2 / BB 07 2026",
+    "K4351 C2 / BB 07 2026"
+   ],
+   "ours": {
+    "dates": [
+     "2026-07-31"
+    ],
+    "stamp": "BB 07 2026",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2026-07"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-07"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p28.png",
+   "image": "https://www.fda.gov/files/image-2_46.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/regional-recall-clio-snacks-voluntarily-recalls-strawberry-granola-greek-yogurt-parfait-bars-select",
+   "maker": "Clio Snacks",
+   "what": "granola and yogurt parfait bar box, side",
+   "asOf": "2023-03-15",
+   "stamp": "Enjoy By: / APR 30 23",
+   "truth": "2023-04-30",
+   "kind": "best by",
+   "says": "Lot Number 048C2023 and an expiration date of 4/30/2023 stamped on the side of the box.",
+   "dayCode": false,
+   "note": "the photo also carries typed words that repeat the date",
+   "looks": [
+    "APR 30 23",
+    "Enjoy By: / APR 30 23"
+   ],
+   "ours": {
+    "dates": [
+     "2023-04-30"
+    ],
+    "stamp": "Enjoy By: APR 30 23",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2023-04-30"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2023-04-30"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p29.png",
+   "image": "https://www.fda.gov/files/image_3_28.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/tonys-chocolonely-recalls-two-chocolate-products-because-they-may-contain-small-stones",
+   "maker": "Tony's Chocolonely",
+   "what": "dark chocolate almond sea salt bar",
+   "asOf": "2025-04-02",
+   "stamp": "APR/02/2026 L163094 LBT 3 10:57",
+   "truth": "2026-04-02",
+   "kind": "best by",
+   "says": "Tony's Chocolonely Dark Chocolate Almond Sea Salt 180g / 6.35 oz 163094 2-Apr-26",
+   "dayCode": false,
+   "looks": [
+    "APR/02/2026 L163094 LBT 3 10:57",
+    "APR/02/2026 L163094 LBT 3 10:57"
+   ],
+   "ours": {
+    "dates": [
+     "2026-04-02"
+    ],
+    "stamp": "APR/02/2026 L163094 LBT 3 10:57",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2026-04-02"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2026-04-02"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p30.png",
+   "image": "https://www.fda.gov/files/image_2_17.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ab-world-foods-us-inc-recalls-alfez-natural-tahini-because-possible-health-risk",
+   "maker": "Al'Fez",
+   "what": "natural tahini jar",
+   "asOf": "2024-07-12",
+   "stamp": "BEST BEFORE / 2025 MR 27 / 3270 12:17",
+   "truth": "2025-03-27",
+   "kind": "best by",
+   "says": "Lot Numbers “3031”, “3080”, “3270”, “3297” with corresponding BEST BEFORE: “2024 JL 31”; “2024 SE 09”; “2025 MR 27”; “2025 AL 04”.",
+   "dayCode": true,
+   "looks": [
+    "BEST BEFORE / 2025 MR. 27 / 3270 12:17",
+    "BEST BEFORE / 2025 MR. 27 / 3270 12:17"
+   ],
+   "ours": {
+    "dates": [],
+    "stamp": "BEST BEFORE 2025 MR. 27 3270 12:17",
+    "result": "asks a person"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2025-03-27"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-03-27"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p31.jpg",
+   "image": "https://www.fda.gov/files/image-3_93.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/wawona-frozen-foods-voluntarily-recalls-organic-daybreak-blend-processed-and-sold-2022-due-possible",
+   "maker": "Wawona Frozen Foods",
+   "what": "organic frozen fruit blend bag, code panel",
+   "asOf": "2023-06-09",
+   "stamp": "BEST IF USED BY: / 09 29 2023 20088D05 / PRODUCT OF: USA / MEXICO,COSTA RICA",
+   "truth": "2023-09-29",
+   "kind": "best by",
+   "says": "they have “Use By” dates of 09/23/2023, 09/29/2023, 09/30/2023 and 10/18/2023",
+   "dayCode": true,
+   "note": "black-and-white close-up of the code panel made by the firm; lot 20088D05 is in the notice table under 09/29/2023",
+   "looks": [
+    "BEST IF USED BY: / 09 29 2023 20088D05",
+    "BEST IF USED BY: / 09 29 2023 20088D05"
+   ],
+   "ours": {
+    "dates": [],
+    "stamp": "BEST IF USED BY: 09 29 2023 20088D05",
+    "result": "asks a person"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2023-09-29"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2023-09-29"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p32.jpg",
+   "image": "https://wayback.archive-it.org/7993/20170111132421im_/http://www.fda.gov/ucm/groups/fdagov-public/documents/image/ucm323821.jpg",
+   "page": "https://wayback.archive-it.org/7993/20170111130335/http://www.fda.gov/Safety/Recalls/ArchiveRecalls/2012/ucm323818.htm",
+   "maker": "Ridgebar (Creative Energy Foods)",
+   "what": "peanut butter crunch bar wrapper, back",
+   "asOf": "2012-10-12",
+   "stamp": "BESTBY / 042813",
+   "truth": "2013-04-28",
+   "kind": "best by",
+   "says": "RidgeBar Peanut Butter Crunch 042813 50 grams 855468003052",
+   "dayCode": false,
+   "note": "the stamp runs down the side of the photo",
+   "looks": [
+    "BEST BY / 042813",
+    "BEST BY / 042813"
+   ],
+   "ours": {
+    "dates": [
+     "2013-04-28"
+    ],
+    "stamp": "BEST BY 042813",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2013-04-28"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2013-04-28"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p33.jpg",
+   "image": "https://www.fda.gov/files/august_egg_2.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/august-egg-company-recalls-shell-eggs-because-possible-health-risk",
+   "maker": "August Egg Company",
+   "what": "two egg cartons, ends",
+   "asOf": "2025-06-06",
+   "stamp": "SELL BY APR 19 25 L15 / 080 CA-5330",
+   "truth": "2025-04-19",
+   "kind": "sell by",
+   "says": "with sell by dates from March 4, 2025, to June 4, 2025, within California and Nevada.",
+   "dayCode": true,
+   "note": "confirmed by ranges: that one, and Julian Dates between 32 to 126; the lower carton shows the same date with 080 P-6562",
+   "looks": [
+    "SELL BY APR 19 25 L15 / 080 CA-5330",
+    "SELL BY APR 19 25 L15 / 080 CA-5330"
+   ],
+   "ours": {
+    "dates": [
+     "2025-04-19"
+    ],
+    "stamp": "SELL BY APR 19 25 L15",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2025-04-19"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-04-19"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p34.jpg",
+   "image": "https://www.fda.gov/files/august_egg_1.jpg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/august-egg-company-recalls-shell-eggs-because-possible-health-risk",
+   "maker": "August Egg Company",
+   "what": "egg carton, end",
+   "asOf": "2025-06-06",
+   "stamp": "SELL BY APR 19 25 L15 / 080 P-6562",
+   "truth": "2025-04-19",
+   "kind": "sell by",
+   "says": "with sell by dates from March 4, 2025, to June 19, 2025, to Walmart locations",
+   "dayCode": true,
+   "note": "confirmed by ranges: Julian Dates 32 to 126 and sell by dates from March 4, 2025, to June 4, 2025; the same stamp is on the lower carton in the other photo from this notice",
+   "looks": [
+    "SELL BY APR 19 25 L15 / 080 P-6562",
+    "SELL BY APR 19 25 L15 / 080 P-6562"
+   ],
+   "ours": {
+    "dates": [
+     "2025-04-19"
+    ],
+    "stamp": "SELL BY APR 19 25 L15",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2025-04-19"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2025-04-19"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p35.png",
+   "image": "https://www.fda.gov/files/image_1_124.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sprout-organics-expands-voluntary-recall-sweet-potato-apple-and-spinach-include-additional-lot-codes",
+   "maker": "Sprout Organics",
+   "what": "sweet potato, apple and spinach pouch, bottom strip",
+   "asOf": "2025-09-23",
+   "stamp": "BEST BY Oct292025 4212 USP 014 21:22",
+   "truth": "2025-10-29",
+   "kind": "best by",
+   "says": "3.5 oz pouch Oct292025 4212",
+   "dayCode": true,
+   "note": "dot print squeezed at the curved edge, hard but readable; the letters after the lot code are not certain; the photo also carries typed labels that explain the parts",
+   "looks": [
+    "080622",
+    "UB 050322 010 HB 014 11:22"
+   ],
+   "ours": {
+    "dates": [],
+    "stamp": null,
+    "result": "asks a person"
+   },
+   "gemini-2.5-flash": {
+    "dates": [],
+    "result": "asks a person"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2022-10-28"
+    ],
+    "result": "wrong"
+   }
+  },
+  {
+   "file": "p36.png",
+   "image": "https://www.fda.gov/files/galback_0.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/lidl-us-recalls-gelatelli-coffee-vanilla-gelato-due-possible-health-risk",
+   "maker": "Gelatelli (Lidl)",
+   "what": "coffee and vanilla gelato tub, bottom",
+   "asOf": "2026-10-17",
+   "stamp": "LOT:085261 / BEST BY: MAR/26/2028",
+   "truth": "2028-03-26",
+   "kind": "best by",
+   "says": "Lot: 085261 Best By MAR/26/2028, which can be found on the bottom of the container.",
+   "dayCode": true,
+   "looks": [
+    "LOT 085261 / BEST BY MAR/26/2028",
+    "LOT 085261 / BEST BY: MAR/26/2028"
+   ],
+   "ours": {
+    "dates": [
+     "2028-03-26"
+    ],
+    "stamp": "BEST BY MAR/26/2028",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2028-03-26"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2028-03-26"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p37.png",
+   "image": "https://www.fda.gov/files/image_1_269.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-milk-and-sanniu-salt",
+   "maker": "Sanniu",
+   "what": "salt and pepper soda crackers box, back label",
+   "asOf": "2026-11-20",
+   "stamp": "Best Before : MAR/26/2027",
+   "truth": "2027-03-26",
+   "kind": "best by",
+   "says": "6-926664705713 Expiration Date MAR,26,2027",
+   "dayCode": false,
+   "looks": [
+    "Best Before : MAR/26/2027",
+    "Best Before : MAR/26/2027"
+   ],
+   "ours": {
+    "dates": [
+     "2027-03-26"
+    ],
+    "stamp": "Best Before : MAR/26/2027",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2027-03-26"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2027-03-26"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p38.png",
+   "image": "https://www.fda.gov/files/image_4_91.png",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-milk-and-sanniu-salt",
+   "maker": "Sanniu",
+   "what": "evergreen biscuits 14 oz bag",
+   "asOf": "2026-11-20",
+   "stamp": "07.29.2027",
+   "truth": "2027-07-29",
+   "kind": "best by",
+   "says": "Expiration Date between Nov 13, 2026 to Oct 13, 2027",
+   "dayCode": false,
+   "note": "confirmed by the stated range; the date stands alone, without the words best before",
+   "looks": [
+    "07.29.2027",
+    "07.29.2027"
+   ],
+   "ours": {
+    "dates": [
+     "2027-07-29"
+    ],
+    "stamp": "07.29.2027",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2027-07-29"
+    ],
+    "result": "right"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2027-07-29"
+    ],
+    "result": "right"
+   }
+  },
+  {
+   "file": "p39.jpg",
+   "image": "https://wayback.archive-it.org/7993/20170111125344im_/http://www.fda.gov/ucm/groups/fdagov-public/documents/image/ucm428680.jpg",
+   "page": "https://wayback.archive-it.org/7993/20170110235159/http://www.fda.gov/Safety/Recalls/ArchiveRecalls/2013/ucm428678.htm",
+   "maker": "Whole Foods Market",
+   "what": "three cheese scale labels",
+   "asOf": "2014-12-31",
+   "stamp": "Packed On Dec 30, 14 / Sell By Jan 20, 15",
+   "truth": "2015-01-20",
+   "kind": "sell by",
+   "says": "Fat Bottom girl, PLU# 254705, all sell by dates up to and including Jan 20st, 2015",
+   "dayCode": false,
+   "note": "scan of three printed labels off the pack, all with the same two dates; each also has a six-figure number after the ingredients that the notice does not explain; confirmed by the end of the stated range",
+   "looks": [
+    "Sell By Jan 20, 15",
+    "Packed On Dec 30, 14 / Sell By Jan 20, 15"
+   ],
+   "ours": {
+    "dates": [
+     "2015-01-20"
+    ],
+    "stamp": "Sell By Jan 20, 15",
+    "result": "right"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2014-12-30",
+     "2015-01-20"
+    ],
+    "result": "right, with more than one date"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2014-12-30",
+     "2015-01-20"
+    ],
+    "result": "right, with more than one date"
+   }
+  },
+  {
+   "file": "p40.jpeg",
+   "image": "https://www.fda.gov/files/app2.jpeg",
+   "page": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/wakefern-food-corp-voluntarily-recalls-wholesome-pantry-organic-unsweetened-apple-sauce",
+   "maker": "Wholesome Pantry (Wakefern)",
+   "what": "organic unsweetened apple sauce jar, lid",
+   "asOf": "2026-09-22",
+   "stamp": "BEST BY 06/16/27 / 08:03 L16???",
+   "truth": "2027-06-16",
+   "kind": "best by",
+   "says": "All recalled packages have a best-by date of June 16, 2027.",
+   "dayCode": true,
+   "note": "the date is readable; in the second line the dots overlap and the lot code after L16 cannot be read for sure. It seems to start with a day of the year, which the notice does not mention",
+   "looks": [
+    "BEST BY 06?16?2? / 08:03 L16251 18:05",
+    "BEST BY 06/16/27 / 08:03 L16251 05:05"
+   ],
+   "ours": {
+    "dates": [],
+    "stamp": null,
+    "result": "asks a person"
+   },
+   "gemini-2.5-flash": {
+    "dates": [
+     "2027-06-14"
+    ],
+    "result": "wrong"
+   },
+   "gemini-3.6-flash": {
+    "dates": [
+     "2027-06-16"
+    ],
+    "result": "right"
+   }
+  }
+ ]
+}

@@ -1,14 +1,22 @@
 // Draws docs/media/ours-vs-theirs.png from measure/versus.json, in the page's own colours, fonts and ink dots.
 // Run: node measure/chatbot.mjs --score --write && PLAYWRIGHT=/path/to/playwright node measure/versus.mjs
+//   ... measure/versus.mjs new     draws docs/media/new-codes.png from the 267 codes of December 26
 import { readFile } from "node:fs/promises";
 import { createRequire, stripTypeScriptTypes } from "node:module";
 import path from "node:path";
 
 const root = path.resolve(import.meta.dirname, "..");
-const v = JSON.parse(await readFile(path.join(root, "measure/versus.json"), "utf8"));
-const [ours, gem, haiku] = [v.ours, v["gemini-3.6-flash"], v["claude-haiku-5-5"]];
+const read = async (f) => JSON.parse(await readFile(path.join(root, "measure", f), "utf8"));
+const fresh = process.argv.includes("new");
+const add = (a, b) => Object.fromEntries(Object.keys(a).map((k) => [k, a[k] + b[k]]));
+const v = fresh ? null : await read("versus.json"), [one, two] = fresh ? [await read("versus-fresh.json"), await read("versus-second.json")] : [];
+const both = (k) => ({ all: add(one[k].all, two[k].all), says: add(one[k].says, two[k].says) });
+const [ours, gem, haiku] = fresh ? [both("before"), both("gemini-3.6-flash"), both("claude-haiku-5-5")] : [v.ours, v["gemini-3.6-flash"], v["claude-haiku-5-5"]];
 const right = (x) => x.right + x["right, with more than one date"] + x["right by the digits, source is a day off"];
-if (gem.all["asks a person"] !== haiku.all["asks a person"]) throw new Error("the line about how many the chatbots send to a person needs two numbers now");
+const [sentA, sentB] = [gem.all["asks a person"], haiku.all["asks a person"]], sent = sentA === sentB ? `${sentA}` : `${sentA} and ${sentB}`;
+const small = fresh
+  ? `Companies it had never met. One try each, Dec 26, 2026. On the ${ours.says.codes} where the source says what the code means: ${ours.says.wrong}, ${gem.says.wrong} and ${haiku.says.wrong}.`
+  : `Real date codes, most from FDA recalls. One try each, Dec 24, 2026. On the ${ours.keptBack?.codes} not used for tuning: ${ours.keptBack?.wrong}, ${gem.keptBack?.wrong} and ${haiku.keptBack?.wrong}.`;
 const dots = stripTypeScriptTypes(await readFile(path.join(root, "app/scene/dots.ts"), "utf8")).replace(/^export /gm, "");
 const font = async (f) => `data:font/woff2;base64,${(await readFile(path.join(root, "node_modules", f))).toString("base64")}`;
 const mono = await font("@fontsource-variable/martian-mono/files/martian-mono-latin-wdth-normal.woff2");
@@ -29,10 +37,10 @@ h1{position:absolute;top:46px;left:0;right:0;text-align:center;font:800 66px/1.1
 .strip{position:absolute;left:52px;right:52px;bottom:40px;background:#f1e8d0;color:#10140f;padding:36px 34px 28px;transform:rotate(.35deg);
 clip-path:polygon(0 9px,4% 3px,9% 11px,15% 2px,22% 9px,28% 4px,35% 12px,43% 3px,50% 9px,58% 2px,64% 11px,72% 4px,79% 12px,86% 3px,93% 9px,100% 2px,100% 100%,0 100%)}
 .strip p{font-size:27px;line-height:1.3;text-wrap:pretty}.strip p+p{font-size:20px;margin-top:10px}
-</style><h1>Wrong dates, out of ${ours.all.codes} codes</h1>
+</style><h1>Wrong dates, out of ${ours.all.codes} ${fresh ? "new " : ""}codes</h1>
 <div class="lids">${lid(ours.all.wrong, "Sort Table", "ours")}${lid(gem.all.wrong, "Ask Gemini Flash", "")}${lid(haiku.all.wrong, "Ask Claude Haiku", "")}</div>
-<div class="strip"><p><strong>What ours gives up:</strong> ${ours.all["asks a person"]} go to a person. The chatbots send ${gem.all["asks a person"]}, and get more dates right: ${right(gem.all)} and ${right(haiku.all)}, ours ${right(ours.all)}.</p>
-<p>Real date codes, most from FDA recalls. One try each, Dec 24, 2026. On the ${ours.keptBack.codes} not used for tuning: ${ours.keptBack.wrong}, ${gem.keptBack.wrong} and ${haiku.keptBack.wrong}.</p></div>
+<div class="strip"><p><strong>What ours gives up:</strong> ${ours.all["asks a person"]} go to a person. The chatbots send ${sent}, and get more dates right: ${right(gem.all)} and ${right(haiku.all)}, ours ${right(ours.all)}.</p>
+<p>${small}</p></div>
 <script>${dots}
 for (const c of document.querySelectorAll("canvas")) {
   const x = c.getContext("2d"), n = c.dataset.n; x.scale(2, 2);
@@ -48,5 +56,5 @@ const b = await chromium.launch({ channel: "chrome" });
 const p = await b.newPage({ viewport: { width: 1200, height: 800 }, deviceScaleFactor: 1.5 });
 await p.setContent(html);
 await p.evaluate(() => document.fonts.ready);
-await p.screenshot({ path: path.join(root, "docs/media/ours-vs-theirs.png") });
+await p.screenshot({ path: path.join(root, fresh ? "docs/media/new-codes.png" : "docs/media/ours-vs-theirs.png") });
 await b.close();

@@ -1,4 +1,5 @@
 import codes from "../measure/results.json" with { type: "json" };
+import notices from "../measure/notice-photos-results.json" with { type: "json" };
 import photos from "../measure/real-photos.json" with { type: "json" };
 import drawn from "../measure/drawn-can.json" with { type: "json" };
 import SortScene from "./scene/SortScene.tsx";
@@ -7,7 +8,8 @@ import RecordedRun, { type Run } from "./recorded-run.tsx";
 
 const all = codes.totals.all;
 const caught = all["right, with more than one date"] + all["right by the digits, source is a day off"];
-const tested = `Tested on ${all.codes} real date codes: ${all.right} right, ${caught} right with a catch, ${all["to the lead"]} to the lead, ${all.wrong} wrong.`;
+const shots = notices.totals.ours.all;
+const tested = `On ${shots.photos} photos of US packs: ${shots.right + shots["right, with more than one date"]} right, ${shots["asks a person"]} to the lead, ${shots.wrong} wrong. Tested on ${all.codes} real date codes: ${all.right} right, ${caught} right with a catch, ${all["to the lead"]} to the lead, ${all.wrong} wrong.`;
 
 // The replies come straight from the saved test results, so they cannot drift from what the models said.
 const saved = (file: string) => photos.rows.find((r) => r.file === file)!;
